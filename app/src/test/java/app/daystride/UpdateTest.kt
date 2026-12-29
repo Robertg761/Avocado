@@ -1,6 +1,5 @@
 package app.daystride
 
-import app.daystride.data.REPOSITORY
 import app.daystride.update.*
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonArray
@@ -10,10 +9,11 @@ import org.junit.Test
 class UpdateTest {
     private val current = "0.1.0-alpha.1"
     private val newest = "0.2.0-alpha.10"
+    private val repository = "https://github.com/Robertg761/Avocado"
     private fun row(name: String, draft: Boolean = false, preview: Boolean = '-' in name) = """
         {"tag_name":"v$name","prerelease":$preview,"draft":$draft,"body":"## Release\n- Better imports",
-        "assets":[{"state":"uploaded","name":"Daystride-$name.apk","size":1234567,
-        "browser_download_url":"$REPOSITORY/releases/download/v$name/Daystride-$name.apk",
+        "assets":[{"state":"uploaded","name":"Avocado-$name.apk","size":1234567,
+        "browser_download_url":"$repository/releases/download/v$name/Avocado-$name.apk",
         "digest":"sha256:${"ab".repeat(32)}"}]}
     """.trimIndent()
 
@@ -43,6 +43,8 @@ class UpdateTest {
         val rows = arrayOf(row("0.2.0-alpha.2"), row("0.1.0"), row(newest), row("0.1.5"))
         val picked = select(*rows)!!
         assertEquals(newest, picked.name)
+        assertEquals("$repository/releases/download/v$newest/Avocado-$newest.apk", picked.url)
+        assertEquals("$repository/releases/tag/v$newest", picked.page)
         assertEquals("0.1.5", select(*rows, previews = false)?.name)
         assertEquals("Better imports", picked.notes)
         assertEquals("ab".repeat(32), picked.sha256)
@@ -52,6 +54,8 @@ class UpdateTest {
     @Test fun ignoreUnknownAssetsAndWrongOrigins() {
         val valid = row(newest)
         listOf(
+            valid.replace("Avocado-", "Daystride-"),
+            valid.replace("Robertg761/Avocado", "Robertg761/Daystride"),
             valid.replace("-$newest.apk", "-debug-$newest.apk"),
             valid.replace("github.com", "example.org"),
             valid.replace("Robertg761", "SomeoneElse"),

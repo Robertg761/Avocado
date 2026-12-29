@@ -26,6 +26,9 @@ data class Version(
     }
 }
 
+internal fun apkName(version: String) = "Avocado-$version.apk"
+private fun apkUrl(version: String) = "$REPOSITORY/releases/download/v$version/${apkName(version)}"
+
 @Serializable
 data class Release(
     val name: String,
@@ -38,7 +41,7 @@ data class Release(
         require(Version.parse(name) != null && notes.length <= 3000 && size in 1..150_000_000)
         require(sha256.matches(Regex("[0-9a-f]{64}")))
     }
-    val url get() = "$REPOSITORY/releases/download/v$name/Daystride-$name.apk"
+    val url get() = apkUrl(name)
     val page get() = "$REPOSITORY/releases/tag/v$name"
 }
 
@@ -77,10 +80,10 @@ object Releases {
             val version = Version.parse(name) ?: return@mapNotNull null
             if (version <= installed || (!previews && version.preview)) return@mapNotNull null
             if ((row["prerelease"] as? JsonPrimitive)?.booleanOrNull != version.preview) return@mapNotNull null
-            val file = "Daystride-$name.apk"
+            val file = apkName(name)
             val asset = (row["assets"] as? JsonArray)?.filterIsInstance<JsonObject>()?.singleOrNull {
                 it.string("name") == file && it.string("state") == "uploaded" &&
-                    it.string("browser_download_url") == "$REPOSITORY/releases/download/$tag/$file"
+                    it.string("browser_download_url") == apkUrl(name)
             } ?: return@mapNotNull null
             val digest = asset.string("digest")
             val bytes = (asset["size"] as? JsonPrimitive)?.longOrNull ?: return@mapNotNull null

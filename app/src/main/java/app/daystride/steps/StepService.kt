@@ -50,7 +50,7 @@ class StepService : Service(), SensorEventListener {
         )
         val notification = NotificationCompat.Builder(this, channel)
             .setSmallIcon(R.drawable.ic_footprints)
-            .setContentTitle("Daystride is counting steps")
+            .setContentTitle("${getString(R.string.app_name)} is counting steps")
             .setContentText("Using your phone’s step sensor")
             .setVisibility(NotificationCompat.VISIBILITY_PRIVATE)
             .setContentIntent(open)

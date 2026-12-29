@@ -18,6 +18,7 @@ import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.IntSize
@@ -66,7 +67,7 @@ fun ThemePage(model: JournalModel, state: Loaded) {
             Box(Modifier.fillMaxWidth().heightIn(min = 128.dp)) {
                 Hills(Modifier.matchParentSize())
                 Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
-                    Text("Daystride", style = label, color = Color.White.copy(alpha = .87f))
+                    Text(stringResource(R.string.app_name), style = label, color = Color.White.copy(alpha = .87f))
                     Text(if (custom) "Custom" else themes[accent] ?: "Custom", color = Color.White, style = display)
                     Track(.68f, colors.glow, Modifier.fillMaxWidth(.46f), empty = Color.White.copy(alpha = .2f))
                 }

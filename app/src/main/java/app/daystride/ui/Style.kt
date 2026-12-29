@@ -99,7 +99,7 @@ val caption = style(11, 16, 650)
 val huge = style(42, 50, 800, -1.7)
 
 @Composable
-fun DaystrideTheme(appearance: Appearance, accent: Int = DUSK, content: @Composable () -> Unit) {
+fun AvocadoTheme(appearance: Appearance, accent: Int = DUSK, content: @Composable () -> Unit) {
     val dark = when (appearance) {
         Appearance.System -> isSystemInDarkTheme()
         Appearance.Dark -> true

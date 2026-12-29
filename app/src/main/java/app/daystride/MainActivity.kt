@@ -56,7 +56,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             val state by model.state.collectAsStateWithLifecycle()
             val loaded = state
-            DaystrideTheme(
+            AvocadoTheme(
                 model.preview?.first ?: loaded?.prefs?.appearance ?: Appearance.System,
                 model.preview?.second ?: loaded?.prefs?.accent ?: DUSK,
             ) {
@@ -79,7 +79,7 @@ class PermissionsActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            DaystrideTheme(Appearance.System) {
+            AvocadoTheme(Appearance.System) {
                 Surface(Modifier.fillMaxSize(), color = colors.paper) {
                     Box(Modifier.safeDrawingPadding()) { PrivacyPage(::finish) }
                 }

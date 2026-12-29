@@ -15,6 +15,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
@@ -25,6 +26,7 @@ import kotlin.math.roundToInt
 
 @Composable
 fun SettingsPage(model: JournalModel, state: Loaded) {
+    val appName = stringResource(R.string.app_name)
     val p = state.prefs
     val update by model.updates.state.collectAsState()
     Frame("Settings", model::back) {
@@ -47,12 +49,12 @@ fun SettingsPage(model: JournalModel, state: Loaded) {
             Line(68.dp)
             InfoRow(R.drawable.ic_shield_check, "Privacy and permissions") { model.push(Page.Privacy) }
         }
-        SectionTitle("Daystride")
+        SectionTitle(appName)
         SurfaceCard {
             InfoRow(R.drawable.ic_download, "App updates", update.release?.let { "Version ${it.name} available" }
                 ?: "GitHub · ${BuildConfig.VERSION_NAME}", colors.primary) { model.push(Page.Updates) }
             Line(68.dp)
-            InfoRow(R.drawable.ic_info, "About Daystride", "Food sources, licenses and feedback") { model.push(Page.About) }
+            InfoRow(R.drawable.ic_info, "About $appName", "Food sources, licenses and feedback") { model.push(Page.About) }
         }
     }
 }
@@ -174,6 +176,7 @@ fun ReminderPage(model: JournalModel, state: Loaded) {
 
 @Composable
 fun DataPage(model: JournalModel) {
+    val appName = stringResource(R.string.app_name)
     val createJson = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) {
         it?.let { uri -> model.export(uri, false) }
     }
@@ -184,7 +187,7 @@ fun DataPage(model: JournalModel) {
         it?.let(model::read)
     }
     var erase by remember { mutableStateOf(false) }
-    val name = "Daystride-${java.time.LocalDate.now()}"
+    val name = "$appName-${java.time.LocalDate.now()}"
     Frame("Your data", model::back) {
         Notice("Your journal stays on this phone. Save a backup before uninstalling or switching devices.", R.drawable.ic_database)
         if (model.saving) LinearProgressIndicator(Modifier.fillMaxWidth())
@@ -193,7 +196,7 @@ fun DataPage(model: JournalModel) {
                 if (!model.saving) createJson.launch("$name.json")
             }
             Line(67.dp)
-            InfoRow(R.drawable.ic_file_up, "Restore backup", "Choose a Daystride JSON backup to review.") {
+            InfoRow(R.drawable.ic_file_up, "Restore backup", "Choose an $appName JSON backup to review.") {
                 if (!model.saving) restore.launch(arrayOf("application/json", "application/octet-stream", "text/plain"))
             }
             Line(67.dp)
@@ -211,7 +214,7 @@ fun DataPage(model: JournalModel) {
     model.import?.let { backup ->
         Confirm(
             "Replace this journal?",
-            "The backup contains ${backup.entries.size} entries, ${backup.foods.size} saved foods and ${backup.readings.size} step records. It will replace your Daystride journal and settings on this phone. Reminders and automatic tracking will be off.",
+            "The backup contains ${backup.entries.size} entries, ${backup.foods.size} saved foods and ${backup.readings.size} step records. It will replace your $appName journal and settings on this phone. Reminders and automatic tracking will be off.",
             "Restore", model::cancelImport, true, model::restore,
         )
     }
@@ -224,34 +227,36 @@ fun DataPage(model: JournalModel) {
 
 @Composable
 fun PrivacyPage(back: () -> Unit) {
+    val appName = stringResource(R.string.app_name)
     Frame("Privacy and permissions", back) {
-        Notice("No account, advertising or analytics. Daystride keeps your journal in the app’s private storage on this device.", R.drawable.ic_shield_check)
+        Notice("No account, advertising or analytics. $appName keeps your journal in the app’s private storage on this device.", R.drawable.ic_shield_check)
         listOf(
-            "Daily steps" to "If you connect Health Connect, Daystride reads up to 30 days of aggregate step totals to show your activity and trends. It doesn’t write to Health Connect or share those totals. You can revoke access in Health Connect at any time.",
-            "Phone sensor" to "If you choose the phone sensor, physical activity access lets Daystride count new steps. A foreground service runs until you turn it off. Location isn’t requested.",
-            "Barcode scanner" to "The camera decodes package barcodes on this phone. For new product lookups, Daystride sends the barcode to Open Food Facts. Images, diary entries and goals stay here.",
-            "Updates" to "When enabled, Daystride checks GitHub for updates when you open the app, about once a day. You can check manually or turn this off. You choose when to download and install.",
+            "Daily steps" to "If you connect Health Connect, $appName reads up to 30 days of aggregate step totals to show your activity and trends. It doesn’t write to Health Connect or share those totals. You can revoke access in Health Connect at any time.",
+            "Phone sensor" to "If you choose the phone sensor, physical activity access lets $appName count new steps. A foreground service runs until you turn it off. Location isn’t requested.",
+            "Barcode scanner" to "The camera decodes package barcodes on this phone. For new product lookups, $appName sends the barcode to Open Food Facts. Images, diary entries and goals stay here.",
+            "Updates" to "When enabled, $appName checks GitHub for updates when you open the app, about once a day. You can check manually or turn this off. You choose when to download and install.",
             "Network requests" to "Like other web requests, GitHub and Open Food Facts receive your IP address, the requested resource and app version when you use their services.",
             "Backups and deletion" to "Android cloud backup is disabled. You can save an unencrypted file to a location you choose or erase your local journal in Settings → Your data. Removing this app clears local records, leaving exported files and Health Connect unchanged.",
-            "Personal use" to "Food values and device readings can be incomplete. Daystride is a personal journal. It doesn’t diagnose conditions or prescribe nutrition or exercise goals.",
+            "Personal use" to "Food values and device readings can be incomplete. $appName is a personal journal. It doesn’t diagnose conditions or prescribe nutrition or exercise goals.",
         ).forEach { (heading, text) -> Text(heading, style = section); Text(text, style = body, color = colors.muted) }
     }
 }
 
 @Composable
 fun AboutPage(model: JournalModel) {
+    val appName = stringResource(R.string.app_name)
     val context = LocalContext.current
     var license by rememberSaveable { mutableStateOf<String?>(null) }
     fun visit(url: String) {
         runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri())) }
             .onFailure { model.message("No browser available.") }
     }
-    Frame("About Daystride", model::back) {
+    Frame("About $appName", model::back) {
         SurfaceCard {
             Box(Modifier.fillMaxWidth().heightIn(min = 135.dp)) {
                 Hills(Modifier.matchParentSize())
                 Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("Daystride", style = title, color = androidx.compose.ui.graphics.Color.White)
+                    Text(appName, style = title, color = androidx.compose.ui.graphics.Color.White)
                     Text(BuildConfig.VERSION_NAME, style = label, color = androidx.compose.ui.graphics.Color.White)
                 }
             }

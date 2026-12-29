@@ -27,7 +27,7 @@ class Reminder(context: Context, params: WorkerParameters) : CoroutineWorker(con
             val intent = PendingIntent.getActivity(context, 22, Intent(context, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE)
             val notification = NotificationCompat.Builder(context, NAME)
                 .setContentTitle("A moment for you")
-                .setContentText("Ready for your Daystride check-in?")
+                .setContentText("Ready for your ${context.getString(R.string.app_name)} check-in?")
                 .setContentIntent(intent)
                 .setSmallIcon(R.drawable.ic_sunrise)
                 .setAutoCancel(true).setVisibility(NotificationCompat.VISIBILITY_PRIVATE)

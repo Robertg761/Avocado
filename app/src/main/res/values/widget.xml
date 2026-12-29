@@ -1,5 +1,5 @@
 <resources>
-    <string name="widget_title">Daystride daily summary</string>
+    <string name="widget_title">Avocado daily summary</string>
     <string name="widget_description">View today’s calories, steps and water, or scan a barcode. Screen privacy hides the totals.</string>
     <string name="widget_private">Screen privacy is on. Tap to open your journal.</string>
     <string name="widget_scan">Scan a barcode</string>

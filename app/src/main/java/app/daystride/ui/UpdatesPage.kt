@@ -10,17 +10,20 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.daystride.*
 import app.daystride.R
+import app.daystride.data.REPO
 import app.daystride.data.REPOSITORY
 import kotlin.math.roundToInt
 
 @Composable
 fun UpdatesPage(model: JournalModel, state: Loaded) {
+    val appName = stringResource(R.string.app_name)
     val context = LocalContext.current
     val manager = model.updates
     val update by manager.state.collectAsStateWithLifecycle()
@@ -53,7 +56,7 @@ fun UpdatesPage(model: JournalModel, state: Loaded) {
                             update.ready -> "Ready to install"
                             release != null -> "Update available"
                             update.checked -> "Up to date"
-                            else -> "Daystride"
+                            else -> appName
                         }, style = section)
                         Hint("Installed · ${BuildConfig.VERSION_NAME}")
                     }
@@ -77,11 +80,11 @@ fun UpdatesPage(model: JournalModel, state: Loaded) {
                         }
                         !update.ready -> ActionButton("Download update", icon = R.drawable.ic_download) { manager.download() }
                         !allowed -> {
-                            Notice("The file and signing certificate match. Allow installs from Daystride, then return here to confirm the update.",
+                            Notice("The file and signing certificate match. Allow installs from $appName, then return here to confirm the update.",
                                 R.drawable.ic_shield_check)
                             ActionButton("Allow installs", icon = R.drawable.ic_settings) {
                                 runCatching { permission.launch(manager.installer.permissionIntent()) }
-                                    .onFailure { model.message("Open Android Settings → Install unknown apps → Daystride.") }
+                                    .onFailure { model.message("Open Android Settings → Install unknown apps → $appName.") }
                             }
                         }
                         else -> ActionButton("Install update", icon = R.drawable.ic_circle_arrow_up) {
@@ -98,7 +101,7 @@ fun UpdatesPage(model: JournalModel, state: Loaded) {
         }
         SectionTitle("Update preferences")
         SurfaceCard {
-            SwitchRow(R.drawable.ic_clock, "Automatic checks", "Check GitHub when you open Daystride, up to once a day.", p.autoUpdate) { enabled ->
+            SwitchRow(R.drawable.ic_clock, "Automatic checks", "Check GitHub when you open $appName, up to once a day.", p.autoUpdate) { enabled ->
                 model.change { it.copy(autoUpdate = enabled) }
             }
             Line(66.dp)
@@ -110,8 +113,8 @@ fun UpdatesPage(model: JournalModel, state: Loaded) {
                 }
             }
             Line(66.dp)
-            InfoRow(R.drawable.ic_github, "All releases", "Robertg761/Daystride") { browse("$REPOSITORY/releases") }
+            InfoRow(R.drawable.ic_github, "All releases", REPO) { browse("$REPOSITORY/releases") }
         }
-        Hint("Daystride verifies the download, package, version and signing certificate before opening Android’s installer. Updates always require your approval.")
+        Hint("$appName verifies the download, package, version and signing certificate before opening Android’s installer. Updates always require your approval.")
     }
 }

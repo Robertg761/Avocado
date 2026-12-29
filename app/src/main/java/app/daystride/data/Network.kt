@@ -6,13 +6,13 @@ import java.io.IOException
 import java.net.URL
 import javax.net.ssl.HttpsURLConnection
 
-const val REPO = "Robertg761/Daystride"
+const val REPO = "Robertg761/Avocado"
 const val REPOSITORY = "https://github.com/$REPO"
 
 fun connection(url: String) = (URL(url).openConnection() as HttpsURLConnection).apply {
     connectTimeout = 12_000
     readTimeout = 20_000
-    setRequestProperty("User-Agent", "Daystride/${BuildConfig.VERSION_NAME} (Android; $REPOSITORY)")
+    setRequestProperty("User-Agent", "Avocado/${BuildConfig.VERSION_NAME} (Android; $REPOSITORY)")
 }
 
 class HttpFailure(val status: Int) : IOException("HTTP $status")

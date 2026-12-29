@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import androidx.core.content.edit
 import app.daystride.BuildConfig
+import app.daystride.R
 import app.daystride.data.HttpFailure
 import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -23,6 +24,7 @@ class UpdateController(context: Context, private val scope: CoroutineScope) {
     val installer = ApkInstaller(context)
     val state = MutableStateFlow(UpdateState())
     private val prefs = context.getSharedPreferences("releases", Context.MODE_PRIVATE)
+    private val appName = context.getString(R.string.app_name)
     private val installed = BuildConfig.VERSION_NAME.removeSuffix("-dev")
     private var task: Job? = null
 
@@ -75,7 +77,7 @@ class UpdateController(context: Context, private val scope: CoroutineScope) {
                 state.update { it.copy(ready = true, progress = null) }
             } catch (e: Exception) {
                 if (e is CancellationException) throw e
-                val text = if (e is SecurityException) "This file didn’t match the signed Daystride release. It was discarded."
+                val text = if (e is SecurityException) "This file didn’t match the signed $appName release. It was discarded."
                     else "Download interrupted. Check your connection and try again."
                 state.update { it.copy(progress = null, message = text) }
             }
@@ -95,7 +97,7 @@ class UpdateController(context: Context, private val scope: CoroutineScope) {
                 if (!withContext(Dispatchers.IO) { installer.verify(release) }) {
                     state.update { it.copy(ready = false, message = "This file is missing or changed. Download a fresh copy.") }
                 } else if (installer.allowed()) open(installer.installIntent(release))
-                else state.update { it.copy(message = "Allow installs from Daystride to continue.") }
+                else state.update { it.copy(message = "Allow installs from $appName to continue.") }
             } catch (e: Exception) {
                 if (e is CancellationException) throw e
                 state.update { it.copy(message = "Couldn’t open the installer. You can also download the APK from GitHub.") }
