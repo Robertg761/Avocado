@@ -28,16 +28,24 @@ import kotlin.math.roundToInt
 
 private const val CM_PER_INCH = 2.54
 
+internal fun LossLimit.explanation() = when (this) {
+    LossLimit.LowWeight -> "Avocado skips weight-loss suggestions at a BMI of 18.5 or lower. Ask a health professional about your goals."
+    LossLimit.LowGoal -> "Your goal weight would put your BMI at 18.5 or lower. Review it in Goals and units with a health professional."
+    LossLimit.GoalReached -> "Your weight is already at or below your goal weight. Review your nutrition profile."
+}
+
 @Composable
 fun ProfilePage(model: JournalModel, state: Loaded, initial: Boolean) {
     val p = state.prefs
     val saved = p.profile
+    val latest = state.latestWeight
     var step by rememberSaveable { mutableIntStateOf(1) }
     var age by rememberSaveable { mutableStateOf(saved?.age?.toString().orEmpty()) }
     var sex by rememberSaveable { mutableStateOf(saved?.sex) }
     var imperial by rememberSaveable { mutableStateOf(saved?.imperial ?: p.usePounds) }
     var heightCm by rememberSaveable { mutableStateOf(saved?.heightCm) }
-    var weightKg by rememberSaveable { mutableStateOf(saved?.weightKg ?: state.timeline.lastWeight?.amount) }
+    var weightKg by rememberSaveable { mutableStateOf(saved?.weightKg ?: latest?.amount) }
+    var weightConfirmed by rememberSaveable(latest?.id, latest?.amount) { mutableStateOf(false) }
     var activity by rememberSaveable { mutableStateOf(saved?.activity) }
     var goal by rememberSaveable { mutableStateOf(saved?.goal ?: WeightGoal.Maintain) }
     var split by rememberSaveable { mutableStateOf(saved?.split ?: MacroSplit.Balanced) }
@@ -53,7 +61,20 @@ fun ProfilePage(model: JournalModel, state: Loaded, initial: Boolean) {
     val profile = if (valid && selectedSex != null && level != null) {
         DietProfile(years, selectedSex, cm, kg, level, goal, split, imperial)
     } else null
-    val plan = profile?.estimate()
+    val lossProfile = profile?.takeIf { it.goal == WeightGoal.Lose }
+    val lossLimit = lossProfile?.lossLimit(p.weightGoalKg)
+    val checkWeight = !weightConfirmed && latest != null && lossLimit == null &&
+        lossProfile?.lossLimit(p.weightGoalKg, latest.amount) != null
+    val plan = if (checkWeight) null else profile?.estimate(p.weightGoalKg)
+    val unavailable = when {
+        profile == null || plan != null -> null
+        lossLimit != null -> lossLimit.explanation()
+        checkWeight ->
+            "Your last weigh-in conflicts with a weight-loss plan. Go back to About you and confirm your current weight."
+        else -> with(DietProfile.suggestedKcal) {
+            "This estimate falls outside Avocado’s range for suggestions (${first.grouped()}–${last.grouped()} kcal per day). Ask a dietitian about your needs."
+        }
+    }
 
     fun back() {
         if (model.saving) return
@@ -84,29 +105,36 @@ fun ProfilePage(model: JournalModel, state: Loaded, initial: Boolean) {
                         }
                         Text("Sex for the estimate", style = strong)
                         Segments(Sex.entries, sex) { sex = it }
-                        Measurements(p.copy(usePounds = imperial), heightCm, weightKg,
-                            changeUnits = { imperial = it }, setHeight = { heightCm = it }, setWeight = { weightKg = it })
+                        Measurements(p.copy(usePounds = imperial), heightCm, weightKg, latest, checkWeight,
+                            changeUnits = { imperial = it }, setHeight = { heightCm = it },
+                            setWeight = {
+                                weightKg = it
+                                weightConfirmed = true
+                            })
                         Notice("Your profile stays on this device and is included in backups you save.", R.drawable.ic_shield_check)
-                        Hint("For adults 19 and older. If you’re pregnant, breastfeeding or following a medical diet, use goals from your care team instead.")
+                        Hint("For adults 19 and older. If you’re pregnant, breastfeeding, managing an eating disorder or following a medical diet, use goals from your care team.")
                         if (saved != null) TextButton({ removing = true }, enabled = !model.saving) {
                             Text("Remove profile", color = colors.danger)
                         }
                     }
                     2 -> {
                         Text("How active are you?", style = section)
-                        Hint("Think about a typical day, including work, errands and exercise.")
+                        Hint("Pick the example closest to your usual day, including work and exercise.")
                         ActivityChoices(activity) { activity = it }
                         Text("Weight goal", style = section)
                         Segments(WeightGoal.entries, goal) { goal = it }
+                        if (goal == WeightGoal.Lose && p.weightGoalKg != null) {
+                            Hint("Goal weight in Settings · ${p.weight(p.weightGoalKg).short(2)} ${p.weightUnit}")
+                        }
                         Hint(when {
                             level == null -> "Choose an activity level to estimate your daily needs."
-                            plan == null -> "Check your measurements or choose another goal. You can also keep your current targets."
+                            unavailable != null -> unavailable
                             goal == WeightGoal.Maintain -> "Estimate what you need to maintain your current weight."
-                            goal == WeightGoal.Lose -> "Your daily goal will be ${-goal.adjustment} kcal below estimated maintenance."
-                            else -> "Your daily goal will be ${goal.adjustment} kcal above estimated maintenance."
+                            goal == WeightGoal.Lose -> "Avocado subtracts ${-goal.adjustment} kcal from estimated daily maintenance. Actual weight change varies."
+                            else -> "Avocado adds ${goal.adjustment} kcal to estimated daily maintenance. Actual weight change varies."
                         })
                     }
-                    3 -> if (profile != null) PlanReview(profile, plan, p) { split = it }
+                    3 -> if (profile != null) PlanReview(profile, plan, unavailable, p) { split = it }
                 }
             }
         }
@@ -155,7 +183,7 @@ private fun ProfileBanner(step: Int) {
 /** Only reformat text on a unit change. Repeated switches must not round the underlying measurements. */
 @Composable
 private fun Measurements(
-    units: Preferences, cm: Double?, kg: Double?,
+    units: Preferences, cm: Double?, kg: Double?, latest: Entry?, checkWeight: Boolean,
     changeUnits: (Boolean) -> Unit, setHeight: (Double?) -> Unit, setWeight: (Double?) -> Unit,
 ) {
     val focus = LocalFocusManager.current
@@ -219,6 +247,21 @@ private fun Measurements(
     if (weight.isNotBlank() && (kg == null || kg !in DietProfile.weights)) {
         Hint(if (imperial) "Enter a weight of 66.14–771.61 lb." else "Enter a weight of 30–350 kg.", color = colors.danger)
     }
+    if (latest != null) {
+        Hint("Last weigh-in · ${latest.displayValue(units)} on ${latest.day.dateString("MMM d, yyyy")}")
+        if (latest.amount != kg) {
+            if (checkWeight) Hint("Check which weight is current before reviewing a weight-loss plan.")
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                if (latest.amount in DietProfile.weights) TextButton(onClick = {
+                    weight = units.weight(latest.amount).short(2)
+                    setWeight(latest.amount)
+                }) { Text("Use last weight") }
+                if (checkWeight && kg != null) TextButton(onClick = { setWeight(kg) }) {
+                    Text("Confirm profile weight")
+                }
+            }
+        }
+    }
 }
 
 @Composable
@@ -226,10 +269,10 @@ private fun ActivityChoices(current: ActivityLevel?, choose: (ActivityLevel) -> 
     SurfaceCard(Modifier.selectableGroup()) {
         ActivityLevel.entries.forEach { level ->
             val (name, description, icon) = when (level) {
-                ActivityLevel.Inactive -> Triple("Mostly seated", "Everyday tasks and short walks", R.drawable.ic_person_standing)
-                ActivityLevel.LowActive -> Triple("Lightly active", "About an hour of brisk walking a day", R.drawable.ic_footprints)
-                ActivityLevel.Active -> Triple("Active", "A physical job or regular, sustained exercise", R.drawable.ic_bike)
-                ActivityLevel.VeryActive -> Triple("Very active", "Strenuous work or long training sessions most days", R.drawable.ic_mountain)
+                ActivityLevel.Inactive -> Triple("Mostly seated", "Chores, errands and short walks", R.drawable.ic_person_standing)
+                ActivityLevel.LowActive -> Triple("Lightly active", "An extra 60–80 min of brisk walking", R.drawable.ic_footprints)
+                ActivityLevel.Active -> Triple("Active", "About 2 extra hours of brisk walking, cycling and doubles tennis", R.drawable.ic_bike)
+                ActivityLevel.VeryActive -> Triple("Very active", "Over 2 extra hours split between cycling, running and tennis", R.drawable.ic_mountain)
             }
             if (level != ActivityLevel.Inactive) Line(67.dp)
             Box(Modifier.selectable(current == level, role = Role.RadioButton) { choose(level) }) {
@@ -240,9 +283,9 @@ private fun ActivityChoices(current: ActivityLevel?, choose: (ActivityLevel) -> 
 }
 
 @Composable
-private fun PlanReview(profile: DietProfile, plan: NutritionGoals?, prefs: Preferences, select: (MacroSplit) -> Unit) {
+private fun PlanReview(profile: DietProfile, plan: NutritionGoals?, unavailable: String?, prefs: Preferences, select: (MacroSplit) -> Unit) {
     if (plan == null) {
-        Notice("We can’t suggest a target for this combination of measurements and goal. Check your details or keep your current goals and ask a dietitian for guidance.")
+        Notice(requireNotNull(unavailable), R.drawable.ic_circle_alert)
     } else {
         val split = profile.split
         Text("Daily nutrition", style = section)
@@ -269,16 +312,24 @@ private fun PlanReview(profile: DietProfile, plan: NutritionGoals?, prefs: Prefe
                 MacroTarget("Fat", colors.fat, split.fat, plan.fat)
             }
         }
-        val estimate = when (profile.goal) {
-            WeightGoal.Maintain -> "Based on Health Canada’s adult energy estimate for maintaining your weight."
-            WeightGoal.Lose -> "This plan uses ${-profile.goal.adjustment} kcal less than Health Canada’s maintenance estimate."
-            WeightGoal.Gain -> "This plan uses ${profile.goal.adjustment} kcal more than Health Canada’s maintenance estimate."
+        val adjustment = profile.goal.adjustment
+        val maintenance = plan.calories - adjustment
+        if (adjustment != 0) {
+            Text("Estimated maintenance · ${maintenance.grouped()} kcal/day", style = strong)
         }
-        Hint("$estimate Your needs may vary. You can edit your targets in Goals and units.")
+        val estimate = when (profile.goal) {
+            WeightGoal.Maintain -> "Health Canada’s equation estimates your maintenance needs."
+            WeightGoal.Lose -> "Avocado subtracts ${-adjustment} kcal from Health Canada’s estimate. This doesn’t guarantee weight loss."
+            WeightGoal.Gain -> "Avocado adds $adjustment kcal to Health Canada’s estimate. This doesn’t guarantee weight gain."
+        }
+        Hint("$estimate Your usual activity is included. Review your weight trend over time and update your profile as needed.")
+        if (profile.goal == WeightGoal.Lose) {
+            Hint("BMI alone can’t tell you whether weight loss is right for you. Check with a health professional if you’re unsure.")
+        }
     }
     Text("Current goals", style = strong)
     Hint("${prefs.calories.grouped()} kcal · ${prefs.protein} g protein · ${prefs.carbs} g carbs · ${prefs.fat} g fat")
-    Hint(if (plan == null) "Save your profile without changing your goals."
+    Hint(if (plan == null) "Saving keeps your existing goals. Avocado hasn’t assessed whether they fit your needs."
         else "Both choices save your profile. Your journal and other goals stay unchanged.")
 }
 

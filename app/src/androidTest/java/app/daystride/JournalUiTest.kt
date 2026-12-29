@@ -3,6 +3,8 @@ package app.daystride
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import app.daystride.data.JournalDatabase
+import kotlinx.coroutines.runBlocking
 import org.junit.*
 import org.junit.runner.RunWith
 
@@ -35,6 +37,36 @@ class JournalUiTest {
         rule.onNodeWithText("Delete").performClick()
         waitText("0 kcal")
         rule.onNodeWithText("Banana").assertDoesNotExist()
+    }
+
+    @Test fun correctingTheLabelKeepsTheChosenPortionThroughSaving() {
+        val dao = JournalDatabase.get(rule.activity).journal()
+        waitText("Calories left")
+        rule.onNodeWithText("Food").performClick()
+        rule.onNodeWithContentDescription("Add to Breakfast").performScrollTo().performClick()
+        rule.onNodeWithText("Enter calories or a new food").performClick()
+        rule.onNodeWithText("Food name (optional)").performTextReplacement("Portion test")
+        rule.onNodeWithText("Calories").performTextReplacement("250")
+        rule.onNode(hasClickAction() and hasText("g")).performScrollTo().performClick()
+        rule.onNodeWithText("Choose portion").performClick()
+        rule.onNodeWithText("Amount").performTextReplacement("0.3")
+        rule.onNodeWithText("75 kcal").assertExists()
+        rule.onNodeWithText("Edit nutrition label").performScrollTo().performClick()
+        rule.onNodeWithText("Calories").performTextReplacement("300")
+        rule.onNodeWithText("Choose portion").performClick()
+        rule.onNodeWithText("90 kcal").assertExists()
+        rule.onNodeWithText("Add to breakfast").performClick()
+        waitText("Food diary")
+        runBlocking {
+            val entry = dao.allEntries().single { it.food?.name == "Portion test" }
+            try {
+                Assert.assertEquals(30.0, entry.amount, .001)
+                Assert.assertEquals(90.0, entry.calories, .001)
+            } finally {
+                dao.delete(entry)
+                dao.findFood(entry.food!!.key)?.let { dao.delete(it) }
+            }
+        }
     }
 
     @Test fun appearanceAndManualFallbackAreAvailable() {

@@ -34,12 +34,15 @@ sealed class Page {
     data class Search(val meal: Meal = Meal.now()) : Page()
     data class Scan(val meal: Meal = Meal.now()) : Page()
     data class Portion(val food: Food, val meal: Meal, val amount: Double = food.suggested, val old: Entry? = null) : Page()
-    data class Custom(val meal: Meal, val original: Food? = null, val code: String? = original?.barcode, val old: Entry? = null, val initialName: String = "") : Page()
+    data class Custom(
+        val meal: Meal, val original: Food? = null, val code: String? = original?.barcode,
+        val old: Entry? = null, val initialName: String = "", val portionAmount: Double? = old?.amount,
+    ) : Page()
     data class Recipe(val meal: Meal) : Page()
 }
 
 data class Destination(val key: Long, val page: Page)
-data class Loaded(val date: Long, val timeline: Timeline) {
+data class Loaded(val date: Long, val timeline: Timeline, val latestWeight: Entry? = timeline.lastWeight) {
     val prefs get() = timeline.preferences
     val day get() = timeline[date]
 }
@@ -54,7 +57,14 @@ class JournalModel(private val app: Application) : AndroidViewModel(app) {
         private set
     @OptIn(ExperimentalCoroutinesApi::class)
     val state = selected.flatMapLatest { date ->
-        dao.timeline(date).map { Loaded(date, it) }
+        val current = today()
+        val timeline = dao.timeline(date)
+        if (date == current) timeline.map { Loaded(date, it) }
+        else {
+            // History shows weight as of the selected day. Profile review always needs the latest
+            // weigh-in, including on the first frame after restoring the review screen.
+            combine(timeline, dao.weight(current)) { history, weight -> Loaded(date, history, weight) }
+        }
     }.flowOn(Dispatchers.Default).stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), null)
     val foods = viewModelScope.async(Dispatchers.IO, start = CoroutineStart.LAZY) {
         app.assets.open("foods.tsv").bufferedReader().use(::FoodLibrary)

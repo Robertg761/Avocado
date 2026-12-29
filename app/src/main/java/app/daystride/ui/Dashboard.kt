@@ -129,6 +129,18 @@ fun TodayScreen(model: JournalModel, state: Loaded) {
     ) {
         MainHeader(model, state, state.date.dayName(model.now))
         WeekRow(model, state)
+        val profile = p.profile
+        if (state.date == model.now && profile?.goal == WeightGoal.Lose) {
+            val currentKg = state.timeline.lastWeight?.amount ?: profile.weightKg
+            profile.lossLimit(p.weightGoalKg, currentKg)?.let { limit ->
+                SurfaceCard {
+                    InfoRow(R.drawable.ic_circle_alert, "Review your weight-loss goal",
+                        "${limit.explanation()} Your saved goals haven’t changed.", colors.berry) {
+                        model.push(if (limit == LossLimit.LowGoal) Page.Goals else Page.Profile)
+                    }
+                }
+            }
+        }
         EnergyCard(day, p) { model.push(Page.Nutrition) }
         val narrow = compact
         FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -166,7 +178,7 @@ fun TodayScreen(model: JournalModel, state: Loaded) {
             SurfaceCard {
                 InfoRow(
                     R.drawable.ic_salad, "Set up your nutrition profile",
-                    "Estimate daily calories, protein, carbs and fat.",
+                    "Starting goals are examples. Estimate your daily needs.",
                     end = { RoundButton(R.drawable.ic_x, "Dismiss tip", size = 32.dp) { model.change { it.copy(welcomeDismissed = true) } } },
                 ) { model.push(Page.Profile) }
             }
@@ -197,7 +209,7 @@ private fun EnergyCard(day: Day, p: Preferences, action: () -> Unit) {
                 Track(day.kcal.toFloat() / p.calories, if (left < 0) Sun else colors.glow, Modifier.fillMaxWidth(.53f),
                     empty = Color.White.copy(alpha = .23f), height = 7.dp)
                 Spacer(Modifier.height(2.dp))
-                Text("${day.kcal.grouped()} of ${p.calories.grouped()} ${if (compact) "kcal" else "eaten"}", style = small,
+                Text("${day.kcal.grouped()} of ${p.calories.grouped()} ${if (compact) "kcal" else "logged"}", style = small,
                     color = Color.White.copy(alpha = .88f), modifier = Modifier.fillMaxWidth(.62f), maxLines = 1, autoSize = fit(9, 12))
             }
         }
@@ -358,7 +370,7 @@ fun NutritionPage(model: JournalModel, state: Loaded) {
         Hint(state.date.dateString("EEEE, MMMM d"))
         SurfaceCard {
             Column(Modifier.padding(19.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                Text("${day.kcal.grouped()} kcal eaten", style = title)
+                Text("${day.kcal.grouped()} kcal logged", style = title)
                 Track(day.kcal.toFloat() / prefs.calories, colors.primary)
                 Hint("Daily goal · ${prefs.calories.grouped()} kcal")
                 Line()
@@ -387,7 +399,7 @@ fun NutritionPage(model: JournalModel, state: Loaded) {
                 }
             }
         }
-        Notice("Exercise calories are tracked separately. Your food goal stays the same when you log a workout.")
+        Notice("Calories left compares logged food with your daily goal. It can’t measure your actual calorie deficit. Workouts are tracked separately.")
         ActionButton("Add food", icon = R.drawable.ic_plus) { model.push(Page.Search()) }
     }
 }

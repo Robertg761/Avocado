@@ -140,7 +140,7 @@ fun PortionPage(model: JournalModel, state: Loaded, page: Page.Portion) {
         }
         if (food.source == Source.Custom || food.source == Source.OpenFoodFacts) {
             ActionButton("Edit nutrition label", icon = R.drawable.ic_pencil, quiet = true) {
-                model.push(Page.Custom(meal, food, old = old))
+                model.push(Page.Custom(meal, food, old = old, portionAmount = if (valid) amount else page.amount))
             }
         }
         if (saved != null && old == null) {
@@ -169,7 +169,11 @@ fun CustomPage(model: JournalModel, state: Loaded, page: Page.Custom) {
         name = name.trim().ifBlank { "Quick calories" }, kcal = calories.number() ?: -1.0,
         protein = protein.number(), carbs = carbs.number(), fat = fat.number(), fiber = fiber.number(),
         unit = unit, reference = ref, barcode = page.code, brand = original?.brand.orEmpty(),
-        portions = if (unit == Measure.Servings) emptyList() else listOf(Portion("Serving", ref)),
+        portions = when {
+            unit == Measure.Servings -> emptyList()
+            original?.unit == unit && original.reference == ref -> original.portions
+            else -> listOf(Portion("Serving", ref))
+        },
     )
     val valid = food.valid() && food.validAmount(ref) && (page.code == null || name.isNotBlank()) &&
         listOf(protein, carbs, fat, fiber).all { it.isBlank() || it.number() != null }
@@ -178,7 +182,11 @@ fun CustomPage(model: JournalModel, state: Loaded, page: Page.Custom) {
         ActionButton(if (quick) "Add to ${meal.name.lowercase()}" else "Choose portion",
             enabled = valid && !model.saving, icon = if (quick) R.drawable.ic_plus else R.drawable.ic_arrow_right) {
             if (quick) model.save(Entry(day = state.date, kind = Kind.Food, amount = 1.0, meal = meal, food = food))
-            else model.push(Page.Portion(food, meal, if (page.old != null && page.old.food?.unit == unit) page.old.amount else ref, page.old))
+            else {
+                // The amount eaten and the label's reference quantity can differ (e.g. 30 g vs 100 g).
+                val amount = page.portionAmount?.takeIf { original?.unit == unit } ?: ref
+                model.push(Page.Portion(food, meal, amount, page.old))
+            }
         }
     }) {
         if (page.code != null) Notice("Barcode ${page.code} will be remembered on this device.", R.drawable.ic_barcode)
