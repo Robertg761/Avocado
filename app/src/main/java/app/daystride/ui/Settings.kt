@@ -22,6 +22,7 @@ import androidx.lifecycle.compose.LifecycleEventEffect
 import app.daystride.*
 import app.daystride.R
 import app.daystride.data.*
+import kotlin.math.abs
 import kotlin.math.roundToInt
 
 @Composable
@@ -78,6 +79,8 @@ fun GoalsPage(model: JournalModel, state: Loaded) {
     var ounces by rememberSaveable { mutableStateOf(p.useOunces) }
     val units = p.copy(usePounds = pounds, useOunces = ounces, useMiles = miles)
     var weight by rememberSaveable { mutableStateOf(p.weightGoalKg?.let { p.weight(it).short(2) }.orEmpty()) }
+    // Converting the displayed text back on every save can move a goal across a BMI boundary.
+    var weightKg by rememberSaveable { mutableStateOf(p.weightGoalKg) }
     var water by rememberSaveable { mutableStateOf(p.volume(p.water.toDouble()).short(2)) }
     val candidate = units.copy(
         calories = kcal.toIntOrNull() ?: 0, protein = protein.toIntOrNull() ?: 0,
@@ -85,7 +88,7 @@ fun GoalsPage(model: JournalModel, state: Loaded) {
         steps = steps.toIntOrNull() ?: 0, activity = active.toIntOrNull() ?: 0,
         sleep = ((sleep.number() ?: 0.0) * 60).roundToInt(),
         water = units.ml(water.number() ?: 0.0).roundToInt(),
-        weightGoalKg = if (weight.isBlank()) null else units.kg(weight.number() ?: 0.0),
+        weightGoalKg = weightKg,
         welcomeDismissed = true,
     )
     Frame("Goals and units", model::back, footer = {
@@ -109,7 +112,16 @@ fun GoalsPage(model: JournalModel, state: Loaded) {
             NumberBox(fat, "Fat", Modifier.weight(1f), "g", true) { fat = it }
         }
         if (candidate.calories !in 1..99999 || listOf(candidate.protein, candidate.carbs, candidate.fat).any { it !in 1..9999 }) {
-            Hint("Use 1–99,999 kcal and 1–9,999 g per macro.", color = colors.danger)
+            Hint("Use positive whole numbers with up to 5 digits for calories and 4 for each macro.", color = colors.danger)
+        } else {
+            if (candidate.calories !in DietProfile.suggestedKcal) {
+                Notice("This calorie goal is outside Avocado’s range for suggestions. Check the value with a health professional.", R.drawable.ic_circle_alert)
+            }
+            val macroKcal = 4 * (candidate.protein + candidate.carbs) + 9 * candidate.fat
+            // Rounding each macro to the nearest gram can account for up to (4 + 4 + 9) / 2 kcal.
+            if (abs(macroKcal - candidate.calories) > 8.5) {
+                Hint("Your macro goals add up to about ${macroKcal.grouped()} kcal. Your calorie goal is set separately.")
+            }
         }
         Text("Activity and sleep", style = section)
         NumberBox(steps, "Steps", whole = true) { steps = it }
@@ -132,12 +144,22 @@ fun GoalsPage(model: JournalModel, state: Loaded) {
         Text("Weight", style = section)
         Segments(listOf(false, true), pounds, { if (it) "Pounds" else "Kilograms" }) { next ->
             if (next != pounds) {
-                weight = weight.number()?.let { units.copy(usePounds = next).weight(units.kg(it)).short(2) }.orEmpty()
+                weight = weightKg?.let { units.copy(usePounds = next).weight(it).short(2) }.orEmpty()
                 pounds = next
             }
         }
-        NumberBox(weight, "Goal weight (optional)", suffix = units.weightUnit) { weight = it }
-        if (candidate.weightGoalKg != null && candidate.weightGoalKg !in 0.1..1500.0) Hint("Check your goal weight and units.", color = colors.danger)
+        NumberBox(weight, "Goal weight (optional)", suffix = units.weightUnit) {
+            weight = it
+            weightKg = if (it.isBlank()) null else units.kg(it.number() ?: 0.0)
+        }
+        if (candidate.weightGoalKg != null) {
+            when {
+                candidate.weightGoalKg !in 0.1..1500.0 -> Hint("Check your goal weight and units.", color = colors.danger)
+                p.profile?.atOrBelowLossBoundary(candidate.weightGoalKg) == true ->
+                    Notice("At your profile height, this goal would mean a BMI of 18.5 or lower. Avocado won’t suggest weight loss. Check with a health professional.", R.drawable.ic_circle_alert)
+                else -> Hint("Changing your goal weight won’t recalculate your calorie goal.")
+            }
+        }
         Text("Distance", style = section)
         Segments(listOf(false, true), miles, { if (it) "Miles" else "Kilometers" }) { miles = it }
     }

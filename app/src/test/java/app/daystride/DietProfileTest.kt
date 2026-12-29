@@ -18,6 +18,63 @@ class DietProfileTest {
         assertEquals(2600, profile.copy(goal = WeightGoal.Gain).estimate()!!.calories)
     }
 
+    @Test fun publishedMaintenanceExamplesRoundOnceToTheNearestTen() {
+        // National Academies, Dietary Reference Intakes for Energy, ch. 7 (2023).
+        // https://www.nationalacademies.org/read/26818/chapter/9
+        val woman = profile.copy(age = 22, heightCm = 165.0, weightKg = 63.0)
+        val man = profile.copy(age = 45, sex = Sex.Male, heightCm = 175.0, weightKg = 100.0)
+        assertEquals(2280, woman.estimate()!!.calories) // 2,275.37
+        assertEquals(3040, man.estimate()!!.calories) // 3,040.62
+        // This equation gives exactly 2,825. Binary arithmetic previously rounded it down.
+        val tie = DietProfile(19, Sex.Male, 160.0, 55.0, ActivityLevel.VeryActive, WeightGoal.Maintain)
+        assertEquals(2830, tie.estimate()!!.calories)
+        assertEquals(2820, tie.copy(weightKg = 54.999).estimate()!!.calories)
+    }
+
+    @Test fun calorieLimitsApplyBeforeRoundingAndAfterTheAdjustment() {
+        val low = DietProfile(36, Sex.Female, 146.0, 54.0, ActivityLevel.Inactive, WeightGoal.Lose)
+        val high = DietProfile(19, Sex.Male, 179.0, 212.0, ActivityLevel.Inactive, WeightGoal.Gain)
+        assertEquals(1500, low.estimate()!!.calories)
+        assertEquals(5000, high.estimate()!!.calories)
+        assertNull(low.copy(weightKg = 53.99).estimate())
+        assertNull(high.copy(weightKg = 212.01).estimate())
+    }
+
+    @Test fun lossIsUnavailableAtOrBelowTheCurrentOrGoalBmiBoundary() {
+        val loss = profile.copy(heightCm = 160.0, goal = WeightGoal.Lose)
+        for (kg in listOf(45.0, 47.36)) {
+            val atLimit = loss.copy(weightKg = kg)
+            assertEquals(LossLimit.LowWeight, atLimit.lossLimit(null))
+            assertNull(atLimit.estimate())
+            assertNotNull(atLimit.copy(goal = WeightGoal.Maintain).estimate())
+            assertNotNull(atLimit.copy(goal = WeightGoal.Gain).estimate())
+            assertEquals(LossLimit.LowGoal, loss.lossLimit(kg))
+            assertNull(loss.estimate(kg))
+        }
+        assertNull(loss.copy(heightCm = 150.2, weightKg = 41.736074).estimate())
+        assertNotNull(loss.copy(weightKg = 47.37).estimate())
+        assertEquals(loss.estimate(), loss.estimate(47.37))
+        assertEquals(loss.estimate(), loss.estimate(60.0))
+        assertEquals(LossLimit.GoalReached, loss.lossLimit(65.0, currentKg = 65.0))
+        assertNull(loss.estimate(70.0))
+        assertNull(loss.estimate(75.0))
+        assertNull(loss.estimate(Double.NaN))
+    }
+
+    @Test fun applyingRechecksTheStoredWeightGoalAndKeepingPreservesEvenLegacyTargets() {
+        val loss = profile.copy(goal = WeightGoal.Lose)
+        val before = Preferences(calories = 1390, protein = 83, weightGoalKg = 49.0, usePounds = true)
+        assertNull(loss.estimate(before.weightGoalKg))
+        assertThrows(IllegalArgumentException::class.java) { before.withProfile(loss, applyGoals = true) }
+        val kept = before.withProfile(loss, applyGoals = false)
+        assertEquals(before.copy(profile = loss), kept)
+        val backup = Backup(entries = emptyList(), foods = emptyList(), readings = emptyList(), preferences = kept)
+        val bytes = ByteArrayOutputStream().also(backup::writeTo).toByteArray()
+        assertEquals(kept, Backup.read(bytes.inputStream()).preferences)
+        assertEquals(2000, before.copy(weightGoalKg = 65.0).withProfile(loss, applyGoals = true).calories)
+        assertEquals(2300, before.withProfile(profile, applyGoals = true).calories)
+    }
+
     @Test fun changingTheSplitPreservesCaloriesAndAccountsForRounding() {
         val estimates = MacroSplit.entries.map { profile.copy(split = it).estimate()!! }
         for (plan in estimates) {

@@ -101,6 +101,12 @@ private fun App(model: JournalModel, state: Loaded) {
         (previous - pages.toSet()).forEach { holder.removeState(it) }
         previous = pages
     }
+    LaunchedEffect(destination?.key) {
+        // A confirmation from Settings can otherwise cover the weight goal controls.
+        if (destination?.page == Page.Profile) {
+            snackbar.currentSnackbarData?.takeIf { it.visuals.actionLabel == null }?.dismiss()
+        }
+    }
     LaunchedEffect(model) {
         model.feedback.collectLatest {
             val action = it.undo

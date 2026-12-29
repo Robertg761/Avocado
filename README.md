@@ -45,11 +45,15 @@ On first launch, the app offers to set up a [nutrition profile](docs/screenshots
 
 ### How nutrition estimates work
 
-[Health Canada’s adult energy equations](https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/equations-estimate-energy-requirement.html) estimate maintenance calories from age, sex, height, weight and usual activity. The app’s optional **Lose** and **Gain** settings subtract or add 300 kcal. The app rounds daily calories to the nearest 10 and skips suggestions outside 1,500–5,000 kcal or for weight loss below a BMI of 18.5.
+[Health Canada’s adult energy equations](https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/equations-estimate-energy-requirement.html) estimate maintenance calories from age, sex, height, weight and usual activity. Workouts already count toward usual activity. **Calories left** compares food logged with the daily goal. It doesn’t measure your actual energy deficit.
 
-Three options within the [adult macronutrient ranges](https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html) let you vary protein and carbs while keeping fat at 30% of calories.
+Avocado’s optional **Lose** and **Gain** settings subtract or add 300 kcal per day. This is a fixed adjustment chosen by the app. [Individual energy needs can differ by hundreds of calories](https://www.nationalacademies.org/read/26818/chapter/9), so the estimate can’t guarantee a particular weight change. Review your trend over time and update your profile when your age, weight or routine changes.
 
-These estimates are starting points for adults 19 and older. For pregnancy, breastfeeding or medical diets, use goals from your care team.
+Avocado checks the adjusted estimate against its 1,500–5,000 kcal range before rounding to the nearest 10. It skips weight-loss suggestions when the profile weight or optional goal weight corresponds to a BMI of 18.5 or lower, or when the goal weight has already been reached or passed. A conflicting weigh-in prompts a review. These checks leave saved goals intact. [BMI is only one part of a health assessment](https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/healthy-weights/canadian-guidelines-body-weight-classification-adults/quick-reference-tool-professionals.html).
+
+Three options within the [adult macronutrient ranges](https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html) vary protein and carbs while keeping fat at 30% of calories. Avocado uses [4 kcal per gram of protein or carbs and 9 per gram of fat](https://www.nal.usda.gov/programs/fnic). Whole-gram rounding can make the totals differ slightly from the calorie target. Starter goals are examples. You can set calories and macros independently in **Goals and units**, which flags larger differences.
+
+These estimates are starting points for adults 19 and older. During pregnancy, breastfeeding, eating disorder care or a medical diet, use goals from your care team.
 
 ## Getting started
 

@@ -116,6 +116,7 @@ fun TrendsScreen(model: JournalModel, state: Loaded) {
             }
         }
         Hint("Average uses days with entries. " + when (metric) {
+            Metric.Calories -> "Even a single logged food counts as a day. Incomplete days can lower the average."
             Metric.Weight -> "Each day uses its latest weight."
             Metric.Mood -> "Each day uses all check-ins, from 1 (rough) to 5 (great)."
             Metric.Protein, Metric.Carbs, Metric.Fat, Metric.Fiber -> "Only known nutrient values count."

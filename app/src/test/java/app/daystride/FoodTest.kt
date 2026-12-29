@@ -17,7 +17,13 @@ class FoodTest {
         assertEquals(rows.size, rows.distinctBy { it.key }.size)
         rows.forEach {
             assertTrue(it.name, it.valid())
+            assertEquals(Measure.Grams, it.unit)
+            assertEquals(100.0, it.reference, 0.0)
             assertTrue(it.name, it.validAmount(it.suggested))
+            for (portion in it.portions) {
+                assertTrue(it.name, it.validAmount(portion.size))
+                assertEquals(it.name, it.kcal * portion.size / 100, it.calories(portion.size), 1e-8)
+            }
         }
     }
 
@@ -87,5 +93,23 @@ class FoodTest {
         """)!!
         assertEquals(Measure.Servings, food.unit)
         assertEquals(160.0, food.calories(2.0), .01)
+    }
+
+    @Test fun useOneEnergyBasisForTheWholeScannedLabel() {
+        val label = Products.parse("3017620422003", """
+            {"product":{"product_name":"Cereal","serving_quantity":30,"serving_quantity_unit":"g",
+            "nutriments":{"energy-kcal_100g":250,"energy-kj_100g":1045,"energy-kcal_serving":75,
+                          "proteins_100g":10,"proteins_serving":3}}}
+        """)!!
+        val bowl = Entry(day = 1, kind = Kind.Food, amount = label.suggested * 2, food = label)
+        assertEquals(150.0, bowl.calories, .001)
+        assertEquals(6.0, Day(1, listOf(bowl), null).protein, .001)
+        val servingOnly = Products.parse("3017620422003", """
+            {"product":{"product_name":"Drink","serving_quantity":250,"serving_quantity_unit":"ml",
+            "nutriments":{"energy_serving":418.4,"carbohydrates_serving":25}}}
+        """)!!
+        assertEquals(Measure.Milliliters, servingOnly.unit)
+        assertEquals(50.0, servingOnly.calories(125.0), .001)
+        assertEquals(100.0, servingOnly.calories(servingOnly.suggested), .001)
     }
 }
