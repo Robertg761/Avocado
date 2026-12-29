@@ -1,8 +1,11 @@
 # Avocado changes
 
-## Unreleased
+## [0.1.0-alpha.2] - 2026-12-29
 
-- Daystride is now Avocado. Install the first Avocado APK from GitHub over Daystride to keep your journal and settings.
+- Daystride is now Avocado. Download the APK from this release and install it over Daystride to keep your journal and settings. Don’t uninstall Daystride first.
+- Set up a nutrition profile to estimate daily calories, protein, carbs and fat from your measurements, activity and weight goal.
+- Review the suggested targets or keep your current goals. You can edit or remove your profile in Settings.
+- If you don’t have a profile, setup opens on first launch after updating. Choose Not now to skip it for this session.
 
 ## [0.1.0-alpha.1] - 2026-12-29
 
