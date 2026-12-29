@@ -1,6 +1,7 @@
 package app.daystride
 
 import androidx.room.Room
+import androidx.room.testing.MigrationTestHelper
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -59,17 +60,20 @@ class DatabaseTest {
         dao.save(Entry(day = 3, kind = Kind.Food, amount = 200.0, food = newer))
         assertTrue(dao.findFood(newer.key)!!.pinned)
         assertEquals(160, dao.timeline(2).first()[2].kcal)
-        dao.change { it.copy(stepSource = StepSource.HealthConnect, dailyReminder = 345, appearance = Appearance.Dark) }
+        val profile = DietProfile(35, Sex.Female, 170.0, 70.0, ActivityLevel.Active, WeightGoal.Maintain)
+        dao.change { it.copy(stepSource = StepSource.HealthConnect, dailyReminder = 345, appearance = Appearance.Dark, profile = profile) }
         val backup = dao.backup()
         assertTrue(runCatching { dao.restore(backup.copy(format = "unsupported version")) }.isFailure)
         assertEquals(2, dao.allEntries().size)
         dao.clear()
         assertTrue(dao.allEntries().isEmpty())
+        assertNull(dao.current())
         dao.restore(backup)
         val restored = dao.timeline(3).first()
         assertEquals(160, restored[2].kcal)
         assertEquals(1000, restored[3].kcal)
         assertEquals(Appearance.Dark, restored.preferences.appearance)
+        assertEquals(profile, restored.preferences.profile)
         assertEquals(StepSource.Manual, restored.preferences.stepSource)
         assertNull(restored.preferences.dailyReminder)
         assertEquals(id, restored[2].entries.single().id)
@@ -97,5 +101,31 @@ class DatabaseTest {
         dao.change { it.copy(stepSource = StepSource.Phone) }
         dao.record(a.copy(value = 1888, day = 2))
         assertEquals(2, dao.timeline(2).first()[2].steps)
+    }
+}
+
+@RunWith(AndroidJUnit4::class)
+class MigrationTest {
+    @get:Rule val helper = MigrationTestHelper(InstrumentationRegistry.getInstrumentation(), JournalDatabase::class.java)
+
+    @Test fun upgradingPreservesTheJournalAndRequiresAProfileEvenAfterDismissingTheTip() = runBlocking {
+        val name = "profile-migration.db"
+        helper.createDatabase(name, 1).use {
+            it.execSQL("""INSERT INTO preferences VALUES
+                (1,2175,120,250,70,2000,8000,30,480,NULL,1,0,0,'Dark',12345,'Manual',0,1,NULL,1,1)""")
+            it.execSQL("INSERT INTO entries VALUES (1,42,'Water',250,720,'Lunch',NULL,'',NULL,NULL,'')")
+        }
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val db = Room.databaseBuilder(context, JournalDatabase::class.java, name).build()
+        helper.closeWhenFinished(db)
+        val migrated = db.journal().timeline(42).first()
+        with(migrated.preferences) {
+            assertNull(profile)
+            assertTrue(welcomeDismissed && privateScreen && usePounds)
+            assertEquals(Appearance.Dark, appearance)
+            assertEquals(2175, calories)
+            assertEquals(120, protein)
+        }
+        assertEquals(250.0, migrated[42].water, 0.0)
     }
 }

@@ -9,6 +9,8 @@ import kotlinx.serialization.json.Json
 class Converters {
     @TypeConverter fun foodToString(item: Food?): String? = item?.let { Json.encodeToString(it) }
     @TypeConverter fun stringToFood(data: String?): Food? = data?.let { Json.decodeFromString<Food>(it) }
+    @TypeConverter fun profileToString(profile: DietProfile?): String? = profile?.let { Json.encodeToString(it) }
+    @TypeConverter fun stringToProfile(data: String?): DietProfile? = data?.let { Json.decodeFromString<DietProfile>(it) }
 }
 
 @Dao
@@ -149,7 +151,11 @@ abstract class JournalDao {
     }
 }
 
-@Database(entities = [Entry::class, SavedFood::class, StepReading::class, Preferences::class, CounterSample::class], version = 1)
+@Database(
+    entities = [Entry::class, SavedFood::class, StepReading::class, Preferences::class, CounterSample::class],
+    version = 2,
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
+)
 @TypeConverters(Converters::class)
 abstract class JournalDatabase : RoomDatabase() {
     abstract fun journal(): JournalDao

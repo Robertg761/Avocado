@@ -38,7 +38,7 @@ fun Entry.valid() = id in 0 until Long.MAX_VALUE && day in dates && minute in 0.
 fun Preferences.valid() = id == 1 && accent in 0..0xFFFFFF && calories in 1..99999 && protein in 1..9999 &&
     carbs in 1..9999 && fat in 1..9999 && water in 1..30000 && steps in 1..999999 &&
     activity in 1..1440 && sleep in 1..1440 && (weightGoalKg == null || weightGoalKg in 0.1..1500.0) &&
-    (dailyReminder == null || dailyReminder in 0..1439)
+    (dailyReminder == null || dailyReminder in 0..1439) && (profile == null || profile.valid())
 
 @Serializable
 data class Backup(

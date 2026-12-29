@@ -15,6 +15,11 @@ class JournalUiTest {
         rule.waitUntil(15_000) { rule.onAllNodesWithText(name).fetchSemanticsNodes().isNotEmpty() }
     }
 
+    @Before fun deferSetup() {
+        waitText("Not now")
+        rule.onNodeWithText("Not now").performClick()
+    }
+
     @Test fun addEditAndDeleteBreakfast() {
         waitText("Calories left")
         rule.onNodeWithText("Food").performClick()

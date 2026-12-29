@@ -14,24 +14,37 @@ def adb(*args):
                           stderr=subprocess.STDOUT, text=True, timeout=90).stdout.strip()
 
 
-def ui(label, timeout=45):
+def ui(*labels, timeout=45):
     deadline = time.monotonic() + timeout
     while time.monotonic() < deadline:
         try:
             adb("shell", "uiautomator", "dump", "/sdcard/avocado-smoke.xml")
             root = ET.fromstring(adb("exec-out", "cat", "/sdcard/avocado-smoke.xml"))
             for node in root.iter("node"):
-                if label in (node.get("text"), node.get("content-desc")):
-                    return tuple(map(int, re.findall(r"\d+", node.get("bounds"))))
+                for label in labels:
+                    if label in (node.get("text"), node.get("content-desc")):
+                        return label, tuple(map(int, re.findall(r"\d+", node.get("bounds"))))
         except (ET.ParseError, subprocess.CalledProcessError):
             pass
         time.sleep(0.4)
-    raise AssertionError(f"Timed out waiting for {label!r}")
+    raise AssertionError(f"Timed out waiting for {labels!r}")
 
 
-def launch():
+def tap(bounds):
+    x1, y1, x2, y2 = bounds
+    adb("shell", "input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2))
+
+
+def launch(previous=False):
     adb("shell", "am", "start", "-W", "-n", PACKAGE + "/.MainActivity")
-    ui("Calories left")
+    # Older releases open directly to Today. Leave the profile absent to exercise the upgrade prompt.
+    label, bounds = ui("Not now", "Calories left")
+    if label == "Not now":
+        ui("About you")
+        tap(bounds)
+        ui("Calories left")
+    elif not previous:
+        raise AssertionError("Expected nutrition setup on a device without a profile")
 
 
 def main():
@@ -49,10 +62,9 @@ def main():
     adb("shell", "input", "keyevent", "KEYCODE_WAKEUP")
     adb("shell", "wm", "dismiss-keyguard")
     adb("install", "--no-incremental", args.previous or args.candidate)
-    launch()
+    launch(previous=bool(args.previous))
     ui("0 ml")
-    x1, y1, x2, y2 = ui("Add 250 ml of water")
-    adb("shell", "input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2))
+    tap(ui("Add 250 ml of water")[1])
     ui("250 ml")
     adb("shell", "am", "force-stop", PACKAGE)
     if args.previous:

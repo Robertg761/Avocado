@@ -20,6 +20,7 @@ enum class Tab(val icon: Int) {
 sealed class Page {
     data object Settings : Page()
     data object Theme : Page()
+    data object Profile : Page()
     data object Goals : Page()
     data object Steps : Page()
     data object Updates : Page()
@@ -62,6 +63,7 @@ class JournalModel(private val app: Application) : AndroidViewModel(app) {
     var tab by mutableStateOf(Tab.Today)
     var addMenu by mutableStateOf(false)
     var showCalendar by mutableStateOf(false)
+    var profileDeferred by mutableStateOf(false)
     var saving by mutableStateOf(false)
         private set
     private val messages = Channel<Feedback>(Channel.BUFFERED)
@@ -135,6 +137,20 @@ class JournalModel(private val app: Application) : AndroidViewModel(app) {
     }
 
     fun change(block: (Preferences) -> Preferences) = runAction { dao.change(block) }
+    fun saveProfile(profile: DietProfile, applyGoals: Boolean) = operation {
+        dao.change { it.withProfile(profile, applyGoals) }
+        // Initial setup sits above any pending widget shortcut. Only pop an explicit Settings page.
+        if (current == Page.Profile) backAfterSave()
+        message(if (applyGoals) "Profile and nutrition goals saved" else "Profile saved. Your goals are unchanged.")
+    }
+
+    fun removeProfile() = operation {
+        dao.change { it.copy(profile = null) }
+        profileDeferred = true
+        backAfterSave()
+        message("Profile removed. Your goals are unchanged.")
+    }
+
     fun saveGoals(block: (Preferences) -> Preferences) = operation {
         dao.change(block)
         backAfterSave()
@@ -254,6 +270,7 @@ class JournalModel(private val app: Application) : AndroidViewModel(app) {
 
     private fun stopExtras() {
         import = null
+        profileDeferred = false
         StepTracker.stop(app)
         Reminder.schedule(app, null)
         select(today())
