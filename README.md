@@ -1,0 +1,33 @@
+# Daystride
+
+A personal food and fitness journal for Android. Check your day at a glance, scan a barcode, and look back at your trends. Your journal lives on your phone. No account, ads or analytics.
+
+## Features
+
+- Calories, protein, carbs, fat and fiber across four meals. Search 7,793 foods offline, adjust portions, save favorites, or turn a meal into a recipe.
+- UPC and EAN camera scanning, typed barcode lookup and manual nutrition labels.
+- Daily steps from Health Connect, the phone’s step counter or a manual entry. A manual total overrides the device count for that day.
+- Workouts, a timer, hydration, weight, sleep, mood, notes and a daily reminder.
+- Interactive 7-, 30- and 90-day charts. Missing days are excluded from averages.
+- Six palettes, a custom color picker and light, dark or system appearance.
+- JSON backup and restore, CSV export, screen privacy and GitHub updates.
+
+## Build
+
+Use JDK 17 and Android SDK 36. The minimum supported Android version is 8.0 (API 26).
+
+```sh
+./gradlew assembleDebug testDebugUnitTest lintDebug
+python3 -m unittest discover -s scripts
+./gradlew connectedDebugAndroidTest  # on a disposable emulator
+```
+
+The debug package is `app.daystride.debug`. Release builds use `app.daystride`. The release signing key is outside this repository.
+
+## Privacy and data
+
+[Read the privacy notes](PRIVACY.md). Starting goals are editable examples. Food entries and device measurements can be incomplete. Daystride is a personal journal and does not provide medical advice.
+
+The offline library uses [USDA FoodData Central SR Legacy](https://fdc.nal.usda.gov/download-datasets/) from April 2018. The original CSV archive can be reprocessed with `python3 scripts/build_foods.py path/to/archive.zip`. Product information comes from [Open Food Facts contributors](https://world.openfoodfacts.org/data) under the Open Database License. Check the package before logging.
+
+[Plus Jakarta Sans](docs/licenses/PlusJakartaSans-OFL.txt) and [Lucide](docs/licenses/Lucide.txt) are bundled with their license notices.

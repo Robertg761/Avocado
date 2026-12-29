@@ -1,0 +1,9 @@
+* text=auto
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.sh text eol=lf
+# The last column can be an empty serving list.
+*.tsv text eol=lf whitespace=-blank-at-eol
+*.jar binary
+*.ttf binary
+*.png binary
