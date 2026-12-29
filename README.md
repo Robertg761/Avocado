@@ -14,7 +14,7 @@ A personal food and fitness journal for Android. Check your day at a glance, sca
 
 On Android 8.0 or newer, download the APK from the newest [release](https://github.com/Robertg761/Avocado/releases) and open it. If prompted, grant the app that opened the download permission to install it. No sign-in is required.
 
-**Upgrading from Daystride?** Version `0.1.0-alpha.1` still carries the old name. Its updater only recognizes the old repository. When an `Avocado-….apk` is available, download it from Releases and install it over Daystride to keep your journal. Existing JSON backups still work.
+**Upgrading from Daystride?** Version `0.1.0-alpha.1` still carries the old name. Its updater only recognizes the old repository. Download the Avocado APK from [Releases](https://github.com/Robertg761/Avocado/releases) and install it over Daystride to keep your journal. Don’t uninstall Daystride first. Existing JSON backups still work.
 
 For future versions, keep Avocado installed. Open **Settings → App updates** to check, download and confirm the update. **Include prereleases** is enabled for alpha updates. Use **Settings → Your data** to save a backup before changing phones or uninstalling.
 
