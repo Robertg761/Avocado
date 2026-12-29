@@ -54,8 +54,9 @@ class ProfileUiTest {
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             waitText("About you")
             rule.onNodeWithText("Calories left").assertDoesNotExist()
-            fill("Age", "17")
+            // Select before opening the keyboard so resizing the form can't move the tap target.
             select("Female")
+            fill("Age", "17")
             fill("Height", "170")
             fill("Weight", "70")
             rule.onNodeWithText("Continue").assertIsNotEnabled()
@@ -99,8 +100,8 @@ class ProfileUiTest {
         runBlocking { dao.store(before) }
         ActivityScenario.launch(MainActivity::class.java).use {
             waitText("About you")
-            fill("Age", "35")
             select("Male")
+            fill("Age", "35")
             fill("Height", "5")
             fill("Inches", "12")
             fill("Weight", "154")
