@@ -8,6 +8,7 @@ import app.daystride.data.HttpFailure
 import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.update
+import kotlinx.serialization.json.Json
 
 data class UpdateState(
     val checking: Boolean = false,
@@ -26,30 +27,42 @@ class UpdateController(context: Context, private val scope: CoroutineScope) {
     private var task: Job? = null
 
     fun check(previews: Boolean, automatic: Boolean = false) {
-        if (task?.isActive == true) return
+        if (task?.isActive == true || (automatic && BuildConfig.DEBUG)) return
         val now = System.currentTimeMillis()
-        if (automatic && (BuildConfig.DEBUG || state.value.release != null ||
-                now - prefs.getLong("checked", 0) in 0 until 86_400_000L && !prefs.getBoolean("available", false))) return
+        val fresh = now - prefs.getLong("checked", 0) in 0 until 86_400_000L &&
+            prefs.getString("installed", null) == installed && prefs.getBoolean("previews", true) == previews
+        val cached = Releases.cached(prefs.getString("asset", null), installed, previews)
+        if (automatic && fresh) {
+            // Restore the badge and any verified APK after process death, without another network call.
+            if (cached != null && state.value.release == null) task = scope.launch {
+                state.value = UpdateState(release = cached, ready = downloaded(cached))
+            }
+            return
+        }
         state.value = UpdateState(checking = true)
         task = scope.launch {
+            // Rate-limit failures too. A user-initiated check always bypasses this timestamp.
+            prefs.edit {
+                putLong("checked", now)
+                putString("installed", installed)
+                putBoolean("previews", previews)
+            }
             try {
                 val release = withContext(Dispatchers.IO) { Releases.fetch(installed, previews) }
-                val ready = withContext(Dispatchers.IO) {
-                    installer.clean(release)
-                    release != null && installer.verify(release)
-                }
-                prefs.edit {
-                    putLong("checked", now)
-                    putBoolean("available", release != null)
-                }
-                state.value = UpdateState(checked = true, release = release, ready = ready)
+                withContext(Dispatchers.IO) { installer.clean(release) }
+                prefs.edit { putString("asset", release?.let { Json.encodeToString(it) }) }
+                state.value = UpdateState(checked = true, release = release, ready = downloaded(release))
             } catch (e: Exception) {
                 if (e is CancellationException) throw e
                 val text = if (e is HttpFailure && e.status in listOf(403, 429))
                     "GitHub is limiting requests. Try again later." else "Couldn’t reach GitHub. Check your connection and try again."
-                state.value = UpdateState(message = text)
+                state.value = UpdateState(release = cached, ready = downloaded(cached), message = text)
             }
         }
+    }
+
+    private suspend fun downloaded(release: Release?) = release != null && withContext(Dispatchers.IO) {
+        runCatching { installer.verify(release) }.getOrDefault(false)
     }
 
     fun download() {

@@ -9,23 +9,58 @@ class FoodLibrary(reader: Reader) {
     private val rows = reader.useLines { lines ->
         lines.map { row ->
             val name = row.substringAfter('\t').substringBefore('\t')
-            normalize(name) to row
+            words(name) to row
         }.toList()
     }
 
     fun search(query: String, limit: Int = 60): List<Food> {
-        val tokens = normalize(query).split(' ').filter { it.isNotEmpty() }
-            .map { if (it.length > 3 && it.endsWith("s")) it.dropLast(1) else it }
-        return rows.asSequence()
-            .filter { (name, _) -> tokens.all { it in name } }
-            .take(if (tokens.isEmpty()) 12 else limit)
-            .map { parseRow(it.second) }.toList()
+        val terms = words(query)
+        if (terms.isEmpty()) return rows.take(minOf(12, limit)).map { parseRow(it.second) }
+        // Whole words first, then type-ahead matches. Preserve the staple order within each group.
+        val whole = mutableListOf<String>()
+        val prefix = mutableListOf<String>()
+        for ((name, row) in rows) {
+            if (terms.all { it in name }) {
+                whole.add(row)
+                if (whole.size >= limit) break
+            } else if (prefix.size < limit && matches(name, terms)) prefix.add(row)
+        }
+        return (whole + prefix).take(limit).map(::parseRow)
     }
 
     companion object {
-        private val separators = Regex("[^a-z0-9%]+")
-        fun normalize(name: String) = Normalizer.normalize(name.lowercase(Locale.ROOT), Normalizer.Form.NFD)
-            .replace(Regex("\\p{M}+"), "").replace(separators, " ").trim()
+        private val separators = Regex("[^\\p{L}\\p{N}%]+")
+        private val accents = Regex("\\p{M}+")
+        private fun words(name: String): List<String> =
+            Normalizer.normalize(name.lowercase(Locale.ROOT), Normalizer.Form.NFD)
+                .replace(accents, "").replace(separators, " ").trim().split(' ').filter(String::isNotEmpty)
+                .map { term ->
+                    val singular = when {
+                        term.length > 4 && term.endsWith("ies") -> term.dropLast(3) + "y"
+                        term.endsWith("toes") || term.endsWith("ches") -> term.dropLast(2)
+                        term.length > 3 && term.endsWith('s') && !term.endsWith("ss") && !term.endsWith("us") ->
+                            term.dropLast(1)
+                        else -> term
+                    }
+                    when (singular) {
+                        "yoghurt" -> "yogurt"
+                        "aubergine" -> "eggplant"
+                        "courgette" -> "zucchini"
+                        "garbanzo" -> "chickpea"
+                        else -> singular
+                    }
+                }
+
+        private fun matches(name: List<String>, terms: List<String>) = terms.all { term ->
+            name.any { it.startsWith(term) || (term == "berry" && it.endsWith("berry")) }
+        }
+
+        fun matchSaved(query: String): (Food) -> Boolean {
+            val terms = words(query)
+            return { food ->
+                terms.isEmpty() || matches(words("${food.name} ${food.brand} ${food.barcode.orEmpty()}"), terms)
+            }
+        }
 
         internal fun parseRow(row: String): Food {
             val raw = row.split('\t')

@@ -39,7 +39,7 @@ fun SettingsPage(model: JournalModel, state: Loaded) {
         }
         SectionTitle("Privacy and storage")
         SurfaceCard {
-            SwitchRow(R.drawable.ic_eye_off, "Screen privacy", "Block screenshots and hide the preview in Recents.", p.privateScreen) {
+            SwitchRow(R.drawable.ic_eye_off, "Screen privacy", "Block screenshots and hide Recents previews and widget totals.", p.privateScreen) {
                 model.change { before -> before.copy(privateScreen = it) }
             }
             Line(68.dp)
@@ -197,7 +197,7 @@ fun DataPage(model: JournalModel) {
                 if (!model.saving) restore.launch(arrayOf("application/json", "application/octet-stream", "text/plain"))
             }
             Line(67.dp)
-            InfoRow(R.drawable.ic_file_spreadsheet, "Export CSV", "Entries and step sources in metric units for a spreadsheet.") {
+            InfoRow(R.drawable.ic_file_spreadsheet, "Export CSV", "Entries and one step total per day in metric units.") {
                 if (!model.saving) createCsv.launch("$name.csv")
             }
         }
@@ -211,7 +211,7 @@ fun DataPage(model: JournalModel) {
     model.import?.let { backup ->
         Confirm(
             "Replace this journal?",
-            "The backup contains ${backup.entries.size} entries, ${backup.foods.size} saved foods and ${backup.readings.size} step records. Restoring replaces everything on this device. Reminders and automatic tracking will be off.",
+            "The backup contains ${backup.entries.size} entries, ${backup.foods.size} saved foods and ${backup.readings.size} step records. It will replace your Daystride journal and settings on this phone. Reminders and automatic tracking will be off.",
             "Restore", model::cancelImport, true, model::restore,
         )
     }

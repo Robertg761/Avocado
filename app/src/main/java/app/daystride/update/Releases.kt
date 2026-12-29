@@ -1,6 +1,7 @@
 package app.daystride.update
 
 import app.daystride.data.*
+import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.*
 
 /** The publishing workflow accepts the same ordered subset of SemVer. */
@@ -25,13 +26,18 @@ data class Version(
     }
 }
 
+@Serializable
 data class Release(
     val name: String,
-    val version: Version,
     val notes: String,
     val size: Long,
     val sha256: String,
 ) {
+    val version get() = requireNotNull(Version.parse(name))
+    init {
+        require(Version.parse(name) != null && notes.length <= 3000 && size in 1..150_000_000)
+        require(sha256.matches(Regex("[0-9a-f]{64}")))
+    }
     val url get() = "$REPOSITORY/releases/download/v$name/Daystride-$name.apk"
     val page get() = "$REPOSITORY/releases/tag/v$name"
 }
@@ -39,6 +45,13 @@ data class Release(
 object Releases {
     private const val API = "https://api.github.com/repos/$REPO/releases"
     private val sha = Regex("sha256:[0-9a-f]{64}")
+
+    fun cached(data: String?, installed: String, previews: Boolean): Release? {
+        if (data == null) return null
+        val current = Version.parse(installed) ?: return null
+        return runCatching { Json.decodeFromString<Release>(data) }.getOrNull()
+            ?.takeIf { it.version > current && (previews || !it.version.preview) }
+    }
 
     fun fetch(current: String, previews: Boolean): Release? {
         // GitHub's /latest endpoint omits alpha, beta, and RC builds.
@@ -57,26 +70,26 @@ object Releases {
         val installed = requireNotNull(Version.parse(current))
         return releases.mapNotNull { element ->
             val row = element as? JsonObject ?: return@mapNotNull null
-            if (row["draft"]?.jsonPrimitive?.booleanOrNull != false) return@mapNotNull null
+            if ((row["draft"] as? JsonPrimitive)?.booleanOrNull != false) return@mapNotNull null
             val tag = row.string("tag_name")
             if (!tag.startsWith('v')) return@mapNotNull null
             val name = tag.drop(1)
             val version = Version.parse(name) ?: return@mapNotNull null
             if (version <= installed || (!previews && version.preview)) return@mapNotNull null
-            if (row["prerelease"]?.jsonPrimitive?.booleanOrNull != version.preview) return@mapNotNull null
+            if ((row["prerelease"] as? JsonPrimitive)?.booleanOrNull != version.preview) return@mapNotNull null
             val file = "Daystride-$name.apk"
             val asset = (row["assets"] as? JsonArray)?.filterIsInstance<JsonObject>()?.singleOrNull {
                 it.string("name") == file && it.string("state") == "uploaded" &&
                     it.string("browser_download_url") == "$REPOSITORY/releases/download/$tag/$file"
             } ?: return@mapNotNull null
             val digest = asset.string("digest")
-            val bytes = asset["size"]?.jsonPrimitive?.longOrNull ?: return@mapNotNull null
+            val bytes = (asset["size"] as? JsonPrimitive)?.longOrNull ?: return@mapNotNull null
             if (!sha.matches(digest) || bytes !in 1..150_000_000) return@mapNotNull null
             val notes = row.string("body").substringBefore("<!-- install -->")
                 .lineSequence().filterNot { it.startsWith("#") || it.startsWith("![") }
                 .map { it.removePrefix("- ").replace("**", "").trim() }
                 .filter { it.isNotEmpty() }.joinToString("\n\n").take(3000).trim()
-            Release(name, version, notes, bytes, digest.substringAfter(':'))
+            Release(name, notes, bytes, digest.substringAfter(':'))
         }.maxByOrNull { it.version }
     }
 

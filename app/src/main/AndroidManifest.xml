@@ -15,6 +15,7 @@
         <package android:name="com.google.android.apps.healthdata"/>
     </queries>
     <application
+        android:name=".DaystrideApplication"
         android:allowBackup="false"
         android:dataExtractionRules="@xml/extraction_rules"
         android:fullBackupContent="false"
@@ -45,6 +46,12 @@
             </intent-filter>
         </activity-alias>
         <service android:name=".steps.StepService" android:exported="false" android:foregroundServiceType="health"/>
+        <receiver android:name=".DailyWidget" android:exported="false" android:label="@string/widget_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/daily_widget"/>
+        </receiver>
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.updates"

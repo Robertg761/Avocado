@@ -1,0 +1,33 @@
+<resources>
+    <string name="widget_title">Daystride daily summary</string>
+    <string name="widget_description">View today’s calories, steps and water, or scan a barcode. Screen privacy hides the totals.</string>
+    <string name="widget_private">Screen privacy is on. Tap to open your journal.</string>
+    <string name="widget_scan">Scan a barcode</string>
+    <string name="widget_kcal">kcal left</string>
+    <string name="widget_over">kcal over</string>
+    <string name="widget_water">Water</string>
+    <string name="widget_steps">Steps</string>
+    <style name="WidgetCaption">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#EDEAF9</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">9sp</item>
+        <item name="android:autoSizeMaxTextSize">12sp</item>
+        <item name="android:autoSizeStepGranularity">1sp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="WidgetNumber" parent="WidgetCaption">
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_height">26dp</item>
+        <item name="android:text">—</item>
+        <item name="android:layout_marginVertical">2dp</item>
+        <item name="android:autoSizeMinTextSize">11sp</item>
+        <item name="android:autoSizeMaxTextSize">21sp</item>
+    </style>
+</resources>

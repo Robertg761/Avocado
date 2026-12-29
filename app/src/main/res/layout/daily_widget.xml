@@ -1,0 +1,86 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/widget_background" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:src="@drawable/widget_background"
+        android:scaleType="fitXY" android:importantForAccessibility="no"/>
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/widget_hills" android:scaleType="fitXY" android:importantForAccessibility="no"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:paddingHorizontal="9dp" android:paddingTop="3dp" android:paddingBottom="6dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="40dp"
+            android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="9dp"
+            android:paddingEnd="0dp">
+            <TextView android:id="@+id/widget_title" style="@style/WidgetCaption"
+                android:layout_width="0dp" android:layout_weight="1"
+                android:autoSizeMaxTextSize="15sp" android:textColor="#FFFFFF"
+                android:gravity="start" android:text="@string/app_name"/>
+            <ImageButton android:id="@+id/widget_scan"
+                android:layout_width="48dp" android:layout_height="match_parent"
+                android:src="@drawable/ic_scan_barcode" android:tint="#FFFFFF"
+                android:background="@drawable/widget_action" android:contentDescription="@string/widget_scan"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/widget_totals" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:layout_marginTop="38dp"
+            android:baselineAligned="false" android:orientation="horizontal">
+        <LinearLayout
+            android:id="@+id/widget_kcal_button"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+            android:orientation="vertical" android:gravity="center"
+            android:background="@drawable/widget_action">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp"
+                android:importantForAccessibility="no" android:src="@drawable/ic_flame"
+                android:tint="#FFCA8B"/>
+            <TextView android:id="@+id/widget_kcal" style="@style/WidgetNumber"/>
+            <TextView android:id="@+id/widget_kcal_label" style="@style/WidgetCaption"
+                android:text="@string/widget_kcal"/>
+            <ProgressBar android:id="@+id/widget_kcal_progress"
+                style="?android:attr/progressBarStyleHorizontal" android:importantForAccessibility="no"
+                android:layout_width="match_parent" android:layout_height="5dp"
+                android:layout_marginTop="6dp" android:layout_marginHorizontal="12dp"
+                android:progressTint="#FFCA8B" android:progressBackgroundTint="#38FFFFFF"
+                android:progressDrawable="@drawable/widget_progress"/>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/widget_steps_button"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+            android:orientation="vertical" android:gravity="center"
+            android:background="@drawable/widget_action">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp"
+                android:importantForAccessibility="no" android:src="@drawable/ic_footprints"
+                android:tint="#DECEFF"/>
+            <TextView android:id="@+id/widget_steps" style="@style/WidgetNumber"/>
+            <TextView android:id="@+id/widget_steps_label" style="@style/WidgetCaption"
+                android:text="@string/widget_steps"/>
+            <ProgressBar android:id="@+id/widget_steps_progress"
+                style="?android:attr/progressBarStyleHorizontal" android:importantForAccessibility="no"
+                android:layout_width="match_parent" android:layout_height="5dp"
+                android:layout_marginTop="6dp" android:layout_marginHorizontal="12dp"
+                android:progressTint="#DECEFF" android:progressBackgroundTint="#38FFFFFF"
+                android:progressDrawable="@drawable/widget_progress"/>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/widget_water_button"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+            android:orientation="vertical" android:gravity="center"
+            android:background="@drawable/widget_action">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp"
+                android:importantForAccessibility="no" android:src="@drawable/ic_droplet"
+                android:tint="#ABE1FF"/>
+            <TextView android:id="@+id/widget_water" style="@style/WidgetNumber"/>
+            <TextView android:id="@+id/widget_water_label" style="@style/WidgetCaption"
+                android:text="@string/widget_water"/>
+            <ProgressBar android:id="@+id/widget_water_progress"
+                style="?android:attr/progressBarStyleHorizontal" android:importantForAccessibility="no"
+                android:layout_width="match_parent" android:layout_height="5dp"
+                android:layout_marginTop="6dp" android:layout_marginHorizontal="12dp"
+                android:progressTint="#ABE1FF" android:progressBackgroundTint="#38FFFFFF"
+                android:progressDrawable="@drawable/widget_progress"/>
+        </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/widget_privacy" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:layout_marginTop="38dp" android:visibility="gone"
+            android:gravity="center" android:paddingHorizontal="12dp" android:textSize="14sp"
+            android:textColor="#FFFFFF" android:text="@string/widget_private"/>
+    </FrameLayout>
+</FrameLayout>

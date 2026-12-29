@@ -28,7 +28,7 @@ class ApkInstaller(private val context: Context) {
     suspend fun download(release: Release, report: (Float) -> Unit) = withContext(Dispatchers.IO) {
         directory.mkdirs()
         clean()
-        val partial = File(directory, "incoming.part")
+        val partial = File.createTempFile("incoming-", ".part", directory)
         val request = connection(release.url)
         try {
             request.setRequestProperty("Accept-Encoding", "identity")
@@ -40,6 +40,7 @@ class ApkInstaller(private val context: Context) {
                     while (true) {
                         ensureActive()
                         val count = input.read(buffer)
+                        ensureActive()
                         if (count == -1) break
                         total += count
                         if (total > release.size) throw IOException("Unexpected download length")
@@ -49,6 +50,7 @@ class ApkInstaller(private val context: Context) {
                 }
             }
             val destination = apk(release)
+            ensureActive()
             check(partial.renameTo(destination))
             if (!verify(release)) {
                 destination.delete()

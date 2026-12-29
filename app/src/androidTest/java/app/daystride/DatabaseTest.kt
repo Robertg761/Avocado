@@ -3,6 +3,11 @@ package app.daystride
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import android.content.Context
+import android.widget.FrameLayout
+import android.widget.TextView
+import android.view.View
 import app.daystride.data.*
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
@@ -21,6 +26,30 @@ class DatabaseTest {
     }
 
     @After fun close() { db.close() }
+
+    @Test fun widgetUsesDailyTotalsAndClearsRecycledValuesForPrivacy() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        dao.save(Entry(day = 2, kind = Kind.Water, amount = 500.0))
+        dao.save(Entry(day = 1, kind = Kind.Water, amount = 250.0))
+        dao.save(Entry(day = 2, kind = Kind.Food, amount = 50.0, food = Food("Sample", 120.0)))
+        dao.save(Entry(day = 2, kind = Kind.Steps, amount = 4567.0))
+        val snapshot = dao.summary(2)
+        dao.change { it.copy(privateScreen = true) }
+        val private = dao.summary(2)
+        assertTrue(private.days.isEmpty())
+        InstrumentationRegistry.getInstrumentation().runOnMainSync {
+            val root = DailyWidget.views(context, snapshot, 2).apply(context, FrameLayout(context))
+            fun value(id: Int) = root.findViewById<TextView>(id).text.toString()
+            assertEquals("1,940", value(R.id.widget_kcal))
+            assertEquals("500", value(R.id.widget_water))
+            assertEquals("4,567", value(R.id.widget_steps))
+            DailyWidget.views(context, private, 2).reapply(context, root)
+            assertEquals(View.GONE, root.findViewById<View>(R.id.widget_totals).visibility)
+            assertEquals("", value(R.id.widget_kcal))
+            assertEquals("", value(R.id.widget_steps))
+            assertEquals("", value(R.id.widget_water))
+        }
+    }
 
     @Test fun editingFoodAndRestoringDoesNotRewriteOtherDays() = runBlocking {
         val first = Food("Sample", 320.0, protein = 15.0, barcode = "3017620422003")

@@ -1,5 +1,6 @@
 package app.daystride
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.WindowManager
 import androidx.activity.ComponentActivity
@@ -28,8 +29,28 @@ import kotlinx.coroutines.flow.collectLatest
 
 class MainActivity : ComponentActivity() {
     private val model by viewModels<JournalModel>()
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        openShortcut(intent)
+    }
+
+    private fun openShortcut(intent: Intent) {
+        val action = Shortcut.entries.firstOrNull { it.action == intent.action } ?: return
+        if (model.saving) return
+        model.select(today())
+        model.root(if (action == Shortcut.Food) Tab.Food else Tab.Today)
+        when (action) {
+            Shortcut.Scan -> model.push(Page.Scan())
+            Shortcut.Steps -> model.push(Page.Steps)
+            Shortcut.Water -> model.push(Page.Edit(Kind.Water))
+            Shortcut.Food, Shortcut.Today -> Unit
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        if (savedInstanceState == null) openShortcut(intent)
         enableEdgeToEdge()
         window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
         setContent {

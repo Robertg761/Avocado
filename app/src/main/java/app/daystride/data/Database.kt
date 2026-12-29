@@ -22,6 +22,19 @@ abstract class JournalDao {
     @Query("SELECT * FROM steps WHERE day BETWEEN :start AND :end")
     abstract fun steps(start: Long, end: Long): Flow<List<StepReading>>
 
+    @Query("SELECT * FROM entries WHERE day = :day AND kind IN ('Food', 'Water', 'Steps')")
+    abstract suspend fun summaryEntries(day: Long): List<Entry>
+
+    @Query("SELECT * FROM steps WHERE day = :day")
+    abstract suspend fun summaryReadings(day: Long): List<StepReading>
+
+    @Transaction
+    open suspend fun summary(day: Long): Timeline {
+        val preferences = current() ?: Preferences()
+        if (preferences.privateScreen) return Timeline(preferences, emptyMap(), emptyList())
+        return timelineOf(preferences, summaryEntries(day), summaryReadings(day), emptyList(), null)
+    }
+
     @Query("SELECT * FROM foods ORDER BY lastUsed DESC")
     abstract fun saved(): Flow<List<SavedFood>>
 

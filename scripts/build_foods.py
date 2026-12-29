@@ -67,6 +67,14 @@ def main(source):
         name = re.sub(r'^(extra small|extra large|small|medium|large) \(.*', r'\1', name)
         if quantity != 1 and quantity > 0:
             name = f"{quantity:g} {name}"
+        name = {
+            "0.5 breast, bone and skin removed": "Half breast, boneless and skinless",
+            "avocado, NS as to Florida or California": "Whole avocado",
+            "0.5 fillet": "Half fillet",
+            "0.5 cup": "Half cup",
+            "0.33 cup": "Third cup",
+            "0.25 cup": "Quarter cup",
+        }.get(name, name)
         if len(name) > 65 or name.startswith("unit (yield"):
             continue
         portions[key].append((name, weight))

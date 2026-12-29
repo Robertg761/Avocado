@@ -62,4 +62,24 @@ class UpdateTest {
             valid.replace(".apk", ".apk?token=abc"),
         ).forEach { assertNull(select(it)) }
     }
+
+    @Test fun cachedOfferIsRevalidatedOnColdStart() {
+        val release = select(row(newest))!!
+        val encoded = Json.encodeToString(release)
+        assertEquals(release, Releases.cached(encoded, current, true))
+        assertNull(Releases.cached(encoded, newest, true))
+        assertNull(Releases.cached(encoded, current, false))
+        assertNull(Releases.cached(encoded.replace(newest, "../bad"), current, true))
+        assertNull(Releases.cached(encoded.replace("1234567", "0"), current, true))
+        assertNull(Releases.cached(encoded.replace("abab", "xxxx"), current, true))
+        assertNull(Releases.cached("not JSON", current, true))
+    }
+
+    @Test fun skipMalformedRowsAndHideInstallerInstructions() {
+        val valid = row(newest).replace("Better imports", "Better imports\\n<!-- install -->\\nDownload APK")
+        val malformed = row("1.0.0").replace("1234567", "[]")
+        val release = select(malformed, valid)!!
+        assertEquals(newest, release.name)
+        assertEquals("Better imports", release.notes)
+    }
 }

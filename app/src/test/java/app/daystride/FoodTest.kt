@@ -27,6 +27,13 @@ class FoodTest {
         val banana = library.search("bananas").first()
         assertEquals(118.0, banana.suggested, 0.001)
         assertEquals(105.02, banana.calories(banana.suggested), 0.001)
+        assertEquals(171711, library.search("blueberry").first().fdcId)
+        assertEquals(170894, library.search("greek yoghurt").first().fdcId)
+        assertEquals(173904, library.search("oats").first().fdcId)
+        assertEquals(170093, library.search("baked potatoes").first().fdcId)
+        assertFalse(library.search("oats").any { it.name.contains("goat", true) })
+        assertFalse(library.search("apple").any { it.name.startsWith("Pineapple") })
+        assertTrue(FoodLibrary.matchSaved("cafe apples")(Food("Café apple pie", 300.0)))
     }
 
     @Test fun decodeRenderedBarcodesAndRotatedSensorBuffers() {

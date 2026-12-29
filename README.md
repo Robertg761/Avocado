@@ -2,6 +2,20 @@
 
 A personal food and fitness journal for Android. Check your day at a glance, scan a barcode, and look back at your trends. Your journal lives on your phone. No account, ads or analytics.
 
+[**Download for Android**](https://github.com/Robertg761/Daystride/releases) · [What’s new](CHANGELOG.md) · [Privacy](PRIVACY.md)
+
+<p>
+  <img src="docs/screenshots/today.png" width="32%" alt="Light dashboard with food, water, steps and a painted sunset">
+  <img src="docs/screenshots/night.png" width="32%" alt="Dark dashboard with a moonlit landscape">
+  <img src="docs/screenshots/appearance.png" width="32%" alt="Six color palettes and a custom color picker">
+</p>
+
+## Install the alpha
+
+On Android 8.0 or newer, open [Releases](https://github.com/Robertg761/Daystride/releases), download the newest `Daystride-….apk` asset and open it. If prompted, grant the app that opened the download permission to install it. No sign-in is required.
+
+For future versions, keep Daystride installed. Open **Settings → App updates** to check, download and confirm the update. **Include prereleases** is enabled for alpha updates. Use **Settings → Your data** to save a backup before changing phones or uninstalling.
+
 ## Features
 
 - Calories, protein, carbs, fat and fiber across four meals. Search 7,793 foods offline, adjust portions, save favorites, or turn a meal into a recipe.
@@ -9,8 +23,24 @@ A personal food and fitness journal for Android. Check your day at a glance, sca
 - Daily steps from Health Connect, the phone’s step counter or a manual entry. A manual total overrides the device count for that day.
 - Workouts, a timer, hydration, weight, sleep, mood, notes and a daily reminder.
 - Interactive 7-, 30- and 90-day charts. Missing days are excluded from averages.
-- Six palettes, a custom color picker and light, dark or system appearance.
+- Six palettes, a custom color picker with hex input and light, dark or system appearance.
+- An optional home-screen widget with your calorie balance, steps, hydration and a barcode shortcut.
 - JSON backup and restore, CSV export, screen privacy and GitHub updates.
+
+<p>
+  <img src="docs/screenshots/food.png" width="32%" alt="Meal-by-meal food diary">
+  <img src="docs/screenshots/activity.png" width="32%" alt="Activity and wellbeing summary">
+  <img src="docs/screenshots/dark-trends.png" width="32%" alt="Interactive 30-day step chart">
+</p>
+
+Screenshots show sample entries. A new journal starts empty.
+
+## Getting started
+
+- Set goals and units in **Settings → Goals and units**. Choose **Appearance** for a live theme preview.
+- Tap the scanner at the top of **Today** or **Food**. If a product is missing, enter the nutrition label once and Daystride will remember it after you log it.
+- Tap **Steps** to connect Health Connect or a phone step sensor. The phone sensor starts with a baseline and counts new activity. You can enter daily totals on any phone.
+- Long-press an empty space on the Android home screen, open **Widgets** and choose **Daystride daily summary**. Screen privacy hides these totals.
 
 ## Build
 
@@ -22,7 +52,7 @@ python3 -m unittest discover -s scripts
 ./gradlew connectedDebugAndroidTest  # on a disposable emulator
 ```
 
-The debug package is `app.daystride.debug`. Release builds use `app.daystride`. The release signing key is outside this repository.
+The debug package is `app.daystride.debug`. Release builds use `app.daystride`. The release signing key is outside this repository. See [publishing and verification](docs/RELEASING.md) for version bumps, signed builds and upgrade tests.
 
 ## Privacy and data
 

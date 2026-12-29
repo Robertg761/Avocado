@@ -2,16 +2,16 @@
 171287	Egg, whole	143	12.56	0.72	9.51	0	large	50	extra large	56	cup (4.86 large eggs)	243	jumbo	63	medium	44	small	38
 171688	Apple, with skin	52	0.26	13.81	0.17	2.4	medium	182	cup, quartered or chopped	125	cup slices	109	large	223	small	149	extra small	101
 170894	Greek yogurt, plain nonfat	59	10.19	3.6	0.39	0	container	170
-173904	Rolled oats, dry	379	13.15	67.7	6.52	10.1	cup	81	0.33 cup	27
-171477	Chicken breast, roasted	165	31.02	0	3.57	0	0.5 breast, bone and skin removed	86	cup, chopped or diced	140
+173904	Rolled oats, dry	379	13.15	67.7	6.52	10.1	cup	81	Third cup	27
+171477	Chicken breast, roasted	165	31.02	0	3.57	0	Half breast, boneless and skinless	86	cup, chopped or diced	140
 168878	White rice, cooked	130	2.69	28.17	0.28	0.4	cup	158
 172688	Whole wheat bread	252	12.45	42.71	3.5	6	slice	32	oz	28.35
-171705	Avocado	160	2	8.53	14.66	6.7	avocado, NS as to Florida or California	201	cup, cubes	150	cup, pureed	230	cup, sliced	146
+171705	Avocado	160	2	8.53	14.66	6.7	Whole avocado	201	cup, cubes	150	cup, pureed	230	cup, sliced	146
 171890	Coffee, black	1	0.12	0	0.02	0	cup (8 fl oz)	237	fl oz	29.6	6 fl oz	178
 171711	Blueberries	57	0.74	14.49	0.33	2.4	cup	148	50 berries	68
 172470	Peanut butter, smooth, unsalted	598	22.21	22.31	51.36	5	2 tbsp	32	cup	258
 171267	Milk, 2%	50	3.3	4.8	1.98	0	cup	244	fl oz	30.5	quart	976
-175168	Atlantic salmon, farmed, cooked	206	22.1	0	12.35	0	3 oz	85	0.5 fillet	178
+175168	Atlantic salmon, farmed, cooked	206	22.1	0	12.35	0	3 oz	85	Half fillet	178
 170379	Broccoli, raw	34	2.82	6.64	0.37	2.6	cup chopped	91	bunch	608	spear (about 5" long)	31	stalk	151	0.5 cup, chopped or diced	44
 170567	Almonds	579	21.15	21.55	49.93	12.5	oz (23 whole kernels)	28.35	cup, whole	143	cup, sliced	92	cup, slivered	108	cup, ground	95	almond	1.2
 171265	Whole milk	61	3.15	4.8	3.25	0	cup	244	fl oz	30.5	tbsp	15	quart	976
@@ -20,7 +20,7 @@
 173905	Oatmeal, cooked with water	71	2.54	12	1.52	1.7	cup	234	tbsp	14.6	0.75 cup	175
 169704	Brown rice, cooked	123	2.74	25.58	0.97	1.6	cup	202
 171413	Olive oil	884	0	0	100	0	tablespoon	13.5	cup	216	tsp	4.5
-172475	Firm tofu, raw	144	17.27	2.78	8.72	2.3	0.5 cup	126	0.25 block	81
+172475	Firm tofu, raw	144	17.27	2.78	8.72	2.3	Half cup	126	0.25 block	81
 168917	Quinoa, cooked	120	4.4	21.3	1.92	2.8	cup	185
 173757	Chickpeas, boiled	164	8.86	27.42	2.59	7.6	cup	164
 168462	Spinach, raw	23	2.86	3.63	0.39	2.2	cup	30	bunch	340	leaf	10	package (10 oz)	284
@@ -71,7 +71,7 @@
 170286	Buckwheat	343	13.25	71.5	3.4	10	cup	170
 171015	Oil, palm	884	0	0	100	0	tbsp	13.6	cup	216	tsp	4.5
 173021	Figs, raw	74	0.75	19.18	0.3	2.9	large	64	medium	50	small	40
-167783	Rowal, raw	111	2.3	23.9	2	6.2	0.5 cup	114
+167783	Rowal, raw	111	2.3	23.9	2	6.2	Half cup	114
 168155	Limes, raw	30	0.7	10.54	0.2	2.8	fruit (2" dia)	67
 169118	Pears, raw	57	0.36	15.23	0.14	3.1	cup, slices	140	cup, cubes	161	small	148	medium	178	large	230
 169145	Beets, raw	43	1.61	9.56	0.17	2.8	cup	136	beet (2" dia)	82
@@ -87,7 +87,7 @@
 167722	Tofu yogurt	94	3.5	15.96	1.8	0.2	cup	262
 167743	Syrup, Cane	269	0	73.14	0	0	serving	21
 167780	Prune puree	257	2.1	65.1	0.2	3.3	2 tbsp	36
-167953	Fruit syrup	341	0	85.13	0	0.1	cup	334	0.25 cup	84
+167953	Fruit syrup	341	0	85.13	0	0.1	cup	334	Quarter cup	84
 168151	Jujube, raw	79	1.2	20.23	0.2	
 168176	Feijoa, raw	61	0.71	15.21	0.42	6.4	cup, pureed	243	fruit without peel	42	cup 1/2" chunks	205
 168412	Endive, raw	17	1.25	3.35	0.2	3.1	0.5 cup, chopped	25	head	513
@@ -112,7 +112,7 @@
 167754	Pummelo, raw	38	0.76	9.62	0.04	1	cup, sections	190	fruit without refuse	609
 167758	Rhubarb, raw	21	0.9	4.54	0.2	1.8	cup, diced	122	stalk	51
 167761	Soursop, raw	66	1	16.84	0.3	3.3	cup, pulp	225	fruit (7" x 5-1/4" dia)	625
-167782	Abiyuch, raw	69	1.5	17.6	0.1	5.3	0.5 cup	114
+167782	Abiyuch, raw	69	1.5	17.6	0.1	5.3	Half cup	114
 168163	Quinces, raw	57	0.4	15.3	0.1	1.9	fruit without refuse	92
 168170	Roselle, raw	49	0.96	11.31	0.64		cup, without refuse	57
 168446	Potato flour	357	6.9	83.1	0.34	5.9	cup	160
@@ -121,7 +121,7 @@
 168918	Teff, cooked	101	3.87	19.86	0.65	2.8	cup	252
 169086	Litchis, raw	66	0.83	16.53	0.44	1.3	cup	190	fruit without refuse	9.6
 169089	Longans, raw	60	1.31	15.14	0.1	1.1	fruit without refuse	3.2
-169387	Arugula, raw	25	2.58	3.65	0.66	1.6	leaf	2	0.5 cup	10
+169387	Arugula, raw	25	2.58	3.65	0.66	1.6	leaf	2	Half cup	10
 169398	Epazote, raw	32	0.33	7.44	0.52	3.8	tbsp	0.8	sprig	2
 169660	Syrups, malt	318	6.2	71.3	0	0	cup	332	tbsp	21
 169721	Wheat, durum	339	13.68	71.13	2.47		cup	192
@@ -271,7 +271,7 @@
 173670	Fish, ling, raw	87	18.99	0	0.64	0	3 oz	85	fillet	193
 173700	Fish, spot, raw	123	18.51	0	4.9	0	fillet	64	3 oz	85
 173857	Bologna, turkey	209	11.42	4.68	16.05	0.5	0.99 oz 1 serving	28	serving	28	package	454
-174523	Sauce, barbecue	172	0.82	40.77	0.63	0.9	tbsp	17	0.5 cup	143	cup	279
+174523	Sauce, barbecue	172	0.82	40.77	0.63	0.9	tbsp	17	Half cup	143	cup	279
 175141	Fish, scup, raw	105	18.88	0	2.73	0	3 oz	85	oz, boneless	28.35	fillet	64	cup	166
 167636	Tamales (Navajo)	153	6.28	18.12	6.12	3.1	piece	186
 167747	Lemon juice, raw	22	0.35	6.9	0.24	0.3	cup	244	fl oz	30.5	lemon yields	48	wedge yields	5.9
@@ -376,12 +376,12 @@
 173443	Sour cream, light	136	3.5	7.1	10.6	0	tablespoon	12	cup	230
 173474	Peppermint, fresh	70	3.75	14.89	0.94	8	2 leaves	0.1	2 tbsp	3.2
 173578	Fish oil, sardine	902	0	0	100	0	tbsp	13.6	tsp	4.5	cup	218
-173775	SILK Nog, soymilk	74	2.46	12.3	1.64	0	0.5 cup	122
+173775	SILK Nog, soymilk	74	2.46	12.3	1.64	0	Half cup	122
 173946	Blackberries, raw	43	1.39	9.61	0.49	5.3	cup	144
 174269	Sausage, meatless	255	20.28	8.09	18.16	2.8	link	25	patty	38	slice	28
 174370	Lamb, ground, raw	282	16.56	0	23.41	0	oz	28.35	4 oz	113
 174483	Ostrich, fan, raw	117	21.81	0	2.65	0	serving ( cooked from 4oz raw)	85	oz	28.35
-174596	Liverwurst spread	305	12.38	5.89	25.45	2.5	0.25 cup	55
+174596	Liverwurst spread	305	12.38	5.89	25.45	2.5	Quarter cup	55
 174597	Roast beef spread	223	15.27	3.73	16.28	0.2	serving .25 cup	57
 174988	Croissants, apple	254	7.4	37.1	8.7	2.5	oz	28.35	croissant, medium	57
 175290	Veal, ground, raw	197	18.58	0	13.06	0	3 oz	85	oz	28.35	4 oz	113
@@ -439,7 +439,7 @@
 172444	Soy flour, low-fat	372	49.81	30.63	8.9	16	cup, stirred	88	tbsp	5.5
 172752	Croutons, seasoned	465	10.8	63.5	18.3	5	0.5 oz	14.2	cup	40	package, fast food	10	4 cubes	1
 172800	Taco shells, baked	476	6.41	63.49	21.79	6.7	shell	12.9	taco	12.7	medium	13.3	large	21	miniature (3" dia)	5	oz	28.35
-173671	Fish, lingcod, raw	85	17.66	0	1.06	0	3 oz	85	0.5 fillet	193
+173671	Fish, lingcod, raw	85	17.66	0	1.06	0	3 oz	85	Half fillet	193
 173776	SILK Chai, soymilk	53	2.47	7.82	1.44	0	cup	243
 173869	Liver cheese, pork	304	15.2	2.1	25.6	0	oz	28.35	slice	38
 174289	Hummus, commercial	237	7.78	15	17.82	5.5	tbsp	15	cup	246
@@ -495,7 +495,7 @@
 173577	Fish oil, cod liver	902	0	0	100	0	tsp	4.5	tbsp	13.6	cup	218
 173675	Fish, milkfish, raw	148	20.53	0	6.73	0	3 oz	85
 173676	Fish, monkfish, raw	76	14.48	0	1.52	0	3 oz	85
-173705	Fish, tilefish, raw	96	17.5	0	2.31	0	3 oz	85	0.5 fillet	193
+173705	Fish, tilefish, raw	96	17.5	0	2.31	0	3 oz	85	Half fillet	193
 173777	SILK Mocha, soymilk	58	2.06	9.05	1.44	0	cup	243
 174275	Soy flour, defatted	327	51.46	33.92	1.22	17.5	cup	105	tbsp	6.6
 174276	Soy protein isolate	335	88.32	0	3.39	0	oz	28.35
@@ -536,7 +536,7 @@
 169893	Bacon bits, meatless	476	32	28.6	25.9	10.2	tbsp	7
 169925	Tangerine juice, raw	43	0.5	10.1	0.2	0.2	cup	247	fl oz	30.9
 169928	Peaches, yellow, raw	39	0.91	9.54	0.25	1.5	cup slices	154	small	130	medium	150	large	175	extra large	224
-170075	Chives, freeze-dried	311	21.2	64.29	3.5	26.2	tbsp	0.2	0.25 cup	0.8
+170075	Chives, freeze-dried	311	21.2	64.29	3.5	26.2	tbsp	0.2	Quarter cup	0.8
 170090	Seaweed, agar, dried	306	6.21	80.88	0.3	7.7
 170284	Barley, pearled, raw	352	9.91	77.72	1.16	15.6	cup	200
 170300	Fast foods, coleslaw	153	0.95	14.89	9.91	1.9	cup	191	package	116
@@ -575,7 +575,7 @@
 174956	Cookies, gingersnaps	416	5.6	76.9	9.8	2.2	oz	28.35	cookie	7	large	32
 174981	Crackers, rusk toast	407	13.5	72.3	7.2		0.5 oz	14.2	rusk	10
 175030	Rolls, dinner, wheat	273	8.6	46	6.3	3.8	roll (1 oz)	28
-175134	Fish, sablefish, raw	195	13.41	0	15.3	0	3 oz	85	0.5 fillet	193
+175134	Fish, sablefish, raw	195	13.41	0	15.3	0	3 oz	85	Half fillet	193
 175224	SILK Coffee, soymilk	62	2.06	10.29	1.44	0	cup	243
 175303	Game meat, goat, raw	109	20.6	0	2.31	0	oz	28.35	lb	453.6
 167672	DENNY'S, french fries	282	3.41	35.2	14.13	3.5	serving	165
@@ -593,7 +593,7 @@
 168572	Cabbage, napa, cooked	12	1.1	2.23	0.17		cup	109
 168772	Egg custards, dry mix	410	6.9	82.8	6.4	0	package (3 oz)	85	portion, amount to make 1/2 cup	21
 168809	Ice creams, chocolate	216	3.8	28.2	11	1.2	individual (3.5 fl oz)	58	0.5 cup (4 fl oz)	66
-168854	Snacks, potato sticks	522	6.7	53.3	34.4	3.4	oz	28.35	0.5 cup	18
+168854	Snacks, potato sticks	522	6.7	53.3	34.4	3.4	oz	28.35	Half cup	18
 169107	Papaya nectar, canned	57	0.17	14.51	0.15	0.6	cup	250	fl oz	31.2
 169225	Cucumber, peeled, raw	10	0.59	2.16	0.16	0.7	cup, pared, chopped	133	cup, sliced	119	large	280	medium	201	slice	7	small	158	stick (4" long)	9
 169226	Dandelion greens, raw	45	2.7	9.2	0.7	3.5	cup, chopped	55
@@ -616,8 +616,8 @@
 170204	Beef, cured, pastrami	147	21.8	0.36	5.82	0	package, 2.5 oz	71	slice (1 oz)	28
 170382	Broccoli raab, cooked	25	3.83	3.12	0.52	2.8	bunch cooked	437
 170383	Brussels sprouts, raw	43	3.38	8.95	0.3	3.8	cup	88	sprout	19
-170404	Chicory, witloof, raw	17	0.9	4	0.1	3.1	head	53	0.5 cup	45
-170486	Parsley, freeze-dried	271	31.3	42.38	5.2	32.7	tbsp	0.4	0.25 cup	1.4
+170404	Chicory, witloof, raw	17	0.9	4	0.1	3.1	head	53	Half cup	45
+170486	Parsley, freeze-dried	271	31.3	42.38	5.2	32.7	tbsp	0.4	Quarter cup	1.4
 170502	Tomatoes, orange, raw	16	1.16	3.18	0.19	0.9	cup, chopped	158	tomato	111
 170590	Nuts, pilinuts, dried	719	10.8	3.98	79.55		cup	120	oz (15 kernels)	28.35
 170593	Nuts, walnuts, glazed	500	8.28	47.59	35.71	3.6	oz	28
@@ -629,7 +629,7 @@
 170933	Spices, pepper, white	296	10.4	68.61	2.12	26.2	tsp, ground	2.4	tbsp, ground	7.1
 171119	Chicken, feet, boiled	215	19.4	0.2	14.6	0	3 oz	85	lb	453.6
 171165	Soup, onion, dry, mix	293	7.48	65.07	0.34	6.6	serving 1 tbsp	7.5	packet	39
-171168	Gravy, au jus, canned	16	1.2	2.5	0.2	0	0.25 cup	59	can	298
+171168	Gravy, au jus, canned	16	1.2	2.5	0.2	0	Quarter cup	59	can	298
 171257	Cream, sour, cultured	198	2.44	4.63	19.35	0	tbsp	12	cup	230
 171288	Cheese, Mexican blend	384	23.54	0.13	32.14	0	0.25 cup shredded	28
 171306	Ice cream sundae cone	254	3	28.89	14	1
@@ -646,7 +646,7 @@
 172749	Crackers, whole-wheat	427	10.58	69.55	14.13	10.3	serving	28	6 crackers, Triscuits, regular size	28	cracker	4.6	0.5 oz	14.2	cup, crushed	94	10 Triscuit Bits	10
 172754	Danish pastry, cheese	374	8	37.2	21.9	1	oz	28.35	pastry	71
 172835	Emu, inside drum, raw	108	22.22	0	1.49	0	3 oz	85	inside drum	572
-173343	Potato salad with egg	157	1.96	16.18	9.4	1.3	0.5 cup	125
+173343	Potato salad with egg	157	1.96	16.18	9.4	1.3	Half cup	125
 173412	Butter oil, anhydrous	876	0.28	0	99.48	0	tbsp	12.8	cup	205
 173472	Horseradish, prepared	48	1.18	11.29	0.69	3.3	tsp	5	tbsp	15
 173779	SILK Peach soy yogurt	94	2.35	18.82	1.18	0.6	container	170
@@ -671,7 +671,7 @@
 168149	Fish, mackerel, salted	305	18.5	0	25.1	0	piece (5-1/2" x 1-1/2" x 1/2")	80	cubic inch, boneless	17	cup, cooked	136
 168427	Lentils, sprouted, raw	106	8.96	22.14	0.55		cup	77
 168431	Lettuce, red leaf, raw	13	1.33	2.26	0.22	0.9	cup shredded	28	leaf inner	2.6	leaf outer	17	head	309
-168560	Pickle relish, hot dog	91	1.5	23.35	0.46	1.5	tbsp	15	0.5 cup	122
+168560	Pickle relish, hot dog	91	1.5	23.35	0.46	1.5	tbsp	15	Half cup	122
 168569	Hearts of palm, canned	28	2.52	4.62	0.62	2.4	cup	146	piece	33
 168576	Peppers, jalapeno, raw	29	0.91	6.5	0.37	2.8	cup, sliced	90	pepper	14
 168580	Mushrooms, oyster, raw	33	3.31	6.09	0.41	2.3	large	148	small	15	cup sliced	86
@@ -689,7 +689,7 @@
 169814	Agave, raw (Southwest)	68	0.52	16.23	0.15	6.6
 169882	Chewing gum, sugarless	268	0	94.8	0.4	2.4	piece	2
 170070	Winged bean tuber, raw	148	11.6	28.1	0.9	
-170082	Shallots, freeze-dried	348	12.3	80.7	0.5	15.7	tbsp	0.9	0.25 cup	3.6
+170082	Shallots, freeze-dried	348	12.3	80.7	0.5	15.7	tbsp	0.9	Quarter cup	3.6
 170161	Nuts, beechnuts, dried	576	6.2	33.5	50		oz	28.35
 170162	Nuts, cashew nuts, raw	553	18.22	30.19	43.85	3.3	oz	28.35
 170187	Nuts, walnuts, english	654	15.23	13.71	65.21	6.7	cup, chopped	117	cup, ground	80	cup, in shell, edible yield (7 nuts)	28	cup shelled (50 halves)	100	cup pieces or chips	120	oz (14 halves)	28.35
@@ -713,7 +713,7 @@
 171326	Spices, nutmeg, ground	525	5.84	49.29	36.31	20.8	tsp	2.2	tbsp	7
 171328	Spices, oregano, dried	265	9	68.92	4.28	42.5	tsp, leaves	1	tsp, ground	1.8
 171506	Turkey, Ground, cooked	203	27.37	0	10.4	0	3 oz	85	patty (4 oz, raw) (yield after cooking)	82	unit, yield from 1 lb raw	330
-171665	Cereals, WHEATENA, dry	357	13.1	75.6	2.9	12.8	0.33 cup (1 NLEA serving)	40	cup	141	0.25 cup	35
+171665	Cereals, WHEATENA, dry	357	13.1	75.6	2.9	12.8	0.33 cup (1 NLEA serving)	40	cup	141	Quarter cup	35
 171707	Avocados, raw, Florida	120	2.23	7.82	10.06	5.6	cup, pureed	230	fruit without skin and seeds	304
 171724	Currants, zante, dried	290	3.43	76.98	0.22	4.4	cup	144
 171850	Bread, wheat, sprouted	188	13.16	33.88	0	5.3	slice 1 serving	38
@@ -732,7 +732,7 @@
 173160	Snacks, shrimp cracker	426	7.14	59.09	17.86	5.6	serving	28
 173298	McDONALD'S, Hash Brown	271	2.48	28.56	16.3	2.8	serving 1 patty	53
 173429	Egg substitute, powder	444	55.5	21.8	13	0	0.35 oz	9.9	0.7 oz	20
-173677	Fish, pout, ocean, raw	79	16.64	0	0.91	0	3 oz	85	0.5 fillet	176
+173677	Fish, pout, ocean, raw	79	16.64	0	0.91	0	3 oz	85	Half fillet	176
 173873	Bologna, chicken, pork	336	10.31	4.19	30.61	0	serving	28	slice	28
 174267	Peanut flour, defatted	327	52.2	34.7	0.55	15.8	cup	60	oz	28.35
 174288	Chickpea flour (besan)	387	22.39	57.82	6.69	10.8	cup	92
@@ -774,7 +774,7 @@
 170004	Onions, yellow, sauteed	123	0.95	7.86	10.8	1.7	cup chopped	87
 170091	Seaweed, spirulina, raw	26	5.92	2.42	0.39	0.4
 170169	Nuts, coconut meat, raw	354	3.33	15.23	33.49	9	cup, shredded	80	medium	397	piece (2" x 2" x 1/2")	45
-170277	Sweetener, syrup, agave	310	0.09	76.37	0.45	0.2	tsp	6.9	0.25 cup	55
+170277	Sweetener, syrup, agave	310	0.09	76.37	0.45	0.2	tsp	6.9	Quarter cup	55
 170285	Barley, pearled, cooked	123	2.26	28.22	0.44	3.8	cup	157
 170478	Winged bean leaves, raw	74	5.85	14.1	1.1	
 170543	Taro, cooked, with salt	142	0.52	34.6	0.11	5.1	cup slices	132
@@ -785,7 +785,7 @@
 170928	Spices, marjoram, dried	271	12.66	60.56	7.04	40.3	tsp	0.6	tbsp	1.7
 170937	Spices, tarragon, dried	295	22.77	50.22	7.24	7.4	tsp, leaves	0.6	tbsp, leaves	1.8	tsp, ground	1.6	tbsp, ground	4.8
 171170	Gravy, mushroom, canned	50	1.26	5.47	2.71	0.4	cup	238	can	298
-171274	Milk, buttermilk, dried	387	34.3	49	5.78	0	0.25 cup	30	cup	120	tbsp	6.5
+171274	Milk, buttermilk, dried	387	34.3	49	5.78	0	Quarter cup	30	cup	120	tbsp	6.5
 171333	Spices, rosemary, dried	331	4.88	64.06	15.22	42.6	tsp	1.2	tbsp	3.3
 171354	Babyfood, juice, orange	45	0.6	10.2	0.3	0.1	fl oz	31.2	jar	127	bottle Heinz Strained (4 fl oz)	125	bottle Gerber Second Foods (4 fl oz)	125	bottle Beech-Nut Stage 3 (4 fl oz)	125
 171603	Sauce, alfredo mix, dry	535	15.32	36.52	36.35	2
@@ -806,14 +806,14 @@
 173435	Cheese, goat, soft type	264	18.52	0	21.08	0	oz	28.35
 173442	Sour cream, reduced fat	181	7	7	14.1	0	tablespoon	12	cup	230
 173685	Fish, sablefish, smoked	257	17.65	0	20.14	0	oz	28.35	3 oz	85
-173689	Fish, salmon, chum, raw	120	20.14	0	3.77	0	3 oz	85	0.5 fillet	198
+173689	Fish, salmon, chum, raw	120	20.14	0	3.77	0	3 oz	85	Half fillet	198
 173770	SILK Chocolate, soymilk	58	2.06	9.47	1.44	0.8	cup	243
 173853	Game meat, caribou, raw	127	22.63	0	3.36	0	oz	28.35	lb	453.6
 174158	Water, bottled, generic	0	0	0	0	0	fl oz	29.6	cup	237	ml	1
 174595	Bratwurst, veal, cooked	341	13.99	0	31.7	0	serving 2.96 oz	84
 174937	Cake, coffeecake, fruit	311	5.2	51.5	10.2	2.5	oz	28.35	piece (1/8 cake)	50
 175028	Rolls, dinner, oat bran	236	9.5	40.2	4.6	4.1	oz	28.35	roll	33
-175138	Fish, salmon, pink, raw	127	20.5	0	4.4	0	3 oz	85	0.5 fillet	159
+175138	Fish, salmon, pink, raw	127	20.5	0	4.4	0	3 oz	85	Half fillet	159
 167571	Candies, white chocolate	539	5.87	59.24	32.09	0.2	bar (3 oz)	85	tbsp	14	cup chips	170
 167730	Milk, imitation, non-soy	46	1.6	5.3	2	0	cup	244	fl oz	30.5
 167902	Pork, fresh, ground, raw	263	16.88	0	21.19	0	oz	28.35	4 oz	113
@@ -832,13 +832,13 @@
 169157	Pork, pickled pork hocks	171	19.11	0	10.54	0	3 oz	117
 169224	Cowpeas, leafy tips, raw	29	4.1	4.82	0.25		cup, chopped	36	leaf	3
 169237	Jew's ear, (pepeao), raw	25	0.48	6.75	0.04		cup slices	99	piece	6
-169239	Kale, frozen, unprepared	28	2.66	4.88	0.46	2	package (10 oz)	94	0.33 cup	67	package (10 oz)	284
+169239	Kale, frozen, unprepared	28	2.66	4.88	0.46	2	package (10 oz)	94	Third cup	67	package (10 oz)	284
 169242	Mushrooms, shiitake, raw	34	2.24	6.79	0.49	2.5	piece whole	19
 169249	Lettuce, green leaf, raw	15	1.36	2.87	0.15	1.3	cup shredded	36	head	360	leaf inner	4.8	leaf outer	24
 169262	Okra, frozen, unprepared	30	1.69	6.63	0.25	2.2	0.33 package (10 oz)	95	package (10 oz)	284	package (3 lb)	1361
 169303	Sweet potato leaves, raw	42	2.49	8.82	0.51	5.3	cup, chopped	35	leaf (12-1/4" long)	16
 169320	Beans, snap, yellow, raw	31	1.82	7.13	0.12	3.4	cup 1/2" pieces	100	10 beans (4" long)	55
-169386	Pickle relish, hamburger	129	0.63	34.48	0.54	3.2	tbsp	15	0.5 cup	122
+169386	Pickle relish, hamburger	129	0.63	34.48	0.54	3.2	tbsp	15	Half cup	122
 169843	CRACKER BARREL, coleslaw	175	0.89	13.01	13.22	1.6	serving	167
 169891	Cabbage, mustard, salted	28	1.1	5.63	0.1	3.1	cup	128
 169998	Corn, sweet, yellow, raw	86	3.27	18.7	1.35	2	cup	145	ear, large (7-3/4" to 9" long) yields	143	ear, medium (6-3/4" to 7-1/2" long) yields	102	ear, small (5-1/2" to 6-1/2" long)	73
@@ -899,7 +899,7 @@
 175222	SILK Plus Fiber, soymilk	41	2.47	5.76	1.44	2.1	cup	243
 175229	SILK Key Lime soy yogurt	88	2.35	17.65	1.18	0.6	container	170
 175292	Game meat, antelope, raw	114	22.38	0	2.03	0	oz	28.35	lb	453.6
-167573	Ice creams, vanilla, rich	249	3.5	22.29	16.2	0	0.5 cup	107
+167573	Ice creams, vanilla, rich	249	3.5	22.29	16.2	0	Half cup	107
 167746	Lemons, raw, without peel	29	1.1	9.32	0.3	2.8	cup, sections	212	fruit (2-1/8" dia)	58	fruit (2-3/8" dia)	84	wedge or slice (1/8 of one 2-1/8" dia lemon)	7
 167811	Pork, fresh, backfat, raw	812	2.92	0	88.69	0	4 oz	113	lb	453.6
 167961	Snacks, pork skins, plain	544	61.3	0	31.3	0	oz	28.35	0.5 oz	14.2
@@ -924,7 +924,7 @@
 169884	Vermicelli, made from soy	331	0.1	82.32	0.1	3.9	cup	140
 169909	Mammy-apple, (mamey), raw	51	0.5	12.5	0.5	3	fruit without refuse	846
 169941	Persimmons, japanese, raw	70	0.58	18.59	0.19	3.6	fruit (2-1/2" dia)	168
-170002	Onions, dehydrated flakes	349	8.95	83.28	0.46	9.2	tbsp	5	0.25 cup	14
+170002	Onions, dehydrated flakes	349	8.95	83.28	0.46	9.2	tbsp	5	Quarter cup	14
 170149	Seeds, lotus seeds, dried	332	15.41	64.47	1.97		cup	32	oz (42 medium seeds)	28.35
 170176	Nuts, ginkgo nuts, canned	111	2.29	22.1	1.62	9.3	cup (78 kernels)	155	oz (14 kernels)	28.35
 170178	Nuts, macadamia nuts, raw	718	7.91	13.82	75.77	8.6	cup, whole or halves	134	oz (10-12 kernels)	28.35
@@ -933,7 +933,7 @@
 170329	BURGER KING, Cheeseburger	286	14.57	23.71	14.81	1	item	133
 170337	TACO BELL, Nachos Supreme	223	6.21	21.39	12.48	3.7	serving	222
 170495	Seaweed, spirulina, dried	290	57.47	23.9	7.72	3.6	cup	112	tablespoon	7
-170501	Tomatoes, crushed, canned	32	1.64	7.29	0.28	1.9	0.5 cup	121
+170501	Tomatoes, crushed, canned	32	1.64	7.29	0.28	1.9	Half cup	121
 170865	Dessert topping, powdered	577	4.9	52.54	39.92	0	1.5 oz	43	portion, amount to make 1 tbsp	1.3
 170888	Yogurt, vanilla, low fat.	85	4.93	13.8	1.25	0	container (6 oz)	170	container (8 oz)	227	cup (8 fl oz)	245
 171110	Chicken, canned, no broth	185	25.3	0.9	8.1	0	3 oz	85	cup	205	can (5 oz) yields	125
@@ -962,7 +962,7 @@
 173006	Rice and Wheat cereal bar	409	9.09	72.73	9.09	1.8	bar	22
 173226	Shake, fast food, vanilla	148	3.37	19.59	6.52	0.9	fl oz	20.8	cup (8 fl oz)	166	milkshake (10 fl oz)	208	small McDonald's shake (12 fl oz)	250	medium McDonald's shake (16 fl oz)	333	large McDonald's shake (22 fl oz)	458
 173423	Egg, whole, cooked, fried	196	13.61	0.83	14.84	0	large	46
-173680	Fish, pike, northern, raw	88	19.26	0	0.69	0	3 oz	85	0.5 fillet	198
+173680	Fish, pike, northern, raw	88	19.26	0	0.69	0	3 oz	85	Half fillet	198
 173696	Fish, shad, american, raw	197	16.93	0	13.77	0	3 oz	85	fillet	184
 173771	SILK Light Plain, soymilk	29	2.47	3.29	0.82	0.4	cup	243
 173778	SILK Raspberry soy yogurt	88	2.35	17.65	1.18	0.6	container	170
@@ -980,7 +980,7 @@
 174975	Crackers, cheese, regular	489	10.93	59.42	22.74	2.3	0.5 oz	14.2	cup, bite size	62	cup, crushed	72	gold fish	0.6	bag, single serving	28	snack stick	2	cracker (1" square)	1
 175044	Bread, rice bran, toasted	264	9.7	47.3	5	5.3	oz	28.35	slice	25
 175059	Crackers, wheat, low salt	473	8.6	64.9	20.6	4.5	0.5 oz	14.2	cup, crushed	83	cracker	2	cracker, thin square	2
-175122	Fish, mackerel, king, raw	105	20.28	0	2	0	3 oz	85	0.5 fillet	198
+175122	Fish, mackerel, king, raw	105	20.28	0	2	0	3 oz	85	Half fillet	198
 175133	Fish, roughy, orange, raw	76	16.41	0	0.7	0	3 oz	85
 175146	Fish, smelt, rainbow, raw	97	17.63	0	2.42	0	3 oz	85
 175223	SILK Unsweetened, soymilk	33	2.88	1.65	1.65	0.4	cup	243
@@ -1016,7 +1016,7 @@
 171279	Milk, human, mature, fluid	70	1.03	6.89	4.38	0	fl oz	30.8	cup	246
 171422	Vegetable oil, palm kernel	862	0	0	100	0	tablespoon	13.6	cup	218	2 tbsp (1/8 cup)	27
 171590	Gravy, instant turkey, dry	409	11.72	57.56	14.66	3.8	serving	6.7	package (16 oz)	454
-171600	Gravy, CAMPBELL'S, chicken	51	0.79	5.87	2.73		0.25 cup	56	cup	226	can 10.5 oz	273
+171600	Gravy, CAMPBELL'S, chicken	51	0.79	5.87	2.73		Quarter cup	56	cup	226	can 10.5 oz	273
 171619	Bockwurst, pork, veal, raw	301	14.03	2.95	25.87	1	sausage	91
 171825	Sauce, steak, tomato based	95	1.25	22.04	0.23	1.5	2 Tbsp	34
 171832	Dip, bean, original flavor	119	5.44	15.89	3.7	4.9	2 tbsp	36	container (9 oz)	259
@@ -1031,8 +1031,8 @@
 173272	Fast foods, egg, scrambled	212	13.84	2.08	16.18	0	2 eggs	96
 173411	Butter, whipped, with salt	731	0.49	0	78.3	0	pat (1" sq, 1/3" high)	3.8	tbsp	9.4	cup	151	stick	76
 173431	Cheese, parmesan, shredded	415	37.86	3.41	27.34	0	tbsp	5
-173688	Fish, salmon, chinook, raw	179	19.93	0	10.43	0	3 oz	85	0.5 fillet	198
-173691	Fish, salmon, sockeye, raw	131	22.25	0	4.69	0	oz, boneless	28.35	0.5 fillet	198	3 oz	85
+173688	Fish, salmon, chinook, raw	179	19.93	0	10.43	0	3 oz	85	Half fillet	198
+173691	Fish, salmon, sockeye, raw	131	22.25	0	4.69	0	oz, boneless	28.35	Half fillet	198	3 oz	85
 173725	Fish, pollock, Alaska, raw	76	17.17	0	0.82		3 oz	85
 173774	SILK Very Vanilla, soymilk	53	2.47	7.82	1.65	0.4	cup	243
 173952	Carissa, (natal-plum), raw	62	0.5	13.63	1.3		cup slices	150	fruit without skin and seeds	20
@@ -1089,7 +1089,7 @@
 170581	Nuts, hazelnuts or filberts	628	14.95	16.7	60.75	9.7	cup, chopped	115	cup, ground	75	cup, whole	135	oz (21 whole kernels)	28.35	10 nuts	14
 170645	Jams and preserves, apricot	242	0.7	64.4	0.2	0.3	tbsp	20	packet (0.5 oz)	14
 170731	BURGER KING, Chicken Strips	292	18.2	20.49	15.25	1.3	strip	36	serving 5 pieces	173
-170851	Cheese, ricotta, whole milk	150	7.54	7.27	10.18	0	0.5 cup	124	cup	246
+170851	Cheese, ricotta, whole milk	150	7.54	7.27	10.18	0	Half cup	124	cup	246
 171083	Turkey, whole, giblets, raw	124	18.18	0.07	5.09	0	4 oz	113	giblets	157
 171255	Cream, fluid, half and half	131	3.13	4.3	11.5	0	fl oz	30.2	tbsp	15	cup	242	container, individual (.5 fl oz)	15
 171280	Milk, indian buffalo, fluid	97	3.75	5.18	6.89	0	cup	244	quart	976
@@ -1121,7 +1121,7 @@
 173508	Babyfood, potatoes, toddler	52	1	11.73	0.1	0.9	cup	163	tbsp	10	jar Gerber Graduate (4.5 oz)	71
 173669	Fish, herring, Pacific, raw	195	16.39	0	13.88	0	3 oz	85	fillet	184
 173682	Fish, pompano, florida, raw	164	18.48	0	9.47	0	oz, boneless	28.35	fillet	112	3 oz	85
-173710	Fish, turbot, european, raw	95	16.05	0	2.95	0	3 oz	85	0.5 fillet	204
+173710	Fish, turbot, european, raw	95	16.05	0	2.95	0	3 oz	85	Half fillet	204
 173731	Beans, baked, home prepared	155	5.54	21.63	5.15	5.5	cup	253
 173772	SILK Light Vanilla, soymilk	33	2.47	4.12	0.82	0.4	cup	243
 173862	Frankfurter, beef, unheated	315	11.69	2.97	28.1	0	hot dog	49	package	446
@@ -1162,13 +1162,13 @@
 168550	Peppers, sweet, red, sauteed	133	1.04	6.57	12.75	1.8	cup chopped	106
 168553	Tree fern, cooked, with salt	40	0.29	10.78	0.07	3.7	frond (6-1/2" long)	31	0.5 cup, chopped or diced	71
 168608	Beef, grass-fed, ground, raw	198	19.42	0	12.73	0	4 oz	113	serving	85
-168782	Puddings, rice, ready-to-eat	108	3.23	18.39	2.15	0.3	serving 4 oz pudding cup	113	oz	28.35	can (5 oz)	142	cup	172	0.5 cup	92
+168782	Puddings, rice, ready-to-eat	108	3.23	18.39	2.15	0.3	serving 4 oz pudding cup	113	oz	28.35	can (5 oz)	142	cup	172	Half cup	92
 168821	Pectin, unsweetened, dry mix	325	0.3	90.4	0.3	8.6	package (1.75 oz)	50
 168824	Pie fillings, canned, cherry	115	0.37	28	0.07	0.6	0.12 can	74	can (21 oz)	595
 168888	Triticale flour, whole-grain	338	13.18	73.14	1.81	14.6	cup	130
 168906	Noodles, japanese, soba, dry	336	14.38	74.62	0.71		2 oz	57
 169032	ON THE BORDER, refried beans	144	7.3	17.52	5	8.2	cup	135
-169241	Kanpyo, (dried gourd strips)	258	8.58	65.03	0.56	9.8	strip	6.3	0.5 cup	27
+169241	Kanpyo, (dried gourd strips)	258	8.58	65.03	0.56	9.8	strip	6.3	Half cup	27
 169247	Lettuce, cos or romaine, raw	17	1.23	3.29	0.3	2.1	cup shredded	47	leaf inner	6	leaf outer	28	head	626
 169253	Mushrooms, white, stir-fried	26	3.58	4.04	0.33	1.8	cup sliced	108
 169289	Squash, summer, scallop, raw	18	1.2	3.84	0.2	1.2	cup slices	130
@@ -1237,7 +1237,7 @@
 174347	Game meat, rabbit, wild, raw	114	21.79	0	2.32	0	oz	28.35	lb	453.6
 174472	Pheasant, raw, meat and skin	181	22.7	0	9.29	0	3 oz	85	0.5 pheasant	400
 174488	Ostrich, tip trimmed, cooked	145	28.49	0	2.57	0	serving ( 3 oz )	85
-174524	Sauce, salsa, ready-to-serve	29	1.52	6.64	0.17	1.9	2 tbsp	36	0.5 cup	130	cup	259
+174524	Sauce, salsa, ready-to-serve	29	1.52	6.64	0.17	1.9	2 tbsp	36	Half cup	130	cup	259
 174606	Sausage, turkey, hot, smoked	158	15.05	4.65	8.75	0.3	2 oz	56
 174618	Sausage, beef, fresh, cooked	332	18.21	0.35	27.98	0	serving	43
 174882	Veal, external fat only, raw	503	8.85	0.89	51.6	0	4 oz	113
@@ -1246,7 +1246,7 @@
 174979	Crackers, melba toast, wheat	374	12.9	76.4	2.3	7.4	0.5 oz	14.2	toast	5
 175060	Crackers, cheese, low sodium	503	10.1	58.2	25.3	2.4	0.5 oz	14.2	cup Cheez-its	62	cup, crushed	72	gold fish	0.6	cracker (1" square)	1
 175116	Fish, herring, Atlantic, raw	158	17.96	0	9.04	0	oz, boneless	28.35	fillet	184	3 oz	85
-175129	Fish, pollock, Atlantic, raw	92	19.44	0	0.98	0	3 oz	85	0.5 fillet	193
+175129	Fish, pollock, Atlantic, raw	92	19.44	0	0.98	0	3 oz	85	Half fillet	193
 167540	Snacks, fruit leather, pieces	359	1	82.82	2.68	0	oz	28.35	package	27	packet (.75 oz)	21
 167562	Candies, ALMOND JOY Candy Bar	479	4.13	59.51	26.93	5	package 1.76 oz	49	bar snack size	19
 167788	Nance, canned, syrup, drained	95	0.56	22.79	1.28	7	3 fruit without pits	11.1
@@ -1255,14 +1255,14 @@
 168037	Corn, white, steamed (Navajo)	386	9.72	75.2	5.18	16.6
 168118	Beef, bologna, reduced sodium	310	11.7	2	28.4	0	cup pieces	138	slice, medium	28	slice, thick	43	slice, thin	14
 168152	Jujube, Chinese, fresh, dried	281	4.72	72.52	0.5	6
-168158	Blueberries, dried, sweetened	317	2.5	80	2.5	7.5	0.25 cup	40
+168158	Blueberries, dried, sweetened	317	2.5	80	2.5	7.5	Quarter cup	40
 168175	Sugar-apples, (sweetsop), raw	94	2.06	23.64	0.29	4.4	cup, pulp	250	fruit (2-7/8" dia)	155
 168190	Jackfruit, canned, syrup pack	92	0.36	23.94	0.14	0.9	cup, drained	178
 168450	Pumpkin, canned, without salt	34	1.1	8.09	0.28	2.9	cup	245
 168570	Peppers, hot chile, sun-dried	324	10.58	69.86	5.81	28.7	cup	37	pepper	0.5
 168573	Lemon grass (citronella), raw	99	1.82	25.31	0.49		cup	67	tbsp	4.8
 168577	Peppers, chili, green, canned	21	0.72	4.6	0.27	1.7	cup	139
-168764	Candies, REESE'S PIECES Candy	497	12.46	59.86	24.77	3	0.25 cup	47	10 pieces	8	package 1.63 oz	46	package (1.6 oz)	46
+168764	Candies, REESE'S PIECES Candy	497	12.46	59.86	24.77	3	Quarter cup	47	10 pieces	8	package 1.63 oz	46	package (1.6 oz)	46
 168835	Syrups, chocolate, fudge-type	350	4.6	62.9	8.9	2.8	cup	304	2 tbsp	38
 168899	Pasta, gluten-free, corn, dry	357	7.46	79.26	2.08	11	cup	105	2 oz	57
 168908	Noodles, japanese, somen, dry	356	11.35	74.1	0.81	4.3	2 oz	57
@@ -1289,7 +1289,7 @@
 170326	WENDY'S, Frosty Dairy Dessert	132	3.49	23.62	2.6	3.3	junior 6 oz. cup	113	small 12 oz. cup	227	medium 16 oz. cup	298
 170432	Pokeberry shoots, (poke), raw	23	2.6	3.7	0.4	1.7	cup	160
 170656	Candies, sugar-coated almonds	465	10	68.26	17.93	2.5	piece	3.5
-170659	Ice creams, vanilla, fat free	138	4.48	30.06	0	1	0.5 cup	67
+170659	Ice creams, vanilla, fat free	138	4.48	30.06	0	1	Half cup	67
 170680	Candies, HERSHEYS, PAYDAY Bar	490	13.44	52.88	25	3.8	serving	52
 170790	CHICK-FIL-A, chicken sandwich	249	16.28	20.89	11.19	1.4	sandwich	187
 170898	Cheese, mexican, queso cotija	366	20	3.97	30	0	2 tsp	5
@@ -1297,7 +1297,7 @@
 170921	Spices, coriander leaf, dried	279	21.93	52.1	4.78	10.4	tsp	0.6	tbsp	1.8
 170972	Babyfood, crackers, vegetable	477	8.4	66.85	19.6	4	cracker	0.7
 171016	Oil, sesame, salad or cooking	884	0	0	100	0	tablespoon	13.6	cup	218	tsp	4.5
-171191	Sauce, cheese, ready-to-serve	174	6.71	6.83	13.29	0.5	0.25 cup	63
+171191	Sauce, cheese, ready-to-serve	174	6.71	6.83	13.29	0.5	Quarter cup	63
 171368	Babyfood, cookie, baby, fruit	435	6.8	73.7	12.6	3.4	cookie	8
 171410	Oil, peanut, salad or cooking	884	0	0	100	0	tbsp	13.5	cup	216	tsp	4.5
 171480	Turkey, whole, meat only, raw	115	22.64	0.14	1.93	0	4 oz	113	bird	5002
@@ -1306,7 +1306,7 @@
 171617	Sausage, Berliner, pork, beef	230	15.27	2.59	17.2	0	slice	23	oz	28.35
 171826	Sauce, tartar, ready-to-serve	211	1	13.3	16.7	0.5	2 tablespoons	30
 171865	Cookies, oatmeal, reduced fat	365	4.02	64.62	10.04	16.1	cookie	25
-171965	Fish, halibut, Greenland, raw	186	14.37	0	13.84	0	3 oz	85	0.5 fillet	204
+171965	Fish, halibut, Greenland, raw	186	14.37	0	13.84	0	3 oz	85	Half fillet	204
 171969	Crustaceans, crab, queen, raw	90	18.5	0	1.18	0	3 oz	85
 172030	Fast foods, biscuit, with ham	342	11.85	38.75	16.3	0.7	biscuit	162
 172062	McDONALD'S, Strawberry Sundae	158	3.19	28.09	3.95	0	item (6.3 oz)	178
@@ -1339,7 +1339,7 @@
 174193	Fish, eel, mixed species, raw	184	18.44	0	11.66	0	3 oz	85	fillet	204
 174256	Mung beans, mature seeds, raw	347	23.86	62.62	1.15	16.3	cup	207	tbsp	13
 174465	Chicken, capons, giblets, raw	130	18.28	1.42	5.18	0	giblets	115
-174526	Sauce, homemade, white, thick	186	3.99	11.61	13.83	0.3	cup	250	0.5 cup	125
+174526	Sauce, homemade, white, thick	186	3.99	11.61	13.83	0.3	cup	250	Half cup	125
 174529	Sauce, oyster, ready-to-serve	51	1.35	10.92	0.25	0.3	tbsp	18
 174581	Poultry salad sandwich spread	200	11.64	7.41	13.52	0	tbsp	13	oz	28.35
 174854	Beverages, carbonated, orange	48	0	12.3	0	0	fl oz	31	can or bottle (16 fl oz)	496	can or bottle (12 fl oz)	372
@@ -1350,8 +1350,8 @@
 175066	Popovers, dry mix, unenriched	371	10.4	71	4.3		oz	28.35	package (6 oz)	170
 175119	Fish, mackerel, Atlantic, raw	205	18.6	0	13.89	0	fillet	112	3 oz	85
 175132	Fish, roe, mixed species, raw	143	22.32	1.5	6.42	0	tbsp	14	oz	28.35	can (8 oz), solids and liquid	227	3 oz	85
-175136	Fish, salmon, coho, wild, raw	146	21.62	0	5.93	0	3 oz	85	0.5 fillet	198
-175162	Fish, wolffish, Atlantic, raw	96	17.5	0	2.39	0	3 oz	85	0.5 fillet	153
+175136	Fish, salmon, coho, wild, raw	146	21.62	0	5.93	0	3 oz	85	Half fillet	198
+175162	Fish, wolffish, Atlantic, raw	96	17.5	0	2.39	0	3 oz	85	Half fillet	153
 175291	Veal, ground, cooked, broiled	172	24.38	0	7.56	0	3 oz	85	unit, cooked (yield from 1 lb raw meat)	299
 175293	Bison, ground, grass-fed, raw	146	20.23	0.05	7.21	0	patty (cooked from 4 oz raw)	85	oz	28.35
 167529	Crackers, snack, Goya Crackers	433	14.25	64.35	13.35	3.8	serving (1 NLEA serving - about 4 crackers)	30	cracker	12.7
@@ -1453,7 +1453,7 @@
 174468	Duck, wild, meat and skin, raw	211	17.42	0	15.2	0	3 oz	85	0.5 duck	270
 174480	Emu, top loin, cooked, broiled	152	29.07	0	3.13	0	serving ( 3 oz )	85	steak	244
 174486	Ostrich, outside strip, cooked	156	28.55	0	3.83	0	serving ( 3 oz )	85
-174525	Sauce, homemade, white, medium	147	3.84	9.17	10.63	0.2	cup	250	0.5 cup	125
+174525	Sauce, homemade, white, medium	147	3.84	9.17	10.63	0.2	cup	250	Half cup	125
 174576	Pickle and pimiento loaf, pork	225	11.23	8.46	15.95	1.5	slice	38	2 slices	57
 174609	Bologna, pork and turkey, lite	211	13.06	3.45	16.06	0	serving 2 oz	56
 174610	Bologna, pork, turkey and beef	336	11.56	6.66	29.25	0	oz	28.35
@@ -1503,13 +1503,13 @@
 170869	Sour cream, imitation, cultured	208	2.4	6.63	19.52	0	oz	28.35	cup	230
 171079	Squab, (pigeon), meat only, raw	142	17.5	0	7.5	0	squab	168
 171167	Sauce, teriyaki, ready-to-serve	89	5.93	15.56	0.02	0.1	tbsp	18	fl oz	36	cup	288
-171248	Cheese, ricotta, part skim milk	138	11.39	5.14	7.91	0	0.5 cup	124	oz	28.35	cup	246
+171248	Cheese, ricotta, part skim milk	138	11.39	5.14	7.91	0	Half cup	124	oz	28.35	cup	246
 171314	Butter, Clarified butter (ghee)	900	0	0	100	0
 171342	Babyfood, pears, dices, toddler	57	0.3	13.6	0.1	1.2	oz	28.35	jar Gerber	128
 171484	Turkey, all classes, heart, raw	140	16.7	0.4	7.44	0	4 oz	113	piece	24
 171486	Turkey, all classes, liver, raw	128	18.26	0	5.5	0	4 oz	113	raw liver	78
 171512	Chicken patty, frozen, uncooked	292	14.33	13.61	20.04	1.2	3 oz	85	patty	60
-171541	Soup, cheese, canned, condensed	82	0.8	11.3	3.92	2.2	0.5 cup	124
+171541	Soup, cheese, canned, condensed	82	0.8	11.3	3.92	2.2	Half cup	124
 171851	Bread, wheat, sprouted, toasted	205	14.3	36.82	0	5.7	slice 1 serving	38
 171907	Beverages, Malt liquor beverage	40	0.35	0	0	0	bottle	1184
 171908	Alcoholic beverages, wine, rose	83	0.36	3.8	0	0	fl oz	30.3
@@ -1538,10 +1538,10 @@
 173870	Liver sausage, liverwurst, pork	326	14.1	2.2	28.5	0	slice (2-1/2" dia x 1/4" thick)	18	oz	28.35
 173877	Kielbasa, fully cooked, grilled	337	12.45	5.03	29.68	0	3 oz	85	link	367
 173962	Cranberry-orange relish, canned	178	0.3	46.2	0.1	0	cup	275
-174067	Sauce, cocktail, ready-to-serve	128	1.36	28.22	1.05	1.8	0.25 cup	60
+174067	Sauce, cocktail, ready-to-serve	128	1.36	28.22	1.05	1.8	Quarter cup	60
 174098	Crackers, flavored, fish-shaped	463	10.16	65.67	17.71	3.1	10 goldfish	5.2
 174198	Fish, haddock, cooked, dry heat	90	19.99	0	0.55	0	fillet	150	3 oz	85
-174235	Fish, lingcod, cooked, dry heat	109	22.64	0	1.36	0	3 oz	85	0.5 fillet	151
+174235	Fish, lingcod, cooked, dry heat	109	22.64	0	1.36	0	3 oz	85	Half fillet	151
 174283	Winged beans, mature seeds, raw	409	29.65	41.71	16.32	25.9	cup	182
 174293	Soymilk, chocolate, unfortified	63	2.26	9.95	1.53	0.4	cup	243	fl oz	30.6
 174582	Salami, dry or hard, pork, beef	378	21.07	0.72	31.65	0	slice	9.8	oz	28	3 slices 1 serving	27
@@ -1586,7 +1586,7 @@
 169673	Snacks, crisped rice bar, almond	458	7	64.6	20.4	3.6	bar (1 oz)	28
 169845	DENNY'S, spaghetti and meatballs	170	7.84	15.51	8.52	1.5	serving	565	cup	134
 169895	Salad dressing, buttermilk, lite	202	1.25	21.33	12.42	1.1	tablespoon	15	serving (2 tbsp)	30
-169997	Coriander (cilantro) leaves, raw	23	2.13	3.67	0.52	2.8	0.25 cup	4	9 sprigs	20
+169997	Coriander (cilantro) leaves, raw	23	2.13	3.67	0.52	2.8	Quarter cup	4	9 sprigs	20
 170047	Potato puffs, frozen, unprepared	178	1.93	24.8	8.71	2.3	cup	120	10 pieces	91
 170063	Vegetable juice cocktail, canned	22	0.93	3.87	0.31	0.5	cup	253	6 fl oz	182
 170374	BURGER KING, Double Cheeseburger	282	16.83	17.43	16.13		sandwich	162
@@ -1631,11 +1631,11 @@
 172883	Soup, stock, beef, home-prepared	13	1.97	1.2	0.09	0	cup	240
 172885	Soup, stock, fish, home-prepared	16	2.26	0	0.81	0	cup	233
 172956	Bratwurst, beef and pork, smoked	297	12.2	2	26.34	0	serving 2.33 oz	66
-172989	Cereals, QUAKER, Quick Oats, Dry	371	13.7	68.18	6.87	9.4	0.5 cup	40
+172989	Cereals, QUAKER, Quick Oats, Dry	371	13.7	68.18	6.87	9.4	Half cup	40
 173310	McDONALD'S, Hotcakes and Sausage	294	7.81	37.55	12.5	1.6	item	192
 173336	Burrito, bean and cheese, frozen	221	7.07	34.01	6.3	3.4	burrito	129
 173438	Cheese, mexican, queso chihuahua	374	21.56	5.56	29.68	0	cup, diced	132	cup, shredded	113	oz	28.35	cubic inch	17	slice (1 oz)	28
-173465	Ice cream, soft serve, chocolate	222	4.1	22.2	13	0.7	0.5 cup	86
+173465	Ice cream, soft serve, chocolate	222	4.1	22.2	13	0.7	Half cup	86
 173511	Babyfood, apples, dices, toddler	50	0.19	11.56	0.36	1.9	oz	28.35
 173662	Alcoholic beverage, whiskey sour	149	0	13.17	0.03	0	fl oz	30.4	portion (2 oz mix + 1.5 oz whiskey)	106	2 fl oz	65
 173727	Beans, adzuki, mature seeds, raw	329	19.87	62.9	0.53	12.7	cup	197
@@ -1650,9 +1650,9 @@
 174229	Fish, bluefish, cooked, dry heat	159	25.69	0	5.44	0	fillet	117	3 oz	85
 174278	Soy sauce made from soy (tamari)	60	10.51	5.57	0.1	0.8	tbsp	18	tsp	6
 174291	Tofu, hard, prepared with nigari	145	12.68	4.39	9.99	0.6	0.25 block	122
-174474	Pheasant, breast, meat only, raw	133	24.37	0	3.25	0	3 oz	85	0.5 breast, bone and skin removed	182
+174474	Pheasant, breast, meat only, raw	133	24.37	0	3.25	0	3 oz	85	Half breast, boneless and skinless	182
 174477	Emu, fan fillet, cooked, broiled	154	31.27	0	2.3	0	serving ( 3 oz )	85	steak	394
-174544	Sauce, barbecue, KRAFT, original	172	0.74	40.77	0.62	0.4	tbsp	16	0.5 cup	146	cup	283
+174544	Sauce, barbecue, KRAFT, original	172	0.74	40.77	0.62	0.4	tbsp	16	Half cup	146	cup	283
 174575	Pepperoni, beef and pork, sliced	504	19.25	1.18	46.28	0	3 oz	85	piece	2	oz	28
 174604	Sausage, Italian, turkey, smoked	158	15.05	4.65	8.75	0.9	serving 2 oz	56
 174842	Beverages, carbonated, club soda	0	0	0	0	0	fl oz	29.6	can or bottle (16 fl oz)	474	can or bottle (12 fl oz)	355
@@ -1666,8 +1666,8 @@
 175118	Fish, herring, Atlantic, pickled	262	14.19	9.64	18	0	cup	140	oz, boneless	28.35	cubic inch	20	piece (1-3/4" x 7/8" x 1/2")	15
 175125	Fish, ocean perch, Atlantic, raw	79	15.31	0	1.54	0	oz, boneless	28.35	fillet	64	3 oz	85
 175151	Fish, sunfish, pumpkin seed, raw	89	19.4	0	0.7	0	fillet	48	3 oz	85
-175152	Fish, tilefish, cooked, dry heat	147	24.49	0	4.69	0	0.5 fillet	150	3 oz	85
-175156	Fish, tuna, fresh, skipjack, raw	103	22	0	1.01	0	3 oz	85	0.5 fillet	198
+175152	Fish, tilefish, cooked, dry heat	147	24.49	0	4.69	0	Half fillet	150	3 oz	85
+175156	Fish, tuna, fresh, skipjack, raw	103	22	0	1.01	0	3 oz	85	Half fillet	198
 175304	Game meat, goat, cooked, roasted	143	27.1	0	3.03	0	3 oz	85	piece, cooked (yield from 1 lb raw meat, boneless)	340
 167542	Snacks, granola bars, hard, plain	471	10.1	64.4	19.8	5.3	bar	21	bar (1 oz)	28	bar	25
 167565	Candies, NESTLE, BUTTERFINGER Bar	459	5.4	72.9	18.9	2	serving 2.1 oz bar	60	serving 1 fun size bar 0.65 oz	18	serving 0.75 oz bar	21	bar bite size	7	bar king size	108	10 Butterfinger BB's	26	2 tbsp	25	cup BB's	174
@@ -1698,7 +1698,7 @@
 169207	Asparagus, canned, drained solids	19	2.14	2.46	0.65	1.6	cup	242	spear (about 5" long)	18	can (300 x 407)	248
 169254	Mushrooms, canned, drained solids	25	1.87	5.09	0.29	2.4	cup	156	can	132	large	16	medium	12	small	7	10 slices	40	8 caps	47	0.5 cup pieces	78
 169309	Taro shoots, cooked, without salt	14	0.73	3.2	0.08		cup slices	140
-169373	Peppers, sweet, red, freeze-dried	314	17.9	68.7	3	21.3	tbsp	0.4	0.25 cup	1.6
+169373	Peppers, sweet, red, freeze-dried	314	17.9	68.7	3	21.3	tbsp	0.4	Quarter cup	1.6
 169599	Gelatins, dry powder, unsweetened	335	85.6	0	0.1	0	envelope (1 tbsp)	7	package (1 oz)	28
 169654	Puddings, lemon, dry mix, instant	378	0	95.4	0.7	0	package (3.5 oz)	99	portion, amount to make 1/2 cup	25
 169672	Snacks, cornnuts, barbecue-flavor	436	9	71.7	14.3	8.4	oz	28.35	2 oz	57
@@ -1711,7 +1711,7 @@
 169834	T.G.I. FRIDAY'S, fried mozzarella	333	15.82	25.33	18.76	2.2	piece	35	serving	212
 169889	Radishes, hawaiian style, pickled	28	1.1	5.2	0.3	2.2	cup	150
 170048	Potato puffs, frozen, oven-heated	192	2.13	27.29	9.05	2	10 puffs	79	10 Crispy Crowns	60	puff	7	cup	128
-170112	Potatoes, baked, flesh, with salt	93	1.96	21.55	0.1	1.5	0.5 cup	61	potato (2-1/3" x 4-3/4")	156
+170112	Potatoes, baked, flesh, with salt	93	1.96	21.55	0.1	1.5	Half cup	61	potato (2-1/3" x 4-3/4")	156
 170136	Taro, tahitian, cooked, with salt	44	4.16	6.85	0.68		cup slices	137
 170150	Seeds, sesame seeds, whole, dried	573	17.73	23.45	49.67	11.8	cup	144	tbsp	9
 170412	Onions, frozen, whole, unprepared	35	0.89	8.45	0.06	1.7	0.33 package (10 oz)	95	package (10 oz)	284
@@ -1766,7 +1766,7 @@
 173594	Salad dressing, mayonnaise, light	238	0.37	9.23	22.22	0	tablespoon	15
 173636	Chicken, roasting, meat only, raw	111	20.33	0	2.7	0	3 oz	85	0.5 chicken, bone and skin removed	477
 173668	Fish, herring, Atlantic, kippered	217	24.58	0	12.37	0	oz, boneless	28.35	cubic inch, boneless	17	fillet, large (7" x 2-1/4" x 1/4")	65	fillet, medium (5" x 1-3/4" x 1/4")	40	fillet, small (2-3/8" x 1-3/8" x 1/4")	20
-173686	Fish, salmon, Atlantic, wild, raw	142	19.84	0	6.34	0	3 oz	85	0.5 fillet	198
+173686	Fish, salmon, Atlantic, wild, raw	142	19.84	0	6.34	0	3 oz	85	Half fillet	198
 173698	Fish, snapper, mixed species, raw	100	20.51	0	1.34	0	3 oz	85	fillet	218
 173704	Fish, swordfish, cooked, dry heat	172	23.45	0	7.93	0	3 oz	85	piece	106
 173713	Fish, whiting, mixed species, raw	90	18.31	0	1.31	0	fillet	92	3 oz	85
@@ -1777,7 +1777,7 @@
 173878	Kielbasa, fully cooked, pan-fried	333	12.36	4.78	29.43	0	link	370
 174073	Soup, beef barley, ready to serve	52	2.81	7.94	0.96	0.9	cup	208	can	527
 174186	Fish, catfish, channel, wild, raw	95	16.38	0	2.82	0	3 oz	85	fillet	159
-174240	Fish, sablefish, cooked, dry heat	250	17.19	0	19.62	0	3 oz	85	0.5 fillet	151
+174240	Fish, sablefish, cooked, dry heat	250	17.19	0	19.62	0	3 oz	85	Half fillet	151
 174280	Tofu, salted and fermented (fuyu)	116	8.92	4.38	8		block	11
 174281	Yardlong beans, mature seeds, raw	347	24.33	61.91	1.31	11	cup	167
 174296	Refried beans, canned, vegetarian	83	5.28	13.5	0.87	4.7	cup	242	can	444
@@ -1807,7 +1807,7 @@
 168031	Walrus, liver, raw (Alaska Native)	125	21	3.5	3	
 168048	Salmonberries, raw (Alaska Native)	47	0.85	10.05	0.33	1.9
 168221	Pork, fresh, separable fat, cooked	626	7.06	0	66.1	0	3 oz	85	oz	28.35
-168390	Asparagus, cooked, boiled, drained	22	2.4	4.11	0.22	2	0.5 cup	90	4 spears (1/2" base)	60
+168390	Asparagus, cooked, boiled, drained	22	2.4	4.11	0.22	2	Half cup	90	4 spears (1/2" base)	60
 168414	Gourd, dishcloth (towelgourd), raw	20	1.2	4.35	0.2	1.1	cup (1" pieces)	95	gourd	178
 168590	Nuts, chestnuts, japanese, roasted	201	2.97	45.13	0.8		oz	28.35
 168757	Candies, HERSHEY'S SKOR Toffee Bar	541	3.13	63.73	30.37	1.3	bar 1.4 oz	39
@@ -1884,14 +1884,14 @@
 174132	Beverages, OCEAN SPRAY, Cran Grape	54	0.21	13.16	0	0.6	8 fl oz	240
 174214	Mollusks, clam, mixed species, raw	86	14.67	3.57	0.96	0	3 oz	85	large	20	lb (with shell), yield after shell removed	68	medium	14.5	small	9	cup (with liquid and clams)	227
 174231	Fish, butterfish, cooked, dry heat	187	22.15	0	10.28	0	fillet	25	3 oz	85
-174469	Duck, wild, breast, meat only, raw	123	19.85	0	4.25	0	0.5 breast, bone and skin removed	83
+174469	Duck, wild, breast, meat only, raw	123	19.85	0	4.25	0	Half breast, boneless and skinless	83
 174547	CAMPBELL'S, Tomato Soup, condensed	71	1.46	15.22	0.44	1.1	0.5 cup condensed	124
 174584	Sausage, smoked link sausage, pork	309	11.98	0.94	28.23	0	link (4" long x 1-1/8" dia)	68	link, little (2" long x 3/4" dia)	16
 174591	Oscar Mayer, Wieners (beef franks)	329	11.35	2.78	30.26	0	serving	45
 174608	Chicken breast, roll, oven-roasted	134	14.59	1.79	7.65	0	serving 2 oz	56
 174677	Grapefruit, raw, white, California	37	0.88	9.09	0.1		cup sections, with juice	230	0.5 fruit (3-3/4" dia)	118
 174807	Soup, egg drop, Chinese restaurant	27	1.16	4.29	0.61	0.4	cup	241
-174931	Bread, stuffing, dry mix, prepared	195	2.73	18.84	12.05	0.8	oz	28.35	0.5 cup	100
+174931	Bread, stuffing, dry mix, prepared	195	2.73	18.84	12.05	0.8	oz	28.35	Half cup	100
 174972	Cookies, sugar, refrigerated dough	436	4	61.22	19.48	0.9	serving	33	cookie dough for 1rolled cookie	17	cookie 1 pre-sliced cookie dough	26	oz	28.35
 174973	Cookies, vanilla wafers, lower fat	441	5	73.6	15.2	1.9	oz	28.35	cup, crumbs	80	large	6	medium	4	small	3
 174999	Hush puppies, prepared from recipe	337	7.7	46	13.5	2.8	oz	28.35	cup	152	hush puppy	22
@@ -1926,7 +1926,7 @@
 168763	Candies, REESE'S Peanut Butter Cups	515	10.24	55.36	30.53	3.6	package 0.6 oz 1 cup	17	package 1.6 oz 2 cups	45	miniature	7
 168784	Puddings, vanilla, dry mix, instant	377	0	92.9	0.6	0	package (3.5 oz)	99	portion, amount to make 1/2 cup	25
 168802	Frostings, vanilla, creamy, dry mix	410	0.3	93.8	4.9	0.1	package	411	0.08 package	34
-168815	Frozen yogurts, vanilla, soft-serve	159	4	24.2	5.6	0	0.5 cup	72
+168815	Frozen yogurts, vanilla, soft-serve	159	4	24.2	5.6	0	Half cup	72
 168851	Snacks, pork skins, barbecue-flavor	538	57.9	1.6	31.8		oz	28.35	0.5 oz	14.2
 168855	Snacks, rice cakes, brown rice, rye	386	8.1	79.9	3.8	4	cake	9	2 cakes	18
 168896	Wheat flour, white, bread, enriched	361	11.98	72.53	1.66	2.4	cup	137
@@ -1950,7 +1950,7 @@
 169877	Salad dressing, caesar, low calorie	110	0.3	18.6	4.4	0.1	tbsp	15	cup	240
 169901	Cheese, american cheddar, imitation	239	16.7	11.6	14	0	slice	21	cubic inch	18	cup	224
 169916	Oranges, raw, California, valencias	49	1.04	11.89	0.3	2.5	cup sections, without membranes	180	fruit (2-5/8" dia)	121
-170020	Peas and onions, frozen, unprepared	70	3.98	13.51	0.32	3.5	0.5 cup	69	package (10 oz)	284
+170020	Peas and onions, frozen, unprepared	70	3.98	13.51	0.32	3.5	Half cup	69	package (10 oz)	284
 170034	Potatoes, baked, skin, without salt	198	4.29	46.06	0.1	7.9	skin	58
 170036	Potatoes, hash brown, home-prepared	265	3	35.11	12.52	3.2	cup	156
 170052	Tomatoes, red, ripe, canned, stewed	26	0.91	6.19	0.19	1	cup	255
@@ -1978,13 +1978,13 @@
 171416	Salad dressing, french, home recipe	631	0.1	3.4	70.2	0	tablespoon	14	cup	220
 171438	Oil, industrial, soy, low linolenic	900	0	0	100	0	tablespoon	14	cup	218	teaspoon	4.5
 171497	Turkey, whole, wing, meat only, raw	115	23.66	0.14	1.48	0	4 oz	113	wing	346
-171554	Soup, pea, green, canned, condensed	125	6.54	20.18	2.23	3.9	0.5 cup	128	can (11.2 oz)	319
+171554	Soup, pea, green, canned, condensed	125	6.54	20.18	2.23	3.9	Half cup	128	can (11.2 oz)	319
 171564	Gravy, beef, canned, ready-to-serve	53	3.75	4.81	2.36	0.4	cup	233	can	291
 171824	Sauce, salsa, verde, ready-to-serve	38	1.13	6.36	0.89	1.9	2 Tbsp	30
-171830	Sauce, barbecue, OPEN PIT, original	132	0.44	29.45	1.41	0.5	tbsp	17	0.5 cup	137	cup	270
+171830	Sauce, barbecue, OPEN PIT, original	132	0.44	29.45	1.41	0.5	tbsp	17	Half cup	137	cup	270
 171834	Dip, FRITO'S, bean, original flavor	119	5.44	15.89	3.7	4.9	2 tbsp	36	container (9oz)	259
 172075	McDONALD'S, Fruit 'n Yogurt Parfait	105	2.73	20.72	1.3	1	item 5.2 oz	149
-172216	Cheese, Mexican, blend, reduced fat	282	24.69	3.41	19.4	0	oz	28.35	0.25 cup	28
+172216	Cheese, Mexican, blend, reduced fat	282	24.69	3.41	19.4	0	oz	28.35	Quarter cup	28
 172235	Vanilla extract, imitation, alcohol	237	0.05	2.41	0	0	tsp	4.2	tbsp	13
 172278	Babyfood, fruit, applesauce, junior	37	0	10.3	0	1.7	tbsp	16	oz	28.35	jar	170	jar Beech-Nut Stage 3 (6 oz)	170	jar Gerber Third Foods (6 oz)	170	jar Heinz Junior-3 (6 oz)	170
 172413	Goose, domesticated, meat only, raw	161	22.75	0	7.13	0	3 oz	85	0.5 goose	766
@@ -2019,7 +2019,7 @@
 174195	Fish, fish sticks, frozen, prepared	277	11.01	21.66	16.23	1.5	piece (4" x 2" x 1/2")	57	stick (4" x 1" x 1/2")	28
 174208	Crustaceans, lobster, northern, raw	77	16.52	0	0.75	0	lobster	150	3 oz	85
 174223	Mollusks, squid, mixed species, raw	92	15.58	3.08	1.38	0	oz, boneless	28.35	3 oz	85
-174238	Fish, pout, ocean, cooked, dry heat	102	21.33	0	1.17	0	0.5 fillet	137	3 oz	85
+174238	Fish, pout, ocean, cooked, dry heat	102	21.33	0	1.17	0	Half fillet	137	3 oz	85
 174302	Soy protein isolate, potassium type	321	88.32	2.59	0.53	0	oz	28.35
 174349	Game meat, raccoon, cooked, roasted	255	29.2	0	14.5	0	3 oz	85	piece, cooked (yield from 1 lb raw meat, boneless)	399
 174475	Squab, (pigeon), meat and skin, raw	294	18.47	0	23.8	0	3 oz	85	squab	199
@@ -2036,7 +2036,7 @@
 175074	Archway Home Style Cookies, Oatmeal	421	5.48	68.17	14.08	2.9	serving	25
 175164	Crustaceans, crab, alaska king, raw	84	18.29	0	0.6	0	3 oz	85	leg	172
 175165	Fish, catfish, channel, farmed, raw	119	15.23	0	5.94	0	3 oz	85	fillet	159
-175167	Fish, salmon, Atlantic, farmed, raw	208	20.42	0	13.42	0	3 oz	85	0.5 fillet	198
+175167	Fish, salmon, Atlantic, farmed, raw	208	20.42	0	13.42	0	3 oz	85	Half fillet	198
 175208	Cowpeas, catjang, mature seeds, raw	343	23.85	59.64	2.07	10.7	cup	167
 167559	Snacks, tortilla chips, nacho cheese	519	7.36	60.81	27.42	5.1	oz	28.35
 167560	Snacks, tortilla chips, ranch-flavor	501	7.19	62.74	24.63	4	oz	28.35	bag (7 oz)	198
@@ -2064,11 +2064,11 @@
 169946	Pineapple, frozen, chunks, sweetened	86	0.4	22.2	0.1	1.1	cup, chunks	245
 169972	Brussels sprouts, frozen, unprepared	41	3.78	7.86	0.41	3.8	0.33 package (10 oz)	95	package (10 oz)	284	package (2 lb)	907
 170028	Potatoes, white, flesh and skin, raw	69	1.68	15.71	0.1	2.4	0.5 cup, diced	75	large	369	medium	213	small	92
-170033	Potatoes, baked, flesh, without salt	93	1.96	21.55	0.1	1.5	0.5 cup	61	potato (2-1/3" x 4-3/4")	156
+170033	Potatoes, baked, flesh, without salt	93	1.96	21.55	0.1	1.5	Half cup	61	potato (2-1/3" x 4-3/4")	156
 170272	Chocolate, dark, 60-69% cacao solids	579	6.12	52.42	38.31	8	oz	28.35	bar	112
 170273	Chocolate, dark, 70-85% cacao solids	598	7.79	45.9	42.63	10.9	oz	28.35	bar	101
 170325	WENDY'S, CLASSIC DOUBLE, with cheese	241	16.52	11.71	14.2	1.1	item	310
-170425	Peas and carrots, frozen, unprepared	53	3.4	11.15	0.47	3.4	0.5 cup	70	package (10 oz)	284
+170425	Peas and carrots, frozen, unprepared	53	3.4	11.15	0.47	3.4	Half cup	70	package (10 oz)	284
 170435	Potatoes, red, flesh and skin, baked	87	2.3	19.59	0.15	1.8	potato large (3" to 4-1/4" dia.	299	potato medium (2-1/4" to 3-1/4" dia.)	173	potato small (1-3/4" to 2-1/2" dia.)	138
 170443	Potatoes, canned, solids and liquids	44	1.2	9.89	0.11	1.4	cup, whole	300	can (303 x 406)	454
 170455	Taro, tahitian, cooked, without salt	44	4.16	6.85	0.68		cup slices	137
@@ -2085,9 +2085,9 @@
 170939	Babyfood, vegetables, peas, strained	50	3.27	8.36	0.43	2	tbsp	16	oz	28.35	jar	95	cup	240	container	91
 170985	Babyfood, juice, apple, with calcium	46	0.06	11.1	0.1	0.4	serving	189
 171001	Babyfood, Baby MUM MUM Rice Biscuits	391	12.5	83.21	0.87	0	4 biscuit	8
-171174	Sauce, sofrito, prepared from recipe	237	12.8	5.46	18.2	1.7	0.5 cup	103
+171174	Sauce, sofrito, prepared from recipe	237	12.8	5.46	18.2	1.7	Half cup	103
 171309	Yogurt, Greek, whole, plain, CHOBANI	82	8.24	3.24	4.01	0.8
-171539	Soup, beef noodle, canned, condensed	67	3.85	7.16	2.46	0.6	0.5 cup	125	can (10.75 oz)	305
+171539	Soup, beef noodle, canned, condensed	67	3.85	7.16	2.46	0.6	Half cup	125	can (10.75 oz)	305
 171553	Soup, oyster stew, canned, condensed	48	1.72	3.32	3.13	0	0.5 cup (4 fl oz)	123	can (10.5 oz)	298
 171557	Soup, tomato rice, canned, condensed	93	1.64	17.08	2.12	1.3	0.5 cup (4 fl oz)	129	can (11 oz), undiluted	312
 171562	Soup, chicken broth or bouillon, dry	267	16.66	18.01	13.88	0	cube	4	teaspoon	2
@@ -2098,8 +2098,8 @@
 171666	Cereals, WHEATENA, cooked with water	56	2	11.8	0.5	2.7	cup	243	0.75 cup	182
 171674	Cereals, MALT-O-MEAL, chocolate, dry	363	10.6	79.55	0.82	2.8	3 tbsp (1 NLEA serving)	35
 171978	Mollusks, oyster, eastern, wild, raw	51	5.71	2.72	1.71	0	6 medium	84	cup	248
-172000	Fish, salmon, chum, cooked, dry heat	154	25.82	0	4.83	0	3 oz	85	0.5 fillet	154
-172001	Fish, salmon, pink, cooked, dry heat	153	24.58	0	5.28	0	3 oz	85	0.5 fillet	124
+172000	Fish, salmon, chum, cooked, dry heat	154	25.82	0	4.83	0	3 oz	85	Half fillet	154
+172001	Fish, salmon, pink, cooked, dry heat	153	24.58	0	5.28	0	3 oz	85	Half fillet	124
 172071	McDONALD'S, Sausage Biscuit with Egg	311	11.27	19.28	22.26	0.8	item 5.7 oz	163
 172079	Fast foods, miniature cinnamon rolls	403	7.02	53.38	17.95	2.2	each	25
 172109	Lean Pockets, Meatballs & Mozzarella	240	10.49	32.28	7.7	2	each	128
@@ -2112,11 +2112,11 @@
 172524	Game meat, squirrel, cooked, roasted	173	30.77	0	4.69	0	3 oz	85	piece, cooked (yield from 1 lb raw meat, boneless)	313
 172779	Pie, blueberry, prepared from recipe	245	2.7	33.5	11.9		oz	28.35	piece (1/8 of 9" dia)	147
 172806	Bread, crumbs, dry, grated, seasoned	383	14.13	68.49	5.48	4.9	oz	28.35	cup	120
-172880	Sauce, pizza, canned, ready-to-serve	54	2.18	8.66	1.15	2	0.25 cup	63
+172880	Sauce, pizza, canned, ready-to-serve	54	2.18	8.66	1.15	2	Quarter cup	63
 172934	Pork sausage, link/patty, unprepared	288	15.39	0.93	24.8	0	link	25
 173137	Formulated bar, POWER BAR, chocolate	363	14.15	69.63	3.11	5.7	bar	68
 173146	Snacks, granola bites, mixed flavors	451	7.17	66.27	17.5	5.7	package	20
-173180	Beverages, Protein powder whey based	352	78.13	6.25	1.56	3.1	0.33 cup	32
+173180	Beverages, Protein powder whey based	352	78.13	6.25	1.56	3.1	Third cup	32
 173185	Alcoholic beverage, wine, table, all	83	0.07	2.72	0	0	serving (5 fl oz)	148	fl oz	29.5
 173190	Alcoholic beverage, wine, table, red	85	0.07	2.61	0	0	fl oz	29.4	serving (5 fl oz)	147
 173213	Beverages, grape juice drink, canned	57	0	14.55	0	0.1	fl oz	31.3	6 fl oz	188	8 fl oz	250	serving	227
@@ -2145,7 +2145,7 @@
 175061	Danish pastry, raspberry, unenriched	371	5.4	47.8	18.5	1.9	oz	28.35	pastry (4-1/4" dia)	71
 175073	Archway Home Style Cookies, Molasses	403	4.25	69.41	12.06	1.2	serving	26
 175078	Artificial Blueberry Muffin Mix, dry	407	4.7	77.45	8.7		muffin	31
-175163	Fish, yellowtail, mixed species, raw	146	23.14	0	5.24	0	3 oz	85	0.5 fillet	187
+175163	Fish, yellowtail, mixed species, raw	146	23.14	0	5.24	0	3 oz	85	Half fillet	187
 175235	Vitasoy USA Azumaya, Extra Firm Tofu	88	10.07	1.53	4.6	0.9	0.2 package	79
 167555	Snacks, pretzels, hard, plain, salted	384	10.04	80.39	2.93	3.4	oz	28.35	10 twists	60
 167567	Baking chocolate, unsweetened, liquid	472	12.1	36.2	47.7	18.1	oz	28.35
@@ -2169,14 +2169,14 @@
 168779	Puddings, chocolate, dry mix, instant	378	2.3	87.9	1.9	3.6	package (3.5 oz)	99	portion, amount to make 1/2 cup	25
 168848	Frozen yogurts, chocolate, soft-serve	160	4	24.9	6	2.2	0.5 cup (4 fl oz)	72
 168904	Macaroni, vegetable, enriched, cooked	128	4.53	26.61	0.11	4.3	cup spiral shaped	134
-168959	Spanish rice mix, dry mix, unprepared	363	10.62	76.45	1.62	3.1	0.5 cup	70	0.33 cup	56	tbsp	8.8
+168959	Spanish rice mix, dry mix, unprepared	363	10.62	76.45	1.62	3.1	Half cup	70	Third cup	56	tbsp	8.8
 168978	Ascidians (tunughnak) (Alaska Native)	20	3.8	0	0.5	
 168987	Fish, devilfish, meat (Alaska Native)	97	11.7	0	5.3	
 169007	Tamales, masa and pork filling (Hopi)	168	13.19	18.28	4.7	3.3	4 oz	113
 169027	Restaurant, family style, onion rings	356	4.89	40.72	19.28	2.6	serving	259
 169212	Bamboo shoots, canned, drained solids	19	1.72	3.22	0.4	1.4	cup (1/8" slices)	131	can (303 x 406)	262
 169232	Gourd, white-flowered (calabash), raw	14	0.62	3.39	0.02	0.5	0.5 cup (1" pieces)	58	gourd	771
-169284	Soybeans, mature seeds, sprouted, raw	122	13.09	9.57	6.7	1.1	0.5 cup	35	10 sprouts	10
+169284	Soybeans, mature seeds, sprouted, raw	122	13.09	9.57	6.7	1.1	Half cup	35	10 sprouts	10
 169391	Cauliflower, green, cooked, with salt	32	3.04	6.28	0.31	3.3	0.5 cup (1" pieces)	62
 169407	Seeds, watermelon seed kernels, dried	557	28.33	15.31	47.37		cup	108	oz	28.35
 169603	Puddings, chocolate, dry mix, regular	362	2.6	89.3	2.1	4.5	package (3.5 oz)	99	portion, amount to make 1/2 cup	25
@@ -2214,7 +2214,7 @@
 171583	Soup, vegetable broth, ready to serve	5	0.24	0.93	0.07	0	cup	221	can	390	carton (32 oz)	926
 171660	Cereals, CREAM OF WHEAT, instant, dry	366	10.6	75.5	1.4	3.3	tbsp	11.5	cup	178
 171725	Custard-apple, (bullock's-heart), raw	101	1.7	25.2	0.6	2.4
-171828	Sauce, barbecue, BULL'S-EYE, original	170	0.91	39.95	0.67	1	tbsp	16	0.5 cup	148	cup	291
+171828	Sauce, barbecue, BULL'S-EYE, original	170	0.91	39.95	0.67	1	tbsp	16	Half cup	148	cup	291
 171858	Cookies, gluten-free, chocolate wafer	541	4.06	62.82	30.42	1.6	3 cookies	23
 171900	Beverages, OCEAN SPRAY, Cran Lemonade	45	0.07	11.12	0	0.6	8 fl oz	247
 171956	Fish, cod, Atlantic, cooked, dry heat	105	22.83	0	0.86	0	3 oz	85	fillet	180
@@ -2314,7 +2314,7 @@
 169866	Frankfurter, meat and poultry, low fat	121	15.5	8.4	2.8	0.1	cup, sliced	143
 169885	Beans, liquid from stewed kidney beans	47	1.8	2.8	3.2	0.1	cup	240
 170097	Mushrooms, shiitake, cooked, with salt	56	1.56	14.39	0.22	2.1	cup pieces	145	4 mushrooms	72
-170137	Tomatoes, red, ripe, cooked, with salt	18	0.95	4.01	0.11	0.7	cup	240	0.5 cup	120
+170137	Tomatoes, red, ripe, cooked, with salt	18	0.95	4.01	0.11	0.7	cup	240	Half cup	120
 170171	Nuts, coconut cream, canned, sweetened	357	1.17	53.21	16.31	0.2	tbsp	19	cup	296
 170199	Beef, cured, corned beef, brisket, raw	198	14.68	0.14	14.9	0	oz	28.35	lb	453.6
 170246	Snacks, popcorn, air-popped (Unsalted)	382	12	77.9	4.2	15.1	cup	8	oz	28.35
@@ -2327,7 +2327,7 @@
 170695	Fast foods, roast beef sandwich, plain	244	15.17	22.21	10.3	1.3	sandwich	149
 170729	BURGER KING, DOUBLE WHOPPER, no cheese	252	13.94	13.74	15.66	1.4	item	374
 170789	PIZZA HUT, breadstick, parmesan garlic	343	12.2	44.48	12.88	2.4	breadstick	43
-170876	Milk, dry, whole, with added vitamin D	496	26.32	38.42	26.71	0	0.25 cup	32	cup	128
+170876	Milk, dry, whole, with added vitamin D	496	26.32	38.42	26.71	0	Quarter cup	32	cup	128
 170910	Milk, chocolate, lowfat, reduced sugar	57	3.43	7.68	1.04	0
 170964	Babyfood, cereal, mixed, dry fortified	399	6.66	78.21	6.66	6.7	tbsp	2.5	0.5 oz	15
 170977	Babyfood, dessert, dutch apple, junior	79	0.2	19.18	0.16	1.4	oz	28.35	jar	170
@@ -2363,11 +2363,11 @@
 173712	Fish, whitefish, mixed species, smoked	108	23.4	0	0.93	0	cup, cooked	136	oz, boneless	28.35	cubic inch, boneless	17	3 oz	85
 173888	Cereals ready-to-eat, POST Bran Flakes	328	9.9	80.5	2.1	18.3	0.75 cup (1 NLEA serving)	30
 173893	Cereals ready-to-eat, RALSTON TASTEEOS	395	10.71	75.96	5.36	10.7	cup (1 NLEA serving)	28
-174069	Dip, TOSTITOS, salsa con queso, medium	133	2.92	11.72	8.26	0.6	2 tbsp	30	0.5 cup	125
+174069	Dip, TOSTITOS, salsa con queso, medium	133	2.92	11.72	8.26	0.6	2 tbsp	30	Half cup	125
 174111	Beverages, Kiwi Strawberry Juice Drink	47	0	12.26	0	0	16 fl oz	473
 174113	Beverages, POWERADE, Zero, Mixed Berry	0	0	0.14	0	0	12 fl oz	360
 174172	Beverages, Energy drink, FULL THROTTLE	46	0.25	12.08	0.08	0	serving 8 fluid oz	240	can	480
-174236	Fish, mackerel, king, cooked, dry heat	134	26	0	2.56	0	3 oz	85	0.5 fillet	154
+174236	Fish, mackerel, king, cooked, dry heat	134	26	0	2.56	0	3 oz	85	Half fillet	154
 174243	Fish, shad, american, cooked, dry heat	252	21.71	0	17.65	0	fillet	144	3 oz	85
 174251	Fish, roughy, orange, cooked, dry heat	105	22.64	0	0.9	0	3 oz	85
 174290	Tofu, extra firm, prepared with nigari	83	9.98	1.18	5.26	1	0.2 block	91
@@ -2388,7 +2388,7 @@
 175036	Tortillas, ready-to-bake or -fry, corn	218	5.7	44.64	2.85	6.3	oz	28.35	enchilada	19	tortilla	24
 175067	Taco shells, baked, without added salt	468	7.2	62.4	22.6	7.5	oz	28.35	medium	13	miniature (3" dia)	5
 175112	Alcoholic beverage, wine, dessert, dry	152	0.2	11.67	0	0	fl oz	29.5	glass (3.5 fl oz)	103
-175127	Fish, pike, northern, cooked, dry heat	113	24.69	0	0.88	0	3 oz	85	0.5 fillet	155
+175127	Fish, pike, northern, cooked, dry heat	113	24.69	0	0.88	0	3 oz	85	Half fillet	155
 175147	Fish, smelt, rainbow, cooked, dry heat	124	22.6	0	3.1	0	3 oz	85
 175172	Mollusks, oyster, eastern, farmed, raw	59	5.22	5.53	1.55	0	3 oz	85	6 medium	84
 175186	Beans, black turtle, mature seeds, raw	339	21.25	63.25	0.9	15.5	cup	184
@@ -2427,8 +2427,8 @@
 170889	Yogurt, fruit, low fat,9 g protein/8 oz	99	3.98	18.64	1.15	0	container (6 oz)	170	container (4.4 oz)	125	container (5 oz)	142	cup (8 fl oz)	245	container (8 oz)	227	0.5 container (4 oz)	113
 171025	Oil, sunflower, linoleic, (approx. 65%)	884	0	0	100	0	tbsp	13.6	cup	218	tsp	4.5
 171103	Turkey sticks, breaded, battered, fried	279	14.2	17	16.9		stick (2.25 oz)	64
-171142	Soup, bean with pork, canned, condensed	129	5.88	16.97	4.42	5.9	0.5 cup	130	can 11.5 oz	326
-171163	Soup, vegetable beef, canned, condensed	63	4.45	8.11	1.51	1.6	0.5 cup	126	can (10.75 oz)	305
+171142	Soup, bean with pork, canned, condensed	129	5.88	16.97	4.42	5.9	Half cup	130	can 11.5 oz	326
+171163	Soup, vegetable beef, canned, condensed	63	4.45	8.11	1.51	1.6	Half cup	126	can (10.75 oz)	305
 171179	Soup, SWANSON, beef broth, lower sodium	6	1.2	0.21	0.08		cup	213	can 14.5 oz	413	carton 32 oz	925
 171253	Cheese food, pasteurized process, swiss	323	21.92	4.5	24.14	0	oz	28.35	package (8 oz)	227
 171278	Milk, goat, fluid, with added vitamin D	69	3.56	4.45	4.14	0	fl oz	30.5	cup	244	quart	976
@@ -2438,14 +2438,14 @@
 171358	Babyfood, cereal, barley, dry fortified	376	13.2	69.4	6.6	6.6	tbsp	2.4	0.5 oz	15
 171443	Mayonnaise, reduced fat, with olive oil	361	0.37	0	40	0	tbsp	15	cup	232
 171524	Chicken, broiler, rotisserie, BBQ, skin	378	15.19	0.7	35.15	0	serving	85
-171543	Soup, chicken noodle, canned, condensed	48	2.37	6.07	1.55	0.9	0.5 cup	124
-171552	Soup, cream of onion, canned, condensed	88	2.2	10.4	4.2	0.4	0.5 cup	126	can (10.75 oz)	305
+171543	Soup, chicken noodle, canned, condensed	48	2.37	6.07	1.55	0.9	Half cup	124
+171552	Soup, cream of onion, canned, condensed	88	2.2	10.4	4.2	0.4	Half cup	126	can (10.75 oz)	305
 171609	Soup, chicken broth, low sodium, canned	16	2	1.2	0.6	0	cup	240
 171615	Soup, ramen noodle, chicken flavor, dry	439	10.22	60.23	17.52	2.9	package without flavor packet	81	packet	6
 171623	Cheesefurter, cheese smokie, pork, beef	328	14.1	1.51	29	0	2.33 links	100
 171646	Cereals ready-to-eat, granola, homemade	489	13.67	53.88	24.31	8.9	cup	122	oz	28.35
 171837	Cookies, animal, with frosting or icing	509	3	70.09	24.1	0.9	8 cookies 1 serving	31	package (40 g)	40
-171999	Fish, salmon, chinook, cooked, dry heat	231	25.72	0	13.38	0	3 oz	85	0.5 fillet	154
+171999	Fish, salmon, chinook, cooked, dry heat	231	25.72	0	13.38	0	3 oz	85	Half fillet	154
 172258	Babyfood, dinner, beef noodle, strained	63	2.44	8.18	2.26	1.3	tbsp	16	oz	28.35	jar	113	jar Gerber Second Food (4 oz)	113	jar Beech-Nut Stage 2 (4 oz)	113	jar Heinz Strained-2 (4 oz)	113
 172266	Babyfood, dinner, pasta with vegetables	60	1.7	8.4	2.1	1.5	jar, Gerber (4 oz)	113
 172440	Soybeans, mature seeds, roasted, salted	469	38.55	30.22	25.4	17.7	cup	172
@@ -2462,12 +2462,12 @@
 173247	Archway Home Style Cookies, Dutch Cocoa	431	4.5	69.44	14.99	2.6	serving	24
 173266	Fast foods, biscuit, with egg and bacon	305	11.33	19.06	20.73	0.5	biscuit	150
 173303	McDONALD'S, McFLURRY with M&M'S CANDIES	177	4.02	26.82	6.46	0.2	regular (12 fl oz)	348	large	504
-173347	RICE-A-RONI, chicken flavor, unprepared	356	10.64	76.08	1.04	1.2	0.33 cup	56	tbsp	10.2
+173347	RICE-A-RONI, chicken flavor, unprepared	356	10.64	76.08	1.04	1.2	Third cup	56	tbsp	10.2
 173489	Babyfood, dinner, beef lasagna, toddler	77	4.2	10	2.1		oz	28.35	jar	170
 173497	Babyfood, dinner, chicken stew, toddler	78	5.2	6.4	3.7	0.6	tbsp	16	oz	28.35	jar	170	jar	170
 173506	Babyfood, vegetables, carrots, strained	26	0.8	6	0.1	1.7	cup	224	tbsp	14	oz	28.35	jar	113	jar Beech-Nut Baby's First (2.5 oz)	71	jar Beech-Nut Stage I (4 oz)	113	jar Gerber First Foods (2.5 oz)	71	jar Earth's Best (4.5 oz)	128	jar Gerber Second Food (4 oz)	113	jar Heinz Strained-2 (4 oz)	113	jar Heinz Beginner-1 (2.5 oz)	71
 173592	Salad dressing, ranch dressing, regular	430	1.32	5.9	44.54	0	tablespoon	15	serving	30
-173692	Fish, salmon, sockeye, cooked, dry heat	156	26.48	0	5.57	0	3 oz	85	0.5 fillet	155
+173692	Fish, salmon, sockeye, cooked, dry heat	156	26.48	0	5.57	0	3 oz	85	Half fillet	155
 173721	Salmon nuggets, breaded, frozen, heated	212	12.69	13.96	11.72	0	oz	28.35
 173764	Vitasoy USA, Organic Nasoya Silken Tofu	47	4.8	1.4	2.5	0.3	0.2 package	91
 173823	Veal, loin, separable lean and fat, raw	177	20.07	0.07	10.07	0	4 oz	113	roast	1495
@@ -2500,7 +2500,7 @@
 168592	Nuts, almonds, honey roasted, unblanched	594	18.17	27.9	49.9	13.7	cup whole kernels	144	oz	28.35
 168606	Beef, retail cuts, separable fat, cooked	680	10.65	0	70.33	0	oz	28.35	3 oz	85
 168765	Candies, ROLO Caramels in Milk Chocolate	474	5.08	67.95	20.93	0.9	package 1 package	48	7 pieces	42
-168876	Rice, brown, parboiled, dry, UNCLE BEN'S	370	7.6	78.68	2.75	3.5	0.25 cup	48
+168876	Rice, brown, parboiled, dry, UNCLE BEN'S	370	7.6	78.68	2.75	3.5	Quarter cup	48
 168879	Rice, white, medium-grain, raw, enriched	360	6.61	79.34	0.58	1.4	cup	195
 169000	Sea lion, Steller, liver (Alaska Native)	137	22.9	0	5	
 169002	Sea lion, Steller, heart (Alaska Native)	102	17	1	3.3	
@@ -2534,15 +2534,15 @@
 171084	Turkey, whole, giblets, cooked, simmered	173	26.44	0	6.61	0	3 oz	85	giblets	95
 171090	Turkey, whole, dark meat, meat only, raw	108	21.28	0.15	2.5	0	4 oz	113	serving	85
 171154	Soup, mushroom barley, canned, condensed	61	1.5	9.6	1.8		0.5 cup (4 fl oz)	126	can (10.75 oz)	305
-171158	Soup, cream of potato, canned, condensed	74	1.51	12.79	1.88	1.3	0.5 cup	124
-171159	Soup, cream of shrimp, canned, condensed	72	2.22	6.53	4.14	0.2	0.5 cup	126	can	305
+171158	Soup, cream of potato, canned, condensed	74	1.51	12.79	1.88	1.3	Half cup	124
+171159	Soup, cream of shrimp, canned, condensed	72	2.22	6.53	4.14	0.2	Half cup	126	can	305
 171184	SMART SOUP, Vietnamese Carrot Lemongrass	44	1.3	8.2	1.06	1.5	10 oz 1 pouch	283
 171286	Yogurt, fruit, low fat, 11g protein/8 oz	105	4.86	18.6	1.41	0	container (6 oz)	170	0.5 container (4 oz)	113	container (8 oz)	227
-171360	Babyfood, cereal, oatmeal, dry fortified	394	10.99	73.48	6.36	7.3	tbsp	3.2	0.5 oz	15	0.25 cup	12.2	box	223
+171360	Babyfood, cereal, oatmeal, dry fortified	394	10.99	73.48	6.36	7.3	tbsp	3.2	0.5 oz	15	Quarter cup	12.2	box	223
 171364	Babyfood, cereal, with egg yolks, junior	52	1.9	7.1	1.8	0.9	oz	28.35	jar	170
 171376	Babyfood, dessert, peach cobbler, junior	67	0.3	18.3	0	0.7	tbsp	15	oz	28.35	jar	220	jar Gerber Third Foods (6 oz)	170
 171440	Oil, industrial, soy, fully hydrogenated	884	0	0	100	0	tablespoon	13.6	cup	218	teaspoon	4.5
-171540	Soup, cream of celery, canned, condensed	72	1.32	7.03	4.46	0.6	0.5 cup	126	can (10.75 oz)	305
+171540	Soup, cream of celery, canned, condensed	72	1.32	7.03	4.46	0.6	Half cup	126	can (10.75 oz)	305
 171652	Cereals ready-to-eat, POST, GOLDEN CRISP	380	5.5	90.1	1.7	5	0.75 cup (1 NLEA serving)	27
 171882	Beverages, Clam and tomato juice, canned	48	0.6	10.95	0.2	0.4	fl oz	30.2	can (5.5 oz)	166
 171897	Beverages, coffee, instant, with chicory	355	9.3	78.9	0.2	0.5	tsp, rounded	1.8
@@ -2579,13 +2579,13 @@
 173683	Fish, pompano, florida, cooked, dry heat	211	23.69	0	12.14	0	fillet	88	3 oz	85
 173861	Dutch brand loaf, chicken, pork and beef	273	12	3.93	22.91	0.3	slice	38
 173887	Cereals ready-to-eat, RALSTON CRISP RICE	383	6.69	86.22	1.26	0.7	1.25 cup (1 NLEA serving)	33	cup	28
-174072	Gravy, HEINZ Home Style, classic chicken	46	0.67	5.01	2.57		0.25 cup	58	cup	230	jar 12 oz	324
+174072	Gravy, HEINZ Home Style, classic chicken	46	0.67	5.01	2.57		Quarter cup	58	cup	230	jar 12 oz	324
 174080	Cookie, chocolate, with icing or coating	507	4.5	67.87	24.2	2.3	4 cookies	32
 174090	Rolls, hamburger or hot dog, whole wheat	269	12.38	44.93	4.38	6.1	roll	56
-174200	Fish, halibut, Atlantic and Pacific, raw	91	18.56	0	1.33	0	3 oz	85	0.5 fillet	204
+174200	Fish, halibut, Atlantic and Pacific, raw	91	18.56	0	1.33	0	3 oz	85	Half fillet	204
 174215	Mollusks, cuttlefish, mixed species, raw	79	16.24	0.82	0.7	0	3 oz	85
 174233	Fish, herring, Pacific, cooked, dry heat	250	21.01	0	17.79	0	fillet	144	3 oz	85
-174245	Fish, turbot, european, cooked, dry heat	122	20.58	0	3.78	0	3 oz	85	0.5 fillet	159
+174245	Fish, turbot, european, cooked, dry heat	122	20.58	0	3.78	0	3 oz	85	Half fillet	159
 174287	Veggie burgers or soyburgers, unprepared	177	15.7	14.27	6.3	4.9	pattie	70
 174437	Lamb, New Zealand, imported, brains, raw	118	11.33	0	8.03	0	4 oz	113
 174442	Lamb, New Zealand, imported, kidney, raw	84	15.21	0.03	2.54	0	4 oz	113
@@ -2640,7 +2640,7 @@
 170086	Beans, pinto, mature seeds, sprouted, raw	62	5.25	11.6	0.9	
 170200	Beef, cured, corned beef, brisket, cooked	251	18.17	0.47	18.98	0	3 oz	85
 170254	Snacks, tortilla chips, low fat, unsalted	416	11	80.1	5.7	5.3	oz	28.35
-170467	Turnip greens, canned, solids and liquids	14	1.36	2.42	0.3	1.7	0.5 cup	117	can, 15 oz (303 x 406)	425
+170467	Turnip greens, canned, solids and liquids	14	1.36	2.42	0.3	1.7	Half cup	117	can, 15 oz (303 x 406)	425
 170537	Squash, winter, hubbard, baked, with salt	50	2.48	10.81	0.62	4.9	cup, cubes	205
 170661	Ice creams, BREYERS, 98% Fat Free Vanilla	137	3.3	30.51	2.2	5.4	serving 1/2 cup	68
 170774	PIZZA HUT 14" Cheese Pizza, Stuffed Crust	274	12.23	30	11.63	1.7	slice	117	pizza	937
@@ -2661,7 +2661,7 @@
 171515	Chicken breast tenders, breaded, uncooked	263	14.73	15.01	15.75	1.1	3 oz	85	piece	15	4 pieces	62
 171560	Soup, beef broth or bouillon, powder, dry	213	15.97	17.4	8.89	0	cube	3.6	packet	6
 171790	Beef, ground, 95% lean meat / 5% fat, raw	137	21.41	0	5	0	4 oz	113
-171829	Sauce, barbecue, KC MASTERPIECE, original	160	1	37.92	0.52	1.4	tbsp	18	0.5 cup	138	cup	265
+171829	Sauce, barbecue, KC MASTERPIECE, original	160	1	37.92	0.52	1.4	tbsp	18	Half cup	138	cup	265
 171906	Alcoholic beverages, beer, higher alcohol	58	0.9	0.27	0	0	fl oz	30.6	bottle	355
 171915	Beverages, Tropical Punch, ready-to-drink	10	0	2.5	0	0	200 ml	200
 172028	Fast Foods, biscuit, with egg and sausage	312	11.13	21.05	20.77	0.2	item	162
@@ -2688,16 +2688,16 @@
 173255	Keebler, Keebler Chocolate Graham SELECTS	465	7.1	71.8	16.6		serving	31
 173337	Macaroni and Cheese, canned, microwavable	134	5.98	13.96	5.99	0.4	7.5 oz 1 serving	213
 173452	Cheese, parmesan, dry grated, reduced fat	265	20	1.37	20	0	cup	100	tbsp	5	oz	28.35
-173454	Milk, dry, whole, without added vitamin D	496	26.32	38.42	26.71	0	cup	128	0.25 cup	32
+173454	Milk, dry, whole, without added vitamin D	496	26.32	38.42	26.71	0	cup	128	Quarter cup	32
 173500	Babyfood, dinner, turkey and rice, junior	56	2.37	9.57	0.92	1	tbsp	16	oz	28.35	jar	170	jar Beech-Nut Stage 3 (6 oz)	170	jar Gerber Third Foods (6 oz)	170	jar Heinz Junior-3 (6 oz)	170
 173674	Fish, mackerel, spanish, cooked, dry heat	158	23.59	0	6.32	0	fillet	146	3 oz	85
 173885	Cereals ready-to-eat, POST, COCOA PEBBLES	397	4.8	85.7	4.1	1.6	0.75 cup (1 NLEA serving)	29
 173928	Apples, raw, without skin, cooked, boiled	53	0.26	13.64	0.36	2.4	cup slices	171
 174096	Cookies, chocolate, made with rice cereal	440	3.23	63.26	19.35	1.6	cookie	62
-174237	Fish, pollock, Atlantic, cooked, dry heat	118	24.92	0	1.26	0	3 oz	85	0.5 fillet	151
+174237	Fish, pollock, Atlantic, cooked, dry heat	118	24.92	0	1.26	0	3 oz	85	Half fillet	151
 174264	Peanuts, virginia, oil-roasted, with salt	578	25.87	19.86	48.62	8.9	cup	143	oz	28.35
 174277	Soy sauce made from soy and wheat (shoyu)	53	8.14	4.93	0.57	0.8	tbsp	16	tsp	5.3	cup	255	individual packet	8.9
-174522	Soup, chicken mushroom, canned, condensed	100	1.61	11.95	4.84	3.2	0.5 cup	124
+174522	Soup, chicken mushroom, canned, condensed	100	1.61	11.95	4.84	3.2	Half cup	124
 174593	Hormel Pillow Pak Sliced Turkey Pepperoni	243	30.99	3.78	11.52	0	serving	30
 174607	Kielbasa, Polish, turkey and beef, smoked	226	13.1	3.9	17.6	0	serving 2 oz	56
 174648	Cereals ready-to-eat, RALSTON Corn Flakes	384	5.9	88.01	0.91	2.7	cup (1 NLEA serving)	28
@@ -2754,7 +2754,7 @@
 169795	Whale, beluga, meat, dried (Alaska Native)	327	69.86	0	5.34	0	strip	45
 169960	Beans, shellie, canned, solids and liquids	30	1.76	6.19	0.19	3.4	cup	245
 170100	Onions, cooked, boiled, drained, with salt	42	1.36	9.56	0.19	1.4	cup	210	tbsp chopped	15	large	128	slice large (1/4" thick)	32	medium	94	slice medium (1/8" thick)	12	small	60	slice thin	8
-170111	Potatoes, baked, flesh and skin, with salt	93	2.5	21.15	0.13	2.2	0.5 cup	61	potato large (3" to 4-1/4" dia)	299	potato medium (2-1/4" to 3-1/4" dia)	173	potato small (1-3/4" to 2-1/2" dia)	138
+170111	Potatoes, baked, flesh and skin, with salt	93	2.5	21.15	0.13	2.2	Half cup	61	potato large (3" to 4-1/4" dia)	299	potato medium (2-1/4" to 3-1/4" dia)	173	potato small (1-3/4" to 2-1/2" dia)	138
 170155	Seeds, sunflower seed butter, without salt	617	17.28	23.32	55.2	5.7	tbsp	16	oz	28.35
 170174	Nuts, coconut water (liquid from coconuts)	19	0.72	3.71	0.2	1.1	cup	240	tbsp	15	coconut yields	206
 170279	Candies, fruit snacks, with high vitamin C	352	0.08	87.97	0	0	serving	44
@@ -2770,13 +2770,13 @@
 170971	Babyfood, cereal, with egg yolks, strained	51	1.9	7	1.8	0.9	oz	28.35	jar	113
 170984	Babyfood, juice, fruit punch, with calcium	52	0.2	12.7	0.1	0.4	fl oz	31.2
 171108	Chicken, cornish game hens, meat only, raw	116	20.04	0	3.33	0	3 oz	85	0.5 bird	120	bird whole	239
-171149	Soup, chicken vegetable, canned, condensed	61	2.94	7.01	2.32	0.7	0.5 cup	121	can (10.7 oz)	303
-171155	Soup, cream of mushroom, canned, condensed	79	1.35	6.8	5.3	0.7	0.5 cup	126
+171149	Soup, chicken vegetable, canned, condensed	61	2.94	7.01	2.32	0.7	Half cup	121	can (10.7 oz)	303
+171155	Soup, cream of mushroom, canned, condensed	79	1.35	6.8	5.3	0.7	Half cup	126
 171375	Babyfood, dessert, peach cobbler, strained	65	0.3	17.8	0	0.7	tbsp	15	oz	28.35	jar	113	jar Gerber Second Food (4 oz)	113	jar Heinz Strained-2 (4 oz)	113
-171545	Soup, chicken with rice, canned, condensed	68	1.84	11.57	1.56	0.9	0.5 cup	126
-171556	CAMPBELL'S, Chicken Noodle Soup, condensed	47	2.37	5.97	1.53		0.5 cup	123
-171579	Sauce, pesto, ready-to-serve, refrigerated	418	9.83	10.09	37.6	1.8	0.25 cup	63
-171580	Sauce, pesto, ready-to-serve, shelf stable	426	5	6.14	42.42	1.7	0.25 cup	61
+171545	Soup, chicken with rice, canned, condensed	68	1.84	11.57	1.56	0.9	Half cup	126
+171556	CAMPBELL'S, Chicken Noodle Soup, condensed	47	2.37	5.97	1.53		Half cup	123
+171579	Sauce, pesto, ready-to-serve, refrigerated	418	9.83	10.09	37.6	1.8	Quarter cup	63
+171580	Sauce, pesto, ready-to-serve, shelf stable	426	5	6.14	42.42	1.7	Quarter cup	61
 171642	Cereals ready-to-eat, QUAKER, CAP'N CRUNCH	398	4.39	85.51	5.12	2.5	0.75 cup (1 NLEA serving)	27
 171645	Cereals ready-to-eat, POST, FRUITY PEBBLES	402	4.62	86.1	4.02	0.8	0.75 cup (1 NLEA serving)	27
 171853	Pancakes, whole wheat, dry mix, incomplete	350	10.53	74.11	1.32	7.9	0.25 cup mix 1 serving	38
@@ -2801,10 +2801,10 @@
 173263	Rice, brown, parboiled, cooked, UNCLE BENS	147	3.09	31.33	0.85	1.7	cup	155
 173300	McDONALD'S, Bacon, Egg & Cheese McGRIDDLES	272	12.03	26.19	13.19	0.8	item 5.8 oz	165
 173346	Chicken tenders, breaded, frozen, prepared	240	14.62	14.86	13.58	1.7	piece	21
-173462	Egg substitute, liquid or frozen, fat free	48	10	2	0	0	0.25 cup	60	cup	240
+173462	Egg substitute, liquid or frozen, fat free	48	10	2	0	0	Quarter cup	60	cup	240
 173466	Ice cream, bar or stick, chocolate covered	331	4.1	24.5	24.1	0.8	bar	50
 173590	Salad dressing, italian dressing, fat-free	47	0.97	8.75	0.87	0.6	tbsp	14	cup	231
-173719	Fish, salmon, coho, wild, cooked, dry heat	139	23.45	0	4.3	0	3 oz	85	0.5 fillet	178
+173719	Fish, salmon, coho, wild, cooked, dry heat	139	23.45	0	4.3	0	3 oz	85	Half fillet	178
 173851	Game meat, bison, separable lean only, raw	109	21.62	0	1.84	0	oz	28.35	lb	453.6
 173890	Cereals ready-to-eat, QUAKER, KING VITAMAN	381	6.41	83.85	3.44	3.4	1.5 cup (1 NLEA serving)	31
 173903	Cereals, MALT-O-MEAL, original, plain, dry	365	11.8	77.25	0.7	2.1	3 tbsp (1 NLEA serving)	35
@@ -2814,9 +2814,9 @@
 174170	Beverages, V8 V- FUSION Juices, Acai Berry	45	0	10.98	0	0	serving 8 oz	246
 174194	Fish, eel, mixed species, cooked, dry heat	236	23.65	0	14.95	0	oz, boneless	28.35	oz with bone (yield after bone removed)	22	cubic inch, boneless	17	fillet	159	3 oz	85
 174217	Mollusks, mussel, blue, cooked, moist heat	172	23.8	7.39	4.48	0	3 oz	85
-174232	Fish, halibut, greenland, cooked, dry heat	239	18.42	0	17.74	0	3 oz	85	0.5 fillet	159
+174232	Fish, halibut, greenland, cooked, dry heat	239	18.42	0	17.74	0	3 oz	85	Half fillet	159
 174239	Fish, roe, mixed species, cooked, dry heat	204	28.62	1.92	8.23	0	oz	28.35	3 oz	85
-174247	Fish, wolffish, Atlantic, cooked, dry heat	123	22.44	0	3.06	0	0.5 fillet	119	3 oz	85
+174247	Fish, wolffish, Atlantic, cooked, dry heat	123	22.44	0	3.06	0	Half fillet	119	3 oz	85
 174261	Peanuts, all types, oil-roasted, with salt	599	28.03	15.26	52.5	9.4	cup, chopped	144	oz shelled (32 nuts)	28.35
 174262	Peanuts, all types, dry-roasted, with salt	587	24.35	21.26	49.66	8.4	oz	28.35	peanut	1
 174304	Tofu, fried, prepared with calcium sulfate	270	18.82	8.86	20.18	3.9	piece	13
@@ -2824,7 +2824,7 @@
 174517	Turkey, retail parts, wing, meat only, raw	112	22.48	0	2.49	0	4 oz	113	wing	518
 174552	CAMPBELL'S CHUNKY, Hearty Beef Barley Soup	56	2.89	8.98	0.92	1	cup	206	can	527
 174568	Soup, onion, dry, mix, prepared with water	12	0.32	2.77	0.01	0.3	serving 1 cup	230	fl oz	28.7
-174640	Cereals, QUAKER, Quick Oats with Iron, Dry	371	13.7	68.18	6.87	9.4	0.5 cup	40
+174640	Cereals, QUAKER, Quick Oats with Iron, Dry	371	13.7	68.18	6.87	9.4	Half cup	40
 174679	Grapefruit juice, white, canned, sweetened	46	0.58	11.13	0.09	0.1	cup	250	fl oz	31.2
 174856	Beverages, OCEAN SPRAY, Ruby Red cranberry	45	0.07	11.58	0.01	0.6	8 fl oz	227
 174863	Malt beverage, includes non-alcoholic beer	37	0.21	8.05	0.12	0	fl oz	29.6	cup	237
@@ -2845,7 +2845,7 @@
 167678	Restaurant, Chinese, chicken and vegetables	95	8.18	5.38	4.56	0.9	order	693	cup	153
 167769	Cherries, sour, canned, water pack, drained	42	0.69	10.45	0.21	1.2	cup	168
 167790	Naranjilla (lulo) pulp, frozen, unsweetened	25	0.44	5.9	0.22	1.1	cup thawed	120
-167803	Cranberry sauce, whole, canned, OCEAN SPRAY	158	0.75	40.4	0.05	1.2	0.25 cup	70
+167803	Cranberry sauce, whole, canned, OCEAN SPRAY	158	0.75	40.4	0.05	1.2	Quarter cup	70
 167954	Snacks, granola bars, soft, uncoated, plain	443	7.4	67.3	17.2	4.6	bar (1 oz)	28
 167979	Candies, HERSHEY'S GOLDEN ALMOND SOLITAIRES	569	11.97	46.85	37.13	4.4	13 pieces	41
 167994	Candies, MARS SNACKFOOD US, MARS Almond Bar	467	8.1	62.7	23	2	bar (1.76 oz)	50
@@ -2858,7 +2858,7 @@
 168115	Mayonnaise, low sodium, low calorie or diet	231	0.3	16	19.2	0	tbsp	14	cup	224
 168160	Prunes, dehydrated (low-moisture), uncooked	339	3.7	89.07	0.73		cup	132
 168200	Plantains, yellow, fried, Latino restaurant	236	1.42	40.77	7.51	3.2	cup	169
-168391	Balsam-pear (bitter gourd), leafy tips, raw	30	5.3	3.29	0.69		leaf	4	0.5 cup	24
+168391	Balsam-pear (bitter gourd), leafy tips, raw	30	5.3	3.29	0.69		leaf	4	Half cup	24
 168596	Nuts, almonds, dry roasted, with salt added	598	20.96	21.01	52.54	10.9	cup whole kernels	138	oz (22 whole kernels)	28.35
 168597	Nuts, cashew butter, plain, with salt added	609	12.12	30.3	53.03	3	tbsp	16	oz	28.35
 168603	Nuts, almond butter, plain, with salt added	614	20.96	18.82	55.5	10.3	tbsp	16	cup	250
@@ -2877,7 +2877,7 @@
 169368	Sesbania flower, cooked, steamed, with salt	21	1.14	5.1	0.05		cup	104
 169384	Tomatoes, sun-dried, packed in oil, drained	213	5.06	23.33	14.08	5.8	cup	110	piece	3
 169419	Nuts, almonds, oil roasted, with salt added	607	21.23	17.68	55.17	10.5	cup whole kernels	157	oz (22 whole kernels)	28.35
-169601	Desserts, apple crisp, prepared-from-recipe	161	1.75	30.84	3.43	1.4	0.5 cup	141	recipe yield	844
+169601	Desserts, apple crisp, prepared-from-recipe	161	1.75	30.84	3.43	1.4	Half cup	141	recipe yield	844
 169634	Candies, dark chocolate coated coffee beans	540	7.5	59.95	30	7.5	serving 28 pieces	40
 169637	Candies, milk chocolate coated coffee beans	549	7.41	55.25	33.18	5.7	oz	28.35
 169737	Pasta, cooked, enriched, without added salt	158	5.8	30.86	0.93	1.8	cup spaghetti not packed	124	cup spaghetti packed	151	cup elbows not packed	120	cup elbows packed	132	cup penne	107	cup farfalle	107	cup rotini	107	cup shells	105	cup lasagne	116
@@ -2897,7 +2897,7 @@
 170531	Spinach, cooked, boiled, drained, with salt	23	2.97	3.75	0.26	2.4	cup	180
 170547	Turnips, cooked, boiled, drained, with salt	22	0.71	5.06	0.08	2	cup, cubes	156	cup, mashed	230
 170594	Nuts, walnuts, dry roasted, with salt added	643	14.29	17.86	60.71	7.1	oz	28
-170678	Candies, M&M MARS Pretzel Chocolate Candies	447	5	72.94	15	2.5	0.25 cup	40
+170678	Candies, M&M MARS Pretzel Chocolate Candies	447	5	72.94	15	2.5	Quarter cup	40
 170772	WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, single	268	13.69	17.73	15.8	1.1	sandwich	215
 171002	Salad dressing, KRAFT Mayo Light Mayonnaise	334	0.6	8.5	32.9	0.1	tbsp	15
 171035	Margarine-like spread, BENECOL Light Spread	357	0	5.71	38.71		tablespoon (1 NLEA serving)	14
@@ -2909,7 +2909,7 @@
 171452	Chicken, broilers or fryers, skin only, raw	349	13.33	0	32.35	0	4 oz	113	0.5 unit (yield from 1 lb ready-to-cook chicken)	47	chicken, skin only	79
 171537	Soup, cream of asparagus, canned, condensed	69	1.82	8.52	3.26	0.4	0.5 cup (4 fl oz)	126	can (10.75 oz)	305
 171696	Applesauce, canned, sweetened, without salt	68	0.16	17.49	0.17	1.2	cup	246
-171827	Sauce, barbecue, SWEET BABY RAY'S, original	192	0.95	46.08	0.43	1.3	tbsp	18	0.5 cup	144	cup	280
+171827	Sauce, barbecue, SWEET BABY RAY'S, original	192	0.95	46.08	0.43	1.3	tbsp	18	Half cup	144	cup	280
 171872	Alcoholic Beverage, wine, table, red, Gamay	78	0.07	2.38	0		fl oz	29.4	serving 5 fl oz	147
 171885	Beverages, tea, green, ready-to-drink, diet	4	0	0.93	0	0	cup	269
 171893	Beverages, coffee, instant, regular, powder	353	12.2	75.4	0.5	0	tsp	1	packet	2
@@ -2940,7 +2940,7 @@
 173762	Vitasoy USA, Organic Nasoya Extra Firm Tofu	98	10.1	2.6	5.2	1.3	0.2 package	79
 173807	Peanuts, spanish, oil-roasted, without salt	579	28.01	17.45	49.04	8.9	cup	147	oz	28.35
 173859	Sausage, pork, chorizo, link or ground, raw	296	13.63	3.78	25.1	0	oz	28.35	link (4" long)	60
-174074	Sauce, enchilada, red, mild, ready to serve	30	0.62	4.87	0.91	0.5	0.25 cup	56	cup	224	can	283
+174074	Sauce, enchilada, red, mild, ready to serve	30	0.62	4.87	0.91	0.5	Quarter cup	56	cup	224	can	283
 174105	Waffles, gluten-free, frozen, ready-to-heat	263	2.72	43.05	8.84	1.4	waffle	45	box	242
 174129	Beverages, tea, ready-to-drink, lemon, diet	2	0	0.41	0	0	cup	266	16 fl oz	473
 174184	Fish, bass, fresh water, mixed species, raw	114	18.86	0	3.69	0	fillet	79	3 oz	85
@@ -2982,7 +2982,7 @@
 168523	Collards, cooked, boiled, drained, with salt	33	2.71	5.65	0.72	4	cup, chopped	190
 168747	Alcoholic beverage, beer, regular, BUDWEISER	41	0.36	2.97	0	0	fl oz	29.8	12 fl oz	357
 168767	Candies, MARS SNACKFOOD US, 3 MUSKETEERS Bar	436	2.6	77.77	12.75	1.5	serving 2.13 oz bar	60	serving 2 fun size bars	28
-168787	Egg custards, dry mix, prepared with 2% milk	112	4.13	17.61	2.83	0	0.5 cup	141
+168787	Egg custards, dry mix, prepared with 2% milk	112	4.13	17.61	2.83	0	Half cup	141
 168838	Syrups, table blends, pancake, with 2% maple	265	0	69.6	0.1	0	tbsp	20	serving 1/4 cup	83	cup	315
 168881	Rice, white, short-grain, enriched, uncooked	358	6.5	79.15	0.52	2.8	cup	200
 168883	Rice, white, glutinous, unenriched, uncooked	370	6.81	81.68	0.55	2.8	cup	185
@@ -3031,7 +3031,7 @@
 171493	Turkey, all classes, leg, meat and skin, raw	144	19.54	0	6.72	0	leg, bone removed	816
 171558	Soup, turkey, chunky, canned, ready-to-serve	57	4.33	5.96	1.87		cup (8 fl oz)	236	can (18.75 oz)	532
 171598	Gravy, meat or poultry, low sodium, prepared	53	3.8	6.16	2.4	0.3	cup	236
-171667	Cereals, whole wheat hot natural cereal, dry	342	11.2	75.2	2	9.5	cup	94	0.33 cup	31
+171667	Cereals, whole wheat hot natural cereal, dry	342	11.2	75.2	2	9.5	cup	94	Third cup	31
 171886	Beverages, Cocoa mix, no sugar added, powder	377	15.49	71.93	3	7.5	envelope Alba (.675 oz)	19	envelope  Swiss Miss (.53 oz)	15
 171896	Beverages, OCEAN SPRAY, Diet Cranberry Juice	4	0.07	0.8	0	0.6	8 fl oz	237
 171910	Beverages, tea, green, brewed, decaffeinated	0	0	0	0	0	240 ml	240
@@ -3087,7 +3087,7 @@
 175043	Leavening agents, yeast, baker's, active dry	325	40.44	41.22	7.61	26.9	tsp	4	tbsp	12	packet	7.2
 175079	Kraft, Stove Top Stuffing Mix Chicken Flavor	381	12.6	73.1	4.1	2.5
 175121	Fish, mackerel, jack, canned, drained solids	156	23.19	0	6.3	0	oz, boneless	28.35	cup	190	cubic inch	16	can (15 oz)	361
-175137	Fish, salmon, coho, wild, cooked, moist heat	184	27.36	0	7.5	0	3 oz	85	0.5 fillet	155
+175137	Fish, salmon, coho, wild, cooked, moist heat	184	27.36	0	7.5	0	3 oz	85	Half fillet	155
 175155	Fish, trout, rainbow, wild, cooked, dry heat	150	22.92	0	5.82	0	fillet	143	3 oz	85
 167551	Snacks, popcorn, caramel-coated, with peanuts	400	6.4	80.7	7.8	3.8	oz (approx 2/3 cup)	28.35	2 oz	57
 167579	Candies, fudge, vanilla, prepared-from-recipe	383	1.05	82.15	5.45	0	oz	28.35
@@ -3099,7 +3099,7 @@
 167660	Restaurant, Latino, empanadas, beef, prepared	335	11.31	31.19	18.37	2	piece	89
 167668	Restaurant, Chinese, fried rice, without meat	174	4.05	32.79	2.96	1.1	cup	137
 167720	Babyfood, meat, beef with vegetables, toddler	69	3.5	8.72	2.1	1.8	jar NFS	179
-167804	Cranberry sauce, jellied, canned, OCEAN SPRAY	160	1.05	40.61	0.04	1	0.25 cup	70
+167804	Cranberry sauce, jellied, canned, OCEAN SPRAY	160	1.05	40.61	0.04	1	Quarter cup	70
 167980	Candies, confectioner's coating, butterscotch	539	2.2	67.1	29.05	0	cup chips	170	oz	28.35
 168036	Willow, young leaves, chopped (Alaska Native)	122	6.1	20.7	1.6	
 168049	Caribou, shoulder meat, dried (Alaska Native)	271	59.38	0	3.67	0
@@ -3116,7 +3116,7 @@
 169059	Candies, chocolate covered, caramel with nuts	470	9.5	60.67	21	4.3	piece	14
 169119	Pears, canned, water pack, solids and liquids	29	0.19	7.81	0.03	1.6	cup, halves	244	half, with liquid	76
 169286	Spinach, canned, regular pack, drained solids	23	2.81	3.4	0.5	2.4	cup	214
-169313	Asparagus, cooked, boiled, drained, with salt	22	2.4	4.11	0.22	2	0.5 cup	90	4 spears (1/2" base)	60
+169313	Asparagus, cooked, boiled, drained, with salt	22	2.4	4.11	0.22	2	Half cup	90	4 spears (1/2" base)	60
 169334	Butterbur, cooked, boiled, drained, with salt	8	0.23	2.16	0.02	
 169429	Beef, grass-fed, strip steaks, lean only, raw	117	23.07	0	2.69	0	4 oz	113	steak	214
 169586	Candies, peanut brittle, prepared-from-recipe	486	7.57	71.24	18.98	2.5	oz	28.35
@@ -3147,7 +3147,7 @@
 171082	Turkey, whole, skin (light and dark), roasted	459	23.94	0.57	39.31	0	3 oz	85
 171088	Turkey, whole, light meat, meat and skin, raw	161	21.96	0.15	7.43	0	4 oz	113	lb	453
 171145	Soup, chicken, canned, chunky, ready-to-serve	71	5.06	6.88	2.64	0.6	cup	245
-171161	Soup, vegetarian vegetable, canned, condensed	59	1.72	9.78	1.58	0.5	0.5 cup	126	can (10.5 oz)	298
+171161	Soup, vegetarian vegetable, canned, condensed	59	1.72	9.78	1.58	0.5	Half cup	126	can (10.5 oz)	298
 171188	Sauce, hot chile, sriracha, TUONG OT SRIRACHA	79	1.86	15.87	0.9	2.2	tsp	6.2
 171264	Milk substitutes, fluid, with lauric acid oil	61	1.75	6.16	3.41	0	cup	244	quart	976
 171277	Milk, chocolate beverage, hot cocoa, homemade	77	3.52	10.74	2.34	1	cup	250	fl oz	31.2
@@ -3173,7 +3173,7 @@
 171982	Mollusks, squid, mixed species, cooked, fried	175	17.94	7.79	7.48	0	3 oz	85
 171985	Fish, salmon, chinook, smoked, (lox), regular	117	18.28	0	4.32	0	oz	28.35	3 oz	85
 172003	Fish, sunfish, pumpkin seed, cooked, dry heat	114	24.87	0	0.9	0	fillet	37	3 oz	85
-172005	Fish, tuna, skipjack, fresh, cooked, dry heat	132	28.21	0	1.29	0	3 oz	85	0.5 fillet	154
+172005	Fish, tuna, skipjack, fresh, cooked, dry heat	132	28.21	0	1.29	0	3 oz	85	Half fillet	154
 172040	PIZZA HUT 12" Cheese Pizza, Hand-Tossed Crust	271	11.93	31.22	10.89	1.8	slice	96	pizza	738
 172043	DOMINO'S 14" Cheese Pizza, Crunchy Thin Crust	298	12.33	28.18	15.1	2.5	slice	70	pizza	540
 172073	McDONALD'S, Bacon Ranch Salad without chicken	61	4.14	4.2	3.64	1.5	item 7.8 oz	223
@@ -3188,7 +3188,7 @@
 172395	Chicken, roasting, meat only, cooked, roasted	167	25.01	0	6.63	0	cup, chopped or diced	140
 172398	Chicken, roasting, light meat, meat only, raw	109	22.2	0	1.63	0	0.5 chicken, bone and skin removed	220
 172617	Lamb, New Zealand, imported, ground lamb, raw	193	20.33	0	12.41	0	4 oz	113
-172693	Bread, stuffing, cornbread, dry mix, prepared	179	2.9	21.9	8.8	2.9	oz	28.35	0.5 cup	100
+172693	Bread, stuffing, cornbread, dry mix, prepared	179	2.9	21.9	8.8	2.9	oz	28.35	Half cup	100
 172696	Cake, boston cream pie, commercially prepared	252	2.4	42.9	8.5	1.4	oz	28.35	piece (1/6 of pie)	92
 172757	Doughnuts, yeast-leavened, with creme filling	361	6.4	30	24.5	0.8	oz	28.35	doughnut oval (3-1/2" x 2-1/2")	85
 172759	Doughnuts, yeast-leavened, with jelly filling	340	5.9	39	18.7	0.9	oz	28.35	doughnut oval (3-1/2" x 2-1/2")	85
@@ -3248,7 +3248,7 @@
 168449	Pumpkin, cooked, boiled, drained, without salt	20	0.72	4.9	0.07	1.1	cup, mashed	245
 168463	Spinach, cooked, boiled, drained, without salt	23	2.97	3.75	0.26	2.4	cup	180
 168518	Carrots, canned, no salt added, drained solids	25	0.64	5.54	0.19	1.5	cup, sliced	146	cup, mashed	228	slice	2.8	can (303 x 406)	284
-168536	Lotus root, cooked, boiled, drained, with salt	66	1.58	16.02	0.07	3.1	0.5 cup	60	10 slices (2-1/2" dia)	89
+168536	Lotus root, cooked, boiled, drained, with salt	66	1.58	16.02	0.07	3.1	Half cup	60	10 slices (2-1/2" dia)	89
 168588	Nuts, almond butter, plain, without salt added	614	20.96	18.82	55.5	10.3	tbsp	16	cup	250
 168839	Syrups, table blends, corn, refiner, and sugar	319	0	83.9	0	0	cup	316	tbsp	20
 168964	Rice mix, white and wild, flavored, unprepared	142	3.49	26.28	2.57	0.8	cup	191
@@ -3259,8 +3259,8 @@
 169281	Sesbania flower, cooked, steamed, without salt	22	1.14	5.23	0.05		cup	104
 169447	Beef, ground, patties, frozen, cooked, broiled	295	23.05	0	21.83	0	3 oz	85	unit, cooked (yield from 1 lb raw meat)	313
 169577	Syrups, table blends, pancake, reduced-calorie	165	0	44.55	0	0	serving 1/4 cup	73	tbsp	15	oz	28.35	cup	240
-169596	Gelatin desserts, dry mix, prepared with water	60	1.22	14.19	0	0	0.5 cup	135	serving	21	package 3 oz, yields 2 cups	540
-169611	Puddings, rice, dry mix, prepared with 2% milk	111	3.29	20.81	1.63	0.1	0.5 cup	128
+169596	Gelatin desserts, dry mix, prepared with water	60	1.22	14.19	0	0	Half cup	135	serving	21	package 3 oz, yields 2 cups	540
+169611	Puddings, rice, dry mix, prepared with 2% milk	111	3.29	20.81	1.63	0.1	Half cup	128
 169639	Candies, MARS SNACKFOOD US, SNICKERS MUNCH bar	536	15.25	43.64	36.22	4.7	serving 1.42 oz bar	40
 169690	Candies, semisweet chocolate, made with butter	477	4.2	63.4	29.7	5.9	cup chips (6 oz package)	170	cup large chips	182	cup mini chips	173	oz (approx 60 pcs)	28.35
 169727	Pasta, fresh-refrigerated, plain, as purchased	288	11.31	54.73	2.3		4.5 oz	128
@@ -3309,12 +3309,12 @@
 171634	Frankfurter, meat and poultry, cooked, grilled	302	10.67	5.24	26.43	0	frankfurter	48
 171928	Beverages, V8 SPLASH Juice Drinks, Berry Blend	29	0	7.41	0		serving 8 oz	243
 171963	Fish, grouper, mixed species, cooked, dry heat	118	24.84	0	1.3	0	3 oz	85	fillet	202
-171998	Fish, salmon, Atlantic, wild, cooked, dry heat	182	25.44	0	8.13	0	3 oz	85	0.5 fillet	154
+171998	Fish, salmon, Atlantic, wild, cooked, dry heat	182	25.44	0	8.13	0	3 oz	85	Half fillet	154
 172006	Fish, tuna, yellowfin, fresh, cooked, dry heat	130	29.15	0	0.59	0	3 oz	85
 172061	McDONALD'S, Vanilla Reduced Fat Ice Cream Cone	162	4.24	26.36	4.86	0.1	item (3.2 oz)	90
 172066	McDONALD'S, DOUBLE QUARTER POUNDER with Cheese	262	16.96	14.43	16.22	1	item	280
 172076	BURGER KING, CROISSAN'WICH with Egg and Cheese	283	10.35	24.79	15.78	0.7	item	110
-172194	Milk, canned, evaporated, with added vitamin A	134	6.81	10.04	7.56	0	fl oz	31.5	0.5 cup	126
+172194	Milk, canned, evaporated, with added vitamin A	134	6.81	10.04	7.56	0	fl oz	31.5	Half cup	126
 172242	Seasoning mix, dry, sazon, coriander & annatto	0	0	0	0	0	0.25 tsp	1
 172287	Babyfood, dinner, apples and chicken, strained	65	2.16	10.88	1.38	1.8	oz	28.35	jar	113	jar Gerber Second Food (4 oz)	113	jar Beech-Nut Stage 2 (4 oz)	113	jar Heinz Strained-2 (4 oz)	113
 172288	Babyfood, dinner, broccoli and chicken, junior	62	3.59	6.34	2.48	1.4	tbsp	29	container	162
@@ -3338,7 +3338,7 @@
 173741	Beans, kidney, all types, mature seeds, canned	84	5.22	14.5	0.6	4.3	cup	256
 173895	Cereals ready-to-eat, MALT-O-MEAL, CORN BURSTS	385	3.32	90.59	0.35	1.9	cup (1 NLEA serving)	31
 173913	Cereals ready-to-eat, wheat, puffed, fortified	364	14.7	79.6	1.2	4.4	cup	12	0.5 oz	14.2
-174068	Dip, salsa con queso, cheese and salsa- medium	143	3.14	11.14	9.51	0.7	2 tbsp	30	0.5 cup	125
+174068	Dip, salsa con queso, cheese and salsa- medium	143	3.14	11.14	9.51	0.7	2 tbsp	30	Half cup	125
 174109	Alcoholic Beverage, wine, table, red, Mouvedre	88	0.07	2.64	0		fl oz	29.4	serving 5 fl oz	147
 174165	Beverages, V8 SPLASH Juice Drinks, Mango Peach	33	0	8.23	0		serving 8 oz	243
 174189	Fish, cod, Atlantic, canned, solids and liquid	105	22.76	0	0.86	0	3 oz	85	can	312
@@ -3346,7 +3346,7 @@
 174300	Soybeans, mature seeds, roasted, no salt added	469	38.55	30.22	25.4	17.7	cup	172
 174301	Soy protein concentrate, produced by acid wash	328	63.63	25.41	0.46	5.5	oz	28.35
 174491	Chicken, liver, all classes, cooked, pan-fried	172	25.78	1.11	6.43	0	3 oz	85	liver	44
-174538	Soup, vegetable, canned, low sodium, condensed	65	2.2	12.11	0.9	2.1	0.5 cup	126
+174538	Soup, vegetable, canned, low sodium, condensed	65	2.2	12.11	0.9	2.1	Half cup	126
 174548	CAMPBELL'S CHUNKY, Classic Chicken Noodle Soup	47	3.41	5.41	1.3	1	cup	243	can	526
 174605	Sausage, chicken, beef, pork, skinless, smoked	216	13.6	8.1	14.3	0	link	84
 174645	Cereals ready-to-eat, MALT-O-MEAL, Apple ZINGS	390	4.51	87.3	2.71	2.3	cup (1 NLEA serving)	33
@@ -3363,7 +3363,7 @@
 175238	Beans, black, mature seeds, canned, low sodium	91	6.03	16.55	0.29	6.9	cup	240
 167519	Waffle, plain, frozen, ready-to-heat, microwave	298	6.71	45.41	9.91	2.4	waffle, round (4"dia)	32
 167527	Bread, pound cake type, pan de torta salvadoran	390	7.06	51.29	17.45	1.7	serving	55	cake square	622
-167602	Seaweed, Canadian Cultivated EMI-TSUNOMATA, dry	259	15.34	46.24	1.39	36.7	0.25 cup	5
+167602	Seaweed, Canadian Cultivated EMI-TSUNOMATA, dry	259	15.34	46.24	1.39	36.7	Quarter cup	5
 167748	Lemon juice from concentrate, canned or bottled	17	0.45	5.62	0.07	0.7	tbsp	15	tsp	5	fl oz	30.5	cup	244
 167752	Plums, dried (prunes), stewed, with added sugar	124	1.09	32.88	0.22	3.8	cup, pitted	248
 167795	Fruit juice smoothie, NAKED JUICE, MIGHTY MANGO	63	0.42	15	0	0	8 fl oz	240
@@ -3389,7 +3389,7 @@
 168625	Beef, variety meats and by-products, heart, raw	112	17.72	0.14	3.94	0	oz	28.35	4 oz	113
 168628	Beef, variety meats and by-products, lungs, raw	92	16.2	0	2.5	0	oz	28.35	4 oz	113
 168762	Candies, NESTLE, CRUNCH Bar and Dessert Topping	500	5	67	26	1.9	bar 1.55 oz	44	bar 0.5 oz	14.2	serving 4 fun size bars	41	2 tbsp	24
-168773	Egg custards, dry mix, prepared with whole milk	122	3.99	17.6	4	0	0.5 cup	141
+168773	Egg custards, dry mix, prepared with whole milk	122	3.99	17.6	4	0	Half cup	141
 168790	Rennin, vanilla, dry mix, prepared with 2% milk	77	3.06	12.34	1.77	0	cup	142
 168804	Candies, MARS SNACKFOOD US, DOVE Milk Chocolate	546	5.94	59.78	31.72	2.4	serving 1.30 oz bar	37	serving 5 pieces	40
 168805	Candies, MARS SNACKFOOD US, DOVE Dark Chocolate	520	5.19	59.4	32.45	7.6	serving 1.3 oz bar	37	serving 7 pieces	42
@@ -3409,7 +3409,7 @@
 169967	Broccoli, cooked, boiled, drained, without salt	35	2.38	7.18	0.41	3.3	0.5 cup, chopped	78	stalk, large (11"-12" long)	280	stalk, medium (7-1/2" - 8" long)	180	stalk, small (5" long)	140	spear (about 5" long)	37
 169987	Celeriac, cooked, boiled, drained, without salt	27	0.96	5.9	0.19	1.2	cup pieces	155
 170009	Parsnips, cooked, boiled, drained, without salt	71	1.32	17.01	0.3	3.6	0.5 cup slices	78	parsnip (9" long)	160
-170043	Potatoes, hash brown, frozen, plain, unprepared	82	2.06	17.72	0.62	1.4	0.5 cup	105	package (12 oz)	340
+170043	Potatoes, hash brown, frozen, plain, unprepared	82	2.06	17.72	0.62	1.4	Half cup	105	package (12 oz)	340
 170053	Tomatoes, red, ripe, canned, with green chilies	15	0.69	3.62	0.08		cup	241
 170102	Peas, green, cooked, boiled, drained, with salt	84	5.36	15.63	0.22	5.5	cup	160
 170128	Squash, winter, acorn, cooked, baked, with salt	56	1.12	14.58	0.14	4.4	cup, cubes	205
@@ -3514,7 +3514,7 @@
 168551	Lentils, sprouted, cooked, stir-fried, with salt	101	8.8	21.25	0.45	
 168552	Mountain yam, hawaii, cooked, steamed, with salt	82	1.73	19.99	0.08		cup, cubes	145
 168925	Cornmeal, white, self-rising, degermed, enriched	355	8.41	74.79	1.72	7.1	cup	138
-168949	Rice and vermicelli mix, beef flavor, unprepared	359	10.84	76.02	1.27	1.6	0.33 cup	61	tbsp	9
+168949	Rice and vermicelli mix, beef flavor, unprepared	359	10.84	76.02	1.27	1.6	Third cup	61	tbsp	9
 168990	Fish, herring eggs, Pacific, dry (Alaska Native)	312	60.4	2.8	6.6	
 169024	DENNY'S, fish fillet, battered or breaded, fried	234	13.75	17.41	12.16	1	serving	201
 169037	OLIVE GARDEN, cheese ravioli with marinara sauce	159	7.44	19.64	5.61	1.1	serving varied from 7-9 ravioli per serving	454
@@ -3607,13 +3607,13 @@
 174152	Beverages, Fruit punch drink, frozen concentrate	162	0.2	41.4	0	0.4	fl oz	34.8	can (12 fl oz)	418
 174167	Beverages, V8 SPLASH Juice Drinks, Orchard Blend	33	0	7.82	0		serving 8 oz	243
 174246	Fish, whitefish, mixed species, cooked, dry heat	172	24.47	0	7.51	0	3 oz	85	fillet	154
-174279	Soy sauce made from hydrolyzed vegetable protein	60	7	7.84	0.51	0.5	tbsp	18	tsp	6	0.25 cup	58
+174279	Soy sauce made from hydrolyzed vegetable protein	60	7	7.84	0.51	0.5	tbsp	18	tsp	6	Quarter cup	58
 174364	Lamb, variety meats and by-products, spleen, raw	101	17.2	0	3.1	0	oz	28.35	4 oz	113
 174366	Lamb, variety meats and by-products, tongue, raw	222	15.7	0	17.17	0	oz	28.35	4 oz	113
 174368	Veal, variety meats and by-products, tongue, raw	131	17.18	1.91	5.48	0	oz	28.35	4 oz	113
 174545	Soup, HEALTHY CHOICE Chicken Noodle Soup, canned	41	3.69	5.2	0.63	0.8	serving 1 cup	243
-174629	Cereals, QUAKER, hominy grits, white, quick, dry	348	8.8	79.6	1.2	4.8	0.25 cup	37
-174641	Cereals, QUAKER, Whole Wheat Natural Cereal, dry	333	11.8	74.8	2	9.9	0.5 cup	40
+174629	Cereals, QUAKER, hominy grits, white, quick, dry	348	8.8	79.6	1.2	4.8	Quarter cup	37
+174641	Cereals, QUAKER, Whole Wheat Natural Cereal, dry	333	11.8	74.8	2	9.9	Half cup	40
 174642	Cereals ready-to-eat, MALT-O-MEAL, Honey BUZZERS	379	3.45	89.66	1.72	3.4	1.33 cup	29
 174819	Alcoholic beverage, distilled, whiskey, 86 proof	250	0	0.1	0	0	fl oz	27.8	jigger (1.5 fl oz)	42
 174835	Alcoholic Beverage, wine, table, red, Pinot Noir	82	0.07	2.31	0		fl oz	29.4	serving (5 fl oz)	147
@@ -3646,12 +3646,12 @@
 168322	Pork, cured, bacon, pre-sliced, cooked, pan-fried	468	33.92	1.7	35.09	0	3 oz	85	slice	11.5
 168382	Bacon, pre-sliced, reduced/low sodium, unprepared	407	12.53	0.83	39.27	0	slice	26	package	446
 168387	Artichokes, (globe or french), frozen, unprepared	38	2.63	7.75	0.43	3.9	0.33 package	84	package (9 oz)	255
-168430	Lotus root, cooked, boiled, drained, without salt	66	1.58	16.02	0.07	3.1	0.5 cup	60	10 slices (2-1/2" dia)	89
+168430	Lotus root, cooked, boiled, drained, without salt	66	1.58	16.02	0.07	3.1	Half cup	60	10 slices (2-1/2" dia)	89
 168460	Soybeans, mature seeds, sprouted, cooked, steamed	81	8.47	6.53	4.45	0.8	cup	94
 168497	Bamboo shoots, cooked, boiled, drained, with salt	11	1.53	1.52	0.22	1	cup (1/2" slices)	120	shoot	144
 168534	Lambsquarters, cooked, boiled, drained, with salt	32	3.2	5	0.7	2.1	cup, chopped	180
 168748	Alcoholic beverage, beer, light, BUDWEISER SELECT	28	0.2	0.87	0	0	fl oz	29.5	12 fl oz	355
-168777	Desserts, mousse, chocolate, prepared-from-recipe	225	4.14	16.07	16	0.6	recipe yield	808	0.5 cup	202
+168777	Desserts, mousse, chocolate, prepared-from-recipe	225	4.14	16.07	16	0.6	recipe yield	808	Half cup	202
 168789	Rennin, chocolate, dry mix, prepared with 2% milk	85	3.24	13.47	2.06	0.5	cup	142
 168858	Snacks, tortilla chips, nacho-flavor, reduced fat	445	8.7	71.6	15.2	4.8	oz	28.35	bag (6 oz)	170
 168870	Cornmeal, yellow, self-rising, degermed, enriched	355	8.41	74.79	1.72	7.1	cup	138
@@ -3670,8 +3670,8 @@
 169354	Jute, potherb, cooked, boiled, drained, with salt	37	3.68	7.29	0.2	2	cup	87
 169359	Yardlong bean, cooked, boiled, drained, with salt	47	2.53	9.17	0.1		cup slices	104	pod	14
 169449	Beef, variety meats and by-products, kidneys, raw	99	17.4	0.29	3.09	0	oz	28.35	4 oz	113
-169605	Puddings, rice, dry mix, prepared with whole milk	121	3.25	20.68	2.82	0.1	0.5 cup	128
-169612	Puddings, tapioca, dry mix, prepared with 2% milk	105	2.88	19.56	1.67	0	0.5 cup	128
+169605	Puddings, rice, dry mix, prepared with whole milk	121	3.25	20.68	2.82	0.1	Half cup	128
+169612	Puddings, tapioca, dry mix, prepared with 2% milk	105	2.88	19.56	1.67	0	Half cup	128
 169613	Frozen novelties, ice type, fruit, no sugar added	24	0.5	6.2	0.1	0	bar	51
 169684	Snacks, potato chips, fat-free, made with olestra	274	7.74	65	0.7	6.8	oz	28.35
 169707	Rice, white, long-grain, parboiled, enriched, dry	374	7.51	80.89	1.03	1.8	cup	185
@@ -3680,7 +3680,7 @@
 169771	Taquitos, frozen, chicken and cheese, oven-heated	284	9.21	33.63	12.54	2.9	piece	42
 169842	CRACKER BARREL, chicken tenderloin platter, fried	293	18.06	20.29	15.48	0.7	serving	175
 169880	Candies, hard, dietetic or low calorie (sorbitol)	394	0	98.6	0	0	piece	3
-170014	Peas, green, canned, seasoned, solids and liquids	50	3.09	9.25	0.27	2	cup	227	0.5 cup	114
+170014	Peas, green, canned, seasoned, solids and liquids	50	3.09	9.25	0.27	2	cup	227	Half cup	114
 170139	Turnip greens, cooked, boiled, drained, with salt	20	1.14	4.36	0.23	3.5	cup, chopped	144
 170255	Frozen novelties, juice type, POPSICLE SCRIBBLERS	81	0	19.68	0.24	0	serving 1.2 fl oz pop	33
 170262	Ice creams, BREYERS, No Sugar Added, Butter Pecan	180	3.99	21.3	10.3	0.9	serving 1/2 cup	68
@@ -3703,7 +3703,7 @@
 171373	Babyfood, dessert, cherry vanilla pudding, junior	69	0.2	18.4	0.2	0.3	oz	28.35	jar	170
 171407	Salad dressing, mayonnaise, imitation, milk cream	97	2.1	11.1	5.1	0	tablespoon	15	cup	240
 171496	Turkey, whole, breast, meat only, cooked, roasted	147	30.13	0	2.08	0	3 oz	85	breast	1413
-171566	Gravy, chicken, canned or bottled, ready-to-serve	48	0.71	5.29	2.62	0.1	0.25 cup	57	cup	228	jar 10.5 oz	273	jar 12 oz	324
+171566	Gravy, chicken, canned or bottled, ready-to-serve	48	0.71	5.29	2.62	0.1	Quarter cup	57	cup	228	jar 10.5 oz	273	jar 12 oz	324
 171635	Pork sausage, link/patty, reduced fat, unprepared	217	16.75	0.2	16.55	0	3 oz	85	package	343
 171669	Cereals ready-to-eat, QUAKER, QUAKER Puffed Wheat	366	16.26	76.39	2.15	9.4	cup (1 NLEA serving)	15
 171693	Apples, dried, sulfured, stewed, with added sugar	83	0.2	20.73	0.07	1.9	cup	280
@@ -3712,7 +3712,7 @@
 172099	Spaghetti, with meatballs in tomato sauce, canned	100	4.37	11.45	4.11	2.7	cup	246	can	411
 172101	Lasagna with meat & sauce, low-fat, frozen entree	101	6.81	13.5	2.23	1.3	package	309	oz	28.35
 172209	KRAFT CHEEZ WHIZ Pasteurized Process Cheese Sauce	276	12	9.2	21	0.3	2 tbsp	33
-172476	Tofu, raw, regular, prepared with calcium sulfate	76	8.08	1.87	4.78	0.3	0.5 cup	124	0.25 block	116
+172476	Tofu, raw, regular, prepared with calcium sulfate	76	8.08	1.87	4.78	0.3	Half cup	124	0.25 block	116
 172691	Bread, whole-wheat, prepared from recipe, toasted	305	9.2	56.4	5.9	6.7	oz	28.35	slice	42	slice, thin (3-3/4" x 5" x 3/8")	30
 172703	Cake, pineapple upside-down, prepared from recipe	319	3.5	50.5	12.1	0.8	oz	28.35	piece (1/9 of 8" square)	115
 172712	Cake, cheesecake, prepared from mix, no-bake type	274	5.5	35.5	12.7	1.9	oz	28.35	piece (1/12 of 9" dia)	99
@@ -3738,7 +3738,7 @@
 174133	Beverages, coffee, instant, decaffeinated, powder	351	11.6	76	0.2	0	tsp rounded	1.8
 174142	Beverages, cranberry-apricot juice drink, bottled	64	0.2	16.2	0	0.1	fl oz	30.6	cup (8 fl oz)	245
 174187	Fish, catfish, channel, cooked, breaded and fried	229	18.09	8.04	13.33	0.7	fillet	87	3 oz	85
-174248	Fish, yellowtail, mixed species, cooked, dry heat	187	29.67	0	6.72	0	0.5 fillet	146	3 oz	85
+174248	Fish, yellowtail, mixed species, cooked, dry heat	187	29.67	0	6.72	0	Half fillet	146	3 oz	85
 174255	Lima beans, thin seeded (baby), mature seeds, raw	335	20.62	62.83	0.93	20.6	cup	202
 174297	Vitasoy USA, Organic Nasoya Super Firm Cubed Tofu	118	12.4	2.8	6.3	2	0.2 package	79
 174299	Soybeans, mature seeds, cooked, boiled, with salt	172	18.21	8.36	8.97	6	cup	172
@@ -3790,14 +3790,14 @@
 169431	Beef, carcass, separable lean and fat, select, raw	278	17.48	0	22.55	0	oz	28.35	lb	453.6
 169452	Beef, variety meats and by-products, pancreas, raw	235	15.7	0	18.6	0	oz	28.35	4 oz	113
 169574	Alcoholic beverage, daiquiri, prepared-from-recipe	186	0.06	6.94	0.06	0.1	fl oz	30.2	cocktail (2 fl oz)	60
-169595	Desserts, egg custard, baked, prepared-from-recipe	104	5.02	11	4.58	0	0.5 cup	141	recipe yield	563
+169595	Desserts, egg custard, baked, prepared-from-recipe	104	5.02	11	4.58	0	Half cup	141	recipe yield	563
 169651	Candies, MARS SNACKFOOD US, COCOAVIA Chocolate Bar	539	5.81	62.99	29.3	8.7	serving 0.78 oz bar	22
 169806	Fish, herring eggs, Pacific, plain (Alaska Native)	74	9.6	4.47	1.93	
 169964	Beans, snap, green, frozen, all styles, microwaved	33	1.98	6.98	0.41	3.4	cup	111
 170011	Peas, edible-podded, boiled, drained, without salt	42	3.27	7.05	0.23	2.8	cup	160
 170022	Peppers, sweet, green, frozen, chopped, unprepared	20	1.08	4.45	0.21	1.6	0.33 package (10 oz)	95	package (10 oz)	284
-170104	Peas, green, canned, no salt added, drained solids	69	4.42	12.58	0.35	4.1	0.5 cup	85	can (303 x 406)	313
-170114	Potatoes, boiled, cooked in skin, flesh, with salt	87	1.87	20.13	0.1	2	0.5 cup	78	potato (2-1/2" dia, sphere)	136
+170104	Peas, green, canned, no salt added, drained solids	69	4.42	12.58	0.35	4.1	Half cup	85	can (303 x 406)	313
+170114	Potatoes, boiled, cooked in skin, flesh, with salt	87	1.87	20.13	0.1	2	Half cup	78	potato (2-1/2" dia, sphere)	136
 170120	Pumpkin leaves, cooked, boiled, drained, with salt	21	2.72	3.39	0.22	2.7	cup	71
 170123	Spinach, canned, no salt added, solids and liquids	19	2.11	2.92	0.37	2.2	cup	234
 170241	Puddings, banana, dry mix, regular, with added oil	387	0	88.4	5	0.3	package (3.12 oz)	88	portion, amount to make 1/2 cup	22
@@ -3806,7 +3806,7 @@
 170397	Cauliflower, cooked, boiled, drained, without salt	23	1.84	4.11	0.45	2.3	0.5 cup (1" pieces)	62	3 flowerets	54
 170420	Peas, green, cooked, boiled, drained, without salt	84	5.36	15.63	0.22	5.5	cup	160
 170460	Tomato products, canned, puree, without salt added	38	1.65	8.98	0.21	1.9	cup	250	can (29 oz) (401 x 411)	822
-170485	Leeks, (bulb and lower-leaf portion), freeze-dried	321	15.2	74.65	2.1	10.4	tbsp	0.2	0.25 cup	0.8
+170485	Leeks, (bulb and lower-leaf portion), freeze-dried	321	15.2	74.65	2.1	10.4	tbsp	0.2	Quarter cup	0.8
 170503	Mustard greens, cooked, boiled, drained, with salt	26	2.56	4.51	0.47	2	cup, chopped	140
 170571	Nuts, cashew nuts, dry roasted, without salt added	574	15.31	32.69	46.35	3	cup, halves and whole	137	tbsp	8.6	oz	28.35
 170572	Nuts, cashew nuts, oil roasted, without salt added	580	16.84	29.87	47.77	3.3	cup, whole	129	cup, halves and pieces	129	oz (18 kernels)	28.35
@@ -3814,12 +3814,12 @@
 170947	Babyfood, fruit, applesauce and apricots, strained	44	0.2	11.64	0.2	1.8	tbsp	16	oz	28.35	jar	113	jar Earth's Best (4.5 oz)	128	jar Gerber Second Food (4 oz)	113	jar Beech-Nut Stage 2 (4 oz)	113	jar Heinz Strained-2 (4 oz)	113
 170949	Babyfood, fruit, applesauce and cherries, strained	51	0	14.1	0	1.1	oz	28.35	jar	113
 171136	Turkey, drumstick, from whole bird, meat only, raw	109	23.66	0.14	1.48	0	4 oz	113	drumstick	337
-171164	Soup, vegetable with beef broth, canned, condensed	66	2.42	10.7	1.56	1.3	0.5 cup	123	can (10.5 oz)	298
+171164	Soup, vegetable with beef broth, canned, condensed	66	2.42	10.7	1.56	1.3	Half cup	123	can (10.5 oz)	298
 171374	Babyfood, dessert, fruit pudding, orange, strained	80	1.1	17.7	0.9	0.6	oz	28.35	jar	113
 171516	Chicken, broiler, rotisserie, BBQ, wing, meat only	186	28.34	0.54	7.79	0	3 oz	85	wing	51
 171532	Turkey, thigh, from whole bird, meat only, roasted	165	27.71	0	6.04	0	3 oz	85	thigh	319
 171544	Soup, chicken rice, canned, chunky, ready-to-serve	53	5.11	5.41	1.33	0.4	cup	240	can 19 oz	539
-171547	Soup, clam chowder, new england, canned, condensed	72	3.17	10.32	2.06	0.7	0.5 cup	126	can (10.7 oz)	303
+171547	Soup, clam chowder, new england, canned, condensed	72	3.17	10.32	2.06	0.7	Half cup	126	can (10.7 oz)	303
 171605	Sauce, chili, peppers, hot, immature green, canned	20	0.7	5	0.1	1.9	tbsp	15	cup	245
 171613	Soup, bouillon cubes and granules, low sodium, dry	438	16.7	64.88	13.89	0.2	tsp	2.6	cube	3.6
 171892	Beverages, tea, black, ready-to-drink, lemon, diet	1	0	0.22	0	0	cup	265
@@ -3913,13 +3913,13 @@
 169028	Restaurant, family style, chili with meat and beans	157	12.56	4.57	9.79	1.4	cup	136	serving	182
 169122	Pears, dried, sulfured, stewed, without added sugar	127	0.91	33.81	0.31	6.4	cup, halves	255
 169156	Pork, cured, ham, separable fat, boneless, unheated	515	7.5	1.87	53	0	3 oz	85
-169206	Asparagus, canned, regular pack, solids and liquids	15	1.8	2.48	0.18	1	0.5 cup	122	can (300 x 407)	411
+169206	Asparagus, canned, regular pack, solids and liquids	15	1.8	2.48	0.18	1	Half cup	122	can (300 x 407)	411
 169240	Kale, frozen, cooked, boiled, drained, without salt	36	2.94	5.3	1.21	2.3	cup	118
 169263	Okra, frozen, cooked, boiled, drained, without salt	29	1.63	6.41	0.24	2.1	0.5 cup slices	92	package (10 oz) yields	255
 169324	Beans, snap, yellow, frozen, all styles, unprepared	33	1.8	7.58	0.21	2.8	cup	121	package (10 oz)	284
 169622	Candies, HERSHEY'S MILK CHOCOLATE WITH ALMOND BITES	568	9.76	51.72	35.73	3.6	17 pieces	39
 169758	Rice, white, long-grain, parboiled, unenriched, dry	374	7.51	80.89	1.03	1.8	cup	185
-169822	Caribou, hind quarter, meat, cooked (Alaska Native)	159	28.81	0	4.82	0	0.5 cup	66	piece	102
+169822	Caribou, hind quarter, meat, cooked (Alaska Native)	159	28.81	0	4.82	0	Half cup	66	piece	102
 169835	T.G.I. FRIDAY'S, macaroni & cheese, from kid's menu	121	5.03	17.4	3.45	1	cup	144	serving	236
 169838	Restaurant, family style, shrimp, breaded and fried	308	12.67	22.29	18.67	1.5	serving	169
 169863	Snacks, granola bar, with coconut, chocolate coated	531	5.2	55.2	32.2	6.2	oz	28.35
@@ -3955,7 +3955,7 @@
 171514	Chicken breast tenders, breaded, cooked, microwaved	252	16.35	17.56	12.89	0	3 oz	85	piece	15	4 pieces	62
 171538	Soup, beef broth or bouillon canned, ready-to-serve	7	1.14	0.04	0.22	0	cup	240	can 14.5 oz	435	container 32 oz	960
 171546	Soup, chicken and vegetable, canned, ready-to-serve	33	1.97	4.68	0.73	0.9	cup	255
-171582	Sauce, pesto, CLASSICO, basil pesto, ready-to-serve	372	4.16	6.93	36.38	2.1	0.25 cup	62
+171582	Sauce, pesto, CLASSICO, basil pesto, ready-to-serve	372	4.16	6.93	36.38	2.1	Quarter cup	62
 171690	Apples, dehydrated (low moisture), sulfured, stewed	74	0.28	19.91	0.12	2.6	cup	193
 171980	Mollusks, oyster, eastern, wild, cooked, moist heat	102	11.42	5.45	3.42	0	3 oz	85	6 medium	42
 172032	Fast foods, english muffin, with cheese and sausage	338	13.28	25.28	20.67	0.5	item	108
@@ -4009,10 +4009,10 @@
 168214	Fruit juice smoothie, NAKED JUICE, strawberry banana	50	0.48	11.66	0.27	0.6	cup	228
 168320	HORMEL ALWAYS TENDER, Boneless Pork Loin, Fresh Pork	145	19.02	0.76	7.18		oz	28	serving	112	4 oz	112
 168375	Pork, ground, 96% lean / 4% fat, cooked, pan-broiled	185	31.69	0.57	6.2	0	3 oz grilled patties	85
-168408	Cress, garden, cooked, boiled, drained, without salt	23	1.9	3.8	0.6	0.7	cup	135	0.5 cup	68
+168408	Cress, garden, cooked, boiled, drained, without salt	23	1.9	3.8	0.6	0.7	cup	135	Half cup	68
 168420	Jute, potherb, cooked, boiled, drained, without salt	37	3.68	7.29	0.2	2	cup	87
 168461	Soybeans, mature seeds, sprouted, cooked, stir-fried	125	13.1	9.4	7.1	0.8
-168513	Brussels sprouts, cooked, boiled, drained, with salt	36	2.55	7.1	0.5	2.6	sprout	21	0.5 cup	78
+168513	Brussels sprouts, cooked, boiled, drained, with salt	36	2.55	7.1	0.5	2.6	sprout	21	Half cup	78
 168531	Drumstick leaves, cooked, boiled, drained, with salt	60	5.27	11.15	0.93	2	cup, chopped	42
 168537	Mushrooms, white, cooked, boiled, drained, with salt	28	2.17	5.29	0.47	2.2	cup pieces	156	tbsp	9.8	mushroom	12
 168768	Candies, MARS SNACKFOOD US, TWIX Caramel Cookie Bars	502	4.91	64.8	24.85	1.1	package (2 oz)	57	package (2.06 oz, 2 bars)	58	package, king size (3.35 oz, 4 bars)	95	package (11 oz)	312
@@ -4023,11 +4023,11 @@
 169211	Bamboo shoots, cooked, boiled, drained, without salt	12	1.53	1.92	0.22	1	cup (1/2" slices)	120	shoot	144
 169223	Yardlong bean, cooked, boiled, drained, without salt	47	2.53	9.18	0.1		cup slices	104	pod	14
 169245	Lambsquarters, cooked, boiled, drained, without salt	32	3.2	5	0.7	2.1	cup, chopped	180
-169314	Asparagus, canned, no salt added, solids and liquids	15	1.8	2.48	0.18	1	0.5 cup	122	can (300 x 407)	411
+169314	Asparagus, canned, no salt added, solids and liquids	15	1.8	2.48	0.18	1	Half cup	122	can (300 x 407)	411
 169351	Dandelion greens, cooked, boiled, drained, with salt	33	2	6.4	0.6	2.9	cup, chopped	105
 169358	Yambean (jicama), cooked, boiled, drained, with salt	36	0.72	8.23	0.09	
 169587	Candies, NESTLE, RAISINETS Chocolate Covered Raisins	422	4.4	71	17	2.2	serving 1.58 oz bag	45	serving fun size	48	serving 0.25 cup	45
-169607	Puddings, tapioca, dry mix, prepared with whole milk	115	2.84	19.43	2.89	0	0.5 cup	128
+169607	Puddings, tapioca, dry mix, prepared with whole milk	115	2.84	19.43	2.89	0	Half cup	128
 169617	Rennin, chocolate, dry mix, prepared with whole milk	96	3.2	13.34	3.34	0.5	cup	142
 169674	Snacks, granola bars, soft, uncoated, chocolate chip	418	5.65	70.2	16.57	3.8	bar (1.5 oz)	43	bar (1 oz)	28
 169676	Snacks, granola bars, soft, uncoated, nut and raisin	454	8	63.6	20.4	5.6	bar (1 oz)	28
@@ -4086,7 +4086,7 @@
 173794	Beans, navy, mature seeds, cooked, boiled, with salt	140	8.23	26.05	0.62	10.5	cup	182
 173795	Beans, pink, mature seeds, cooked, boiled, with salt	149	9.06	27.91	0.49	5.3	cup	169
 173838	Veal, shoulder, blade chop, separable lean only, raw	110	19.6	0	2.88	0	4 oz	113	chop	450	oz	28.35
-173891	Cereals ready-to-eat, QUAKER, QUAKER OAT LIFE, plain	374	9.98	77.74	4.43	6.6	0.75 cup (1 NLEA serving)	32	0.5 cup	21
+173891	Cereals ready-to-eat, QUAKER, QUAKER OAT LIFE, plain	374	9.98	77.74	4.43	6.6	0.75 cup (1 NLEA serving)	32	Half cup	21
 173894	Cereals ready-to-eat, POST, Honey Nut Shredded Wheat	373	8.5	83.6	2.9	10.7	cup (1 NLEA serving)	59
 173914	Cereals, CREAM OF RICE, cooked with water, with salt	52	0.9	11.5	0.1	0.1	cup	244	0.75 cup	183
 173919	Cereals ready-to-eat, POST SELECTS Blueberry Morning	395	6.5	81.6	5.3	4.7	1.25 cup (1 NLEA serving)	55
@@ -4114,7 +4114,7 @@
 175257	Peas, split, mature seeds, cooked, boiled, with salt	116	8.34	20.51	0.39	8.3	cup	196
 167518	Waffle, buttermilk, frozen, ready-to-heat, microwaved	289	6.92	44.16	9.4	2.4	waffle	35
 167535	Tortillas, ready-to-bake or -fry, flour, shelf stable	297	8.01	49.27	7.58	2.4	tortilla	49	package	484
-167574	Desserts, flan, caramel custard, prepared-from-recipe	145	4.53	22.78	4.03	0	0.5 cup	153	recipe yield	1531
+167574	Desserts, flan, caramel custard, prepared-from-recipe	145	4.53	22.78	4.03	0	Half cup	153	recipe yield	1531
 167592	Glutino, Gluten Free Cookies, Chocolate Vanilla Creme	474	2.19	76.03	17.89	2.5	3 cookies	44
 167663	Restaurant, Latino, pupusas del cerdo (pupusas, pork)	232	11.51	23.02	10.43	2.6	piece	122
 167709	Turkey, wing, smoked, cooked, with skin, bone removed	221	27.4	0	12.41	0	3 oz with bone, cooked (yield after bone removed)	85	cubic inch, boneless	17
@@ -4152,7 +4152,7 @@
 169935	Peaches, dried, sulfured, stewed, without added sugar	77	1.16	19.69	0.25	2.7	cup	258
 169950	Plums, canned, purple, water pack, solids and liquids	41	0.39	11.03	0.01	0.9	cup, pitted	249	plum with liquid	46
 169951	Plums, canned, purple, juice pack, solids and liquids	58	0.51	15.15	0.02	0.9	cup, pitted	252	plum with liquid	46
-170057	Tomato products, canned, sauce, with herbs and cheese	59	2.13	10.24	1.93	2.2	0.5 cup	122	can, 15 oz (303 x 406)	425
+170057	Tomato products, canned, sauce, with herbs and cheese	59	2.13	10.24	1.93	2.2	Half cup	122	can, 15 oz (303 x 406)	425
 170115	Potatoes, microwaved, cooked, in skin, skin with salt	132	4.39	29.63	0.1	5.5	skin	58
 170132	Water convolvulus, cooked, boiled, drained, with salt	20	2.08	3.7	0.24	1.9	cup, chopped	98
 170134	Sweet potato, cooked, baked in skin, flesh, with salt	90	2.01	20.71	0.15	3.3	medium	114	0.5 cup, mashed	100
@@ -4161,8 +4161,8 @@
 170185	Nuts, pistachio nuts, dry roasted, without salt added	572	21.05	28.28	45.82	10.3	cup	123	oz (49 kernels)	28.35	kernel	0.7
 170389	Cabbage, savoy, cooked, boiled, drained, without salt	24	1.8	5.41	0.09	2.8	cup, shredded	145
 170403	Chayote, fruit, cooked, boiled, drained, without salt	24	0.62	5.09	0.48	2.8	cup (1" pieces)	160
-170421	Peas, green, canned, regular pack, solids and liquids	58	3.01	10.6	0.48	3.3	0.5 cup	124	can (303 x 406)	482
-170438	Potatoes, boiled, cooked in skin, flesh, without salt	87	1.87	20.13	0.1	1.8	0.5 cup	78	potato (2-1/2" dia, sphere)	136
+170421	Peas, green, canned, regular pack, solids and liquids	58	3.01	10.6	0.48	3.3	Half cup	124	can (303 x 406)	482
+170438	Potatoes, boiled, cooked in skin, flesh, without salt	87	1.87	20.13	0.1	1.8	Half cup	78	potato (2-1/2" dia, sphere)	136
 170484	Drumstick pods, cooked, boiled, drained, without salt	36	2.09	8.18	0.19	4.2	cup slices	118
 170541	Sweet potato, cooked, boiled, without skin, with salt	76	1.37	17.72	0.14	2.5	cup, mashed	328	medium	151
 170652	Snacks, rice cakes, brown rice, sesame seed, unsalted	392	7.6	81.5	3.8		cake	9	2 cakes	18
@@ -4206,7 +4206,7 @@
 173909	Cereals ready-to-eat, MALT-O-MEAL, MARSHMALLOW MATEYS	387	6.94	82.77	3.53	4.9	cup	30
 173931	Apples, dehydrated (low moisture), sulfured, uncooked	346	1.32	93.53	0.58	12.4	cup	60
 173940	Apricots, dehydrated (low-moisture), sulfured, stewed	126	1.93	32.62	0.24		cup	249
-174201	Fish, halibut, Atlantic and Pacific, cooked, dry heat	111	22.54	0	1.61	0	3 oz	85	0.5 fillet	159
+174201	Fish, halibut, Atlantic and Pacific, cooked, dry heat	111	22.54	0	1.61	0	3 oz	85	Half fillet	159
 174542	Sauce, white, thin, prepared-from-recipe, with butter	72	3.95	8.29	2.56	0.1
 174567	Soup, cream of chicken, dry, mix, prepared with water	41	0.68	5.11	2.04	0.1	cup 8 fl oz	261	fl oz	32.6
 174580	Sausage, turkey, reduced fat, brown and serve, cooked	204	17	10.92	10.3	0.3	cup	128
@@ -4225,7 +4225,7 @@
 175237	Beans, black, mature seeds, cooked, boiled, with salt	132	8.86	23.71	0.54	8.7	cup	172
 175249	Beans, white, mature seeds, cooked, boiled, with salt	139	9.73	25.09	0.35	6.3	cup	179
 167596	Pepperidge Farm, Goldfish, Baked Snack Crackers, Pizza	469	9.67	65.11	18.93	3.5	10 goldfish	5.1
-167603	Seaweed, Canadian Cultivated EMI-TSUNOMATA, rehydrated	31	1.86	5.62	0.17	4.5	0.25 cup	25
+167603	Seaweed, Canadian Cultivated EMI-TSUNOMATA, rehydrated	31	1.86	5.62	0.17	4.5	Quarter cup	25
 167646	Fish, salmon, red, (sockeye), kippered (Alaska Native)	141	24.5	0	4.75	0
 167659	Restaurant, Latino, chicken and rice, entree, prepared	174	12.02	20.03	5.06	1.2	cup	141
 167845	Pork, fresh, shoulder, whole, separable lean only, raw	148	19.55	0	7.14	0	oz	28.35	lb	453.6
@@ -4245,7 +4245,7 @@
 168868	Cornmeal, yellow, self-rising, bolted, plain, enriched	334	8.28	70.28	3.4	6.7	cup	122
 168895	Wheat flour, white, all-purpose, self-rising, enriched	354	9.89	74.22	0.97	2.7	cup	125
 168937	Spaghetti, protein-fortified, dry, enriched (n x 6.25)	374	21.78	65.65	2.23	2.4	2 oz	57
-168951	Rice and vermicelli mix, rice pilaf flavor, unprepared	359	10.42	76.31	1.37	1.2	0.33 cup	68	tbsp	9.6
+168951	Rice and vermicelli mix, rice pilaf flavor, unprepared	359	10.42	76.31	1.37	1.2	Third cup	68	tbsp	9.6
 168956	Yellow rice with seasoning, dry packet mix, unprepared	343	7.02	74.68	1.75	1.8	serving (2 oz)	57
 169061	Candies, gum drops, no sugar or low calorie (sorbitol)	354	0	88.1	0.2	0	cup	182	piece	5
 169138	Mung beans, mature seeds, sprouted, cooked, stir-fried	50	4.3	10.59	0.21	1.9	cup	124
@@ -4266,12 +4266,12 @@
 169932	Peaches, dehydrated (low-moisture), sulfured, uncooked	325	4.89	83.18	1.03		cup	116
 169984	Carrots, frozen, cooked, boiled, drained, without salt	37	0.58	7.73	0.68	3.3	cup, sliced	146
 170060	Turnips, frozen, cooked, boiled, drained, without salt	23	1.53	4.35	0.24	2	cup	156
-170103	Peas, green, canned, no salt added, solids and liquids	53	3.19	9.75	0.3	3.3	0.5 cup	124	can (303 x 406)	482
+170103	Peas, green, canned, no salt added, solids and liquids	53	3.19	9.75	0.3	3.3	Half cup	124	can (303 x 406)	482
 170122	Radishes, oriental, cooked, boiled, drained, with salt	17	0.67	3.43	0.24	1.6	cup slices	147
 170147	Seeds, cottonseed meal, partially defatted (glandless)	367	49.1	38.43	4.77		oz	28.35
 170247	Snacks, popcorn, oil-popped, white popcorn, salt added	500	9	57.2	28.1	10	cup	11	oz	28.35
 170332	TACO BELL, Original Taco with beef, cheese and lettuce	229	8.86	19.85	12.7	3.9	each taco	69
-170522	Potatoes, microwaved, cooked in skin, flesh, with salt	100	2.1	23.28	0.1	1.6	0.5 cup	78	potato (2-1/3" x 4-3/4")	156
+170522	Potatoes, microwaved, cooked in skin, flesh, with salt	100	2.1	23.28	0.1	1.6	Half cup	78	potato (2-1/3" x 4-3/4")	156
 170665	Frozen novelties, KLONDIKE, SLIM-A-BEAR Chocolate Cone	224	4.09	45.32	4.1	4.3	serving 1 cone	79
 170668	Ice creams, BREYERS, No Sugar Added, Chocolate Caramel	151	3.54	25.17	5.8	1	serving 1/2 cup	71
 170690	Fast foods, cheeseburger; single, regular patty; plain	308	16.51	28.03	14.72	2	sandwich	91
@@ -4374,9 +4374,9 @@
 169805	Cranberry, low bush or lingenberry, raw (Alaska Native)	55	0.4	12.2	0.5	
 169853	CARRABBA'S ITALIAN GRILL, spaghetti with pomodoro sauce	104	3.42	18.63	1.75	1.7	serving	489
 169944	Pineapple, canned, heavy syrup pack, solids and liquids	78	0.35	20.2	0.11	0.8	cup, crushed, sliced, or chunks	254	slice or ring (3" dia) with liquid	49
-169971	Brussels sprouts, cooked, boiled, drained, without salt	36	2.55	7.1	0.5	2.6	sprout	21	0.5 cup	78
+169971	Brussels sprouts, cooked, boiled, drained, without salt	36	2.55	7.1	0.5	2.6	sprout	21	Half cup	78
 170074	Yambean (jicama), cooked, boiled, drained, without salt	38	0.72	8.82	0.09	
-170105	Peas, green, frozen, cooked, boiled, drained, with salt	78	5.15	14.26	0.27	4.5	0.5 cup	80	package (10 oz) yields	253
+170105	Peas, green, frozen, cooked, boiled, drained, with salt	78	5.15	14.26	0.27	4.5	Half cup	80	package (10 oz) yields	253
 170127	Squash, winter, all varieties, cooked, baked, with salt	37	0.89	8.85	0.35	2.8	cup, cubes	205
 170268	Ice creams, BREYERS, All Natural Light French Chocolate	201	5.3	29.68	7.28	1	serving 1/2 cup	68
 170280	Jams, preserves, marmalades, sweetened with fruit juice	212	0	52.93	0	0.9	tablespoon	19
@@ -4386,7 +4386,7 @@
 170506	New zealand spinach, cooked, boiled, drained, with salt	12	1.3	2.13	0.17	1.4	cup, chopped	180
 170509	Peas, edible-podded, cooked, boiled, drained, with salt	40	3.27	6.46	0.23	2.8	cup	160
 170515	Peppers, sweet, red, cooked, boiled, drained, with salt	26	0.92	6.11	0.2	1.2	tbsp	12	pepper	73	0.5 cup, chopped	92
-170520	Potatoes, boiled, cooked without skin, flesh, with salt	86	1.71	20.01	0.1	2	0.5 cup	78	large	300	medium	167	small	125
+170520	Potatoes, boiled, cooked without skin, flesh, with salt	86	1.71	20.01	0.1	2	Half cup	78	large	300	medium	167	small	125
 170555	Seeds, cottonseed flour, partially defatted (glandless)	359	40.96	40.54	6.2	3	cup	94	tbsp	5
 170764	Fast foods, taco with chicken, lettuce and cheese, soft	189	13.3	19.69	6.35	1.2	each taco	98
 170892	Nutritional supplement for people with diabetes, liquid	88	4.4	11.88	3.08	2.2	can	227
@@ -4467,7 +4467,7 @@
 168270	Pork, fresh, variety meats and by-products, kidneys, raw	100	16.46	0	3.25	0	4 oz	113	kidney	233
 168786	Puddings, lemon, dry mix, instant, prepared with 2% milk	107	2.76	20.2	1.71	0	serving	8	package	32
 168796	Flan, caramel custard, dry mix, prepared with whole milk	113	2.95	18.68	3	0	cup	141
-168812	Frozen novelties, ice type, italian, restaurant-prepared	53	0.03	13.5	0.02	0	fl oz	29	0.5 cup	116
+168812	Frozen novelties, ice type, italian, restaurant-prepared	53	0.03	13.5	0.02	0	fl oz	29	Half cup	116
 168977	Agutuk, meat-caribou (Alaskan ice cream) (Alaska Native)	258	21.7	0.9	18.6	
 169005	Wocas, tuber, cooked, Oregon, yellow pond lily (Klamath)	34	0.69	7.06	0.35	2.3	oz	28.35
 169143	Beans, snap, green, canned, regular pack, drained solids	21	1.05	4.19	0.41	1.9	cup	135	10 beans	62	can (303 x 406)	262
@@ -4515,7 +4515,7 @@
 172718	Cookies, chocolate sandwich, with creme filling, regular	464	5.21	71	19.14	2.9	3 cookie	36	oz	28.35
 172728	Cookies, peanut butter, commercially prepared, soft-type	457	5.3	57.7	24.4	1.7	oz	28.35	cookie	15
 172734	Cookies, oatmeal, commercially prepared, special dietary	449	4.8	69.9	18	2.9	oz	28.35	cookie, medium (1-5/8" dia)	7
-172772	Pancakes, plain, dry mix, complete (includes buttermilk)	368	9.77	73.65	3.1	2.9	0.33 cup	52	oz	28.35	cup, poured from box	130
+172772	Pancakes, plain, dry mix, complete (includes buttermilk)	368	9.77	73.65	3.1	2.9	Third cup	52	oz	28.35	cup, poured from box	130
 172818	Bread, white, commercially prepared, low sodium, no salt	267	8.2	49.6	3.6	2.3	oz	28.35	cup, crumbs	45	cup, cubes	35	slice, large	30	slice	25	slice, thin	20
 172888	Soup, chicken broth, less/reduced sodium, ready to serve	7	1.36	0.38	0	0	cup	240
 172982	Cereals ready-to-eat, MALT-O-MEAL, BERRY COLOSSAL CRUNCH	396	4.19	86.55	4.17	1.8	0.75 cup (1 NLEA serving)	30
@@ -4586,8 +4586,8 @@
 170005	Onions, spring or scallions (includes tops and bulb), raw	32	1.83	7.34	0.19	2.6	cup, chopped	100	tbsp chopped	6	large	25	medium	15	small	5
 170046	Potatoes, hash brown, frozen, with butter sauce, prepared	178	2.46	24.13	8.79	3.8
 170109	Peppers, sweet, green, cooked, boiled, drained, with salt	26	0.92	6.11	0.2	1.2	tbsp	11.6	pepper	73	0.5 cup, chopped	92
-170140	Turnip greens, frozen, cooked, boiled, drained, with salt	29	3.35	4.98	0.42	3.4	0.5 cup	82	package (10 oz) yields	220
-170441	Potatoes, microwaved, cooked in skin, flesh, without salt	100	2.1	23.28	0.1	1.6	0.5 cup	78	potato (2-1/3" x 4-3/4")	156
+170140	Turnip greens, frozen, cooked, boiled, drained, with salt	29	3.35	4.98	0.42	3.4	Half cup	82	package (10 oz) yields	220
+170441	Potatoes, microwaved, cooked in skin, flesh, without salt	100	2.1	23.28	0.1	1.6	Half cup	78	potato (2-1/3" x 4-3/4")	156
 170507	Onions, frozen, whole, cooked, boiled, drained, with salt	26	0.71	6.11	0.05	1.4	cup	210
 170809	Beef, chuck for stew, separable lean and fat, select, raw	124	21.9	0.21	3.99	0	4 oz	113
 170810	Beef, chuck for stew, separable lean and fat, choice, raw	130	21.64	0.12	4.81	0	4 oz	113
@@ -4598,9 +4598,9 @@
 171359	Babyfood, cereal, whole wheat, with apples, dry fortified	402	6.6	83.2	4.8	6.7	0.5 oz	15
 171405	Salad dressing, italian dressing, commercial, reduced fat	102	0.39	9.99	6.68	0	tablespoon	15	cup	240
 171501	Turkey breast, pre-basted, meat and skin, cooked, roasted	126	22.16	0	3.46	0	3 oz	85	0.5 breast, bone removed	864
-171548	Soup, beef broth bouillon and consomme, canned, condensed	11	2.52	0.32	0	0	0.5 cup	124	can (10.5 oz)	310
+171548	Soup, beef broth bouillon and consomme, canned, condensed	11	2.52	0.32	0	0	Half cup	124	can (10.5 oz)	310
 171555	Soup, pea, split with ham, canned, chunky, ready-to-serve	77	4.62	11.17	1.66	1.7	cup	240	can (19 oz)	539
-171602	Soup, cream of chicken, canned, condensed, reduced sodium	58	1.8	9.5	1.3	0.4	0.5 cup	124
+171602	Soup, cream of chicken, canned, condensed, reduced sodium	58	1.8	9.5	1.3	0.4	Half cup	124
 171684	Cereals, QUAKER, oatmeal, REAL MEDLEYS, apple walnut, dry	390	8.18	70.53	10.36	7	package (1 NLEA serving)	75
 171685	Cereals, QUAKER, oatmeal, REAL MEDLEYS, summer berry, dry	353	11.31	72.58	4.4	8.5	package (1 NLEA serving)	70
 171728	Beef, Australian, imported, grass-fed,  external fat, raw	509	11.32	0.39	51.36	0	4 oz	113
@@ -4666,7 +4666,7 @@
 168522	Chrysanthemum, garland, cooked, boiled, drained, with salt	20	1.64	4.31	0.09	2.3	cup (1" pieces)	100
 168607	Beef, brisket, whole, separable lean only, all grades, raw	157	20.72	0.6	7.37	0	4 oz	113	lb	453.6
 168769	Candies, MARS SNACKFOOD US, TWIX Peanut Butter Cookie Bars	547	9.18	54.14	32.67	3.1	package (1.89 oz, 2 bars)	54	package (2.06 oz, 2 bars)	58	package (1.77 oz)	50	package (9.43 oz)	267
-168788	Puddings, vanilla, dry mix, regular, prepared with 2% milk	101	2.94	18.53	1.73	0	0.5 cup	128
+168788	Puddings, vanilla, dry mix, regular, prepared with 2% milk	101	2.94	18.53	1.73	0	Half cup	128
 168814	Candies, MARS SNACKFOOD US, M&M's Crispy Chocolate Candies	475	4.28	72.4	19.32	2	serving 1.6 oz bag	47
 168862	Snacks, KELLOGG, KELLOGG'S, NUTRI-GRAIN Cereal Bars, fruit	365	4.22	67.61	8.67	3	bar	37	bar	37	bar	38
 169039	Cereals ready-to-eat, frosted oat cereal with marshmallows	400	7.1	84.7	3.33	4.3	0.75 cup (1 NLEA serving)	30
@@ -4685,13 +4685,13 @@
 169837	Restaurant, family style, chicken fingers, from kid's menu	307	18.68	18.77	17.45	1.1	serving	114	piece	37
 169899	Whipped cream substitute, dietetic, made from powdered mix	100	0.9	10.6	6	0	cup	80
 169999	Corn, sweet, yellow, cooked, boiled, drained, without salt	96	3.41	20.98	1.5	2.4	ear small (5-1/2" to 6-1/2" long)	89	ear medium (6-3/4" to 7-1/2" long)	103	ear large (7-3/4" to 9" long)	118	cup cut	149	baby ear	8
-170017	Peas, green, frozen, cooked, boiled, drained, without salt	78	5.15	14.26	0.27	4.5	0.5 cup	80	package (10 oz) yields	253
+170017	Peas, green, frozen, cooked, boiled, drained, without salt	78	5.15	14.26	0.27	4.5	Half cup	80	package (10 oz) yields	253
 170041	Potatoes, mashed, dehydrated, granules with milk, dry form	357	10.9	77.7	1.1	6.6	cup	200
 170110	Peppers, sweet, red, cooked, boiled, drained, without salt	28	0.92	6.7	0.2	1.2	cup, strips	135	tbsp	11.6	0.5 cup, chopped	68
 170180	Nuts, formulated, wheat-based, unflavored, with salt added	622	13.82	23.68	57.7	5.2	oz	28.35
 170399	Cauliflower, frozen, cooked, boiled, drained, without salt	19	1.61	3.75	0.22	2.7	cup (1" pieces)	180
 170424	Peas and carrots, canned, regular pack, solids and liquids	38	2.17	8.48	0.27	2	cup	255
-170440	Potatoes, boiled, cooked without skin, flesh, without salt	86	1.71	20.01	0.1	1.8	0.5 cup	78	large	300	medium	167	small	125
+170440	Potatoes, boiled, cooked without skin, flesh, without salt	86	1.71	20.01	0.1	1.8	Half cup	78	large	300	medium	167	small	125
 170490	Squash, winter, all varieties, cooked, baked, without salt	37	0.89	8.85	0.35	2.8	cup, cubes	205
 170504	Mustard greens, frozen, cooked, boiled, drained, with salt	19	2.27	3.11	0.25	2.8	cup, chopped or diced	150	package (10 oz) yields	212
 170538	Squash, winter, hubbard, cooked, boiled, mashed, with salt	30	1.48	6.46	0.37	2.9	cup, mashed	236
@@ -4775,7 +4775,7 @@
 168626	Beef, variety meats and by-products, liver, cooked, braised	191	29.08	5.13	5.26	0	3 oz	85	slice	68
 168629	Beef, variety meats and by-products, lungs, cooked, braised	120	20.4	0	3.7	0	3 oz	85
 168800	Frostings, chocolate, creamy, dry mix, prepared with butter	408	1.11	71.8	13.06	1.9	2 tablespoon	33
-168830	Puddings, lemon, dry mix, instant, prepared with whole milk	115	2.7	20.1	2.9	0	0.5 cup	147	package yield (2 cups)	587
+168830	Puddings, lemon, dry mix, instant, prepared with whole milk	115	2.7	20.1	2.9	0	Half cup	147	package yield (2 cups)	587
 168972	Infant formula, GERBER, GOOD START 2 SOY, with iron, powder	501	12.5	55.6	25.6	0	scoop	9.4
 169113	Peaches, canned, extra heavy syrup pack, solids and liquids	96	0.47	26.06	0.03	1	cup, halves or slices	262
 169132	Plums, canned, purple, heavy syrup pack, solids and liquids	89	0.36	23.24	0.1	0.9	cup, pitted	258	plum with liquid	46
@@ -4881,13 +4881,13 @@
 168121	Cheese, pasteurized process, cheddar or American, low sodium	376	22.2	1.6	31.19	0	cup, diced	140	cup, shredded	113	cubic inch	18	slice	21
 168228	Pork, fresh, leg (ham), shank half, separable lean only, raw	119	21.66	0	2.95	0	4 oz	113	lb	453.6	roast	3868
 168295	Pork, cured, ham, boneless, extra lean and regular, unheated	162	18.26	2.28	8.39	0	3 oz	85	cup	140	slice (6-1/4" x 4" x 1/16") (1 oz)	28
-168512	Broccoli, frozen, spears, cooked, boiled, drained, with salt	28	3.1	5.35	0.11	3	0.5 cup	92	package (10 oz) yields	250
+168512	Broccoli, frozen, spears, cooked, boiled, drained, with salt	28	3.1	5.35	0.11	3	Half cup	92	package (10 oz) yields	250
 168555	Potatoes, mashed, home-prepared, whole milk and butter added	113	1.86	16.81	4.22	1.5	cup	210
 168599	Nuts, mixed nuts, dry roasted, with peanuts, with salt added	594	17.3	25.35	51.45	9	cup	137	oz	28.35
 168600	Nuts, mixed nuts, oil roasted, with peanuts, with salt added	607	20.04	21.05	53.95	7	cup	134	oz	28.35	10 nuts, assorted	14
 168624	Beef, variety meats and by-products, brain, cooked, simmered	151	11.67	1.48	10.53	0	3 oz	85	piece, cooked, excluding refuse	391
-168780	Puddings, chocolate, dry mix, regular, prepared with 2% milk	111	3.28	19.76	2.06	0.8	0.5 cup	128
-168825	Puddings, banana, dry mix, regular, prepared with whole milk	111	2.74	18.44	2.89	0	0.5 cup	127
+168780	Puddings, chocolate, dry mix, regular, prepared with 2% milk	111	3.28	19.76	2.06	0.8	Half cup	128
+168825	Puddings, banana, dry mix, regular, prepared with whole milk	111	2.74	18.44	2.89	0	Half cup	127
 168844	Frostings, vanilla, creamy, dry mix, prepared with margarine	413	0.34	74.28	12.74	0.1	2 tablespoon	33
 169033	Restaurant, Italian, spaghetti with pomodoro sauce (no meat)	104	3.9	17.77	1.89	1.7	serving	510
 169036	CARRABBA'S ITALIAN GRILL, cheese ravioli with marinara sauce	156	7.96	17.62	6	1.4	serving varied from 8 to 10 ravioli per serving	365
@@ -4898,7 +4898,7 @@
 169377	Mushrooms, portabella, exposed to ultraviolet light, grilled	29	3.28	4.44	0.58	2.2	cup sliced	121
 169378	Pickles, cucumber, sweet (includes bread and butter pickles)	91	0.58	21.15	0.41	1	cup, chopped	160	cup sliced or chips	153	large Gherkin (3" long)	35	Gherkin (2-3/4" long)	25	midget Gherkin (2-1/8" long)	6	chip	7.5	small Gherkin (2-1/2" long)	15	spear Gherkin	20
 169448	Beef, variety meats and by-products, heart, cooked, simmered	165	28.48	0.15	4.73	0	3 oz	85
-169649	Puddings, banana, dry mix, instant, prepared with whole milk	115	2.62	19.76	2.8	0	0.5 cup	127
+169649	Puddings, banana, dry mix, instant, prepared with whole milk	115	2.62	19.76	2.8	0	Half cup	127
 169709	Rice, white, long-grain, precooked or instant, enriched, dry	380	7.82	82.32	0.94	1.9	cup	95
 169754	Wheat flour, white, all-purpose, enriched, calcium-fortified	364	10.33	76.31	0.98	2.7	cup	125
 169773	Potsticker or wonton, pork and vegetable, frozen, unprepared	136	8.28	13.28	5.52	1.4	5 pieces 1 serving	145
@@ -4909,7 +4909,7 @@
 170413	Onions, frozen, whole, cooked, boiled, drained, without salt	28	0.71	6.7	0.05	1.4	cup	210
 170428	Peppers, sweet, green, cooked, boiled, drained, without salt	28	0.92	6.7	0.2	1.2	cup, chopped or strips	135	tablespoon, chopped	11.6
 170469	Turnip greens, frozen, cooked, boiled, drained, without salt	29	3.35	4.98	0.42	3.4	cup	164	package (10 oz) yields	220
-170513	Peas and carrots, frozen, cooked, boiled, drained, with salt	48	3.09	10.12	0.42	3.1	0.5 cup	80	package (10 oz) yields	278
+170513	Peas and carrots, frozen, cooked, boiled, drained, with salt	48	3.09	10.12	0.42	3.1	Half cup	80	package (10 oz) yields	278
 170518	Pokeberry shoots, (poke), cooked, boiled, drained, with salt	20	2.3	3.1	0.4	1.5	cup	165
 170536	Squash, winter, butternut, frozen, cooked, boiled, with salt	39	1.23	10.04	0.07		cup, mashed	240
 170580	Nuts, coconut cream, raw (liquid expressed from grated meat)	330	3.63	6.65	34.68	2.2	tbsp	15	cup	240
@@ -4918,7 +4918,7 @@
 170755	Fast Foods, Fried Chicken, Skin and breading from all pieces	398	14.11	19.56	29.22	0.3
 170787	Fast foods, breakfast burrito, with egg, cheese, and sausage	277	11.1	22.97	15.63	1.2	burrito	109
 170913	Yogurt, Greek, nonfat, Fruit on Bottom, Pomegranate, CHOBANI	80	7.45	12.13	0.18	0.8
-171302	Milk, evaporated, 2% fat, with added vitamin A and vitamin D	107	6.67	15.74	2	0	cup	252	fl oz	31.5	can (13 oz)	369	0.5 cup	126
+171302	Milk, evaporated, 2% fat, with added vitamin A and vitamin D	107	6.67	15.74	2	0	cup	252	fl oz	31.5	can (13 oz)	369	Half cup	126
 171454	Chicken, broilers or fryers, skin only, cooked, fried, flour	502	19.09	9.34	42.58		0.5 chicken, skin only	56
 171473	Chicken, broilers or fryers, back, meat only, cooked, stewed	209	25.31	0	11.19	0	0.5 back, bone and skin removed	42
 171529	Turkey, retail parts, breast, meat and skin, cooked, roasted	164	29.01	0.05	5.33	0	3 oz	85	breast	863
@@ -4977,26 +4977,26 @@
 168066	Restaurant, Latino, Arroz con grandules (rice and pigeonpeas)	182	3.5	30.75	4.98	1.4	serving	653	cup	115
 168266	Pork, fresh, variety meats and by-products, chitterlings, raw	182	7.64	0	16.61	0	4 oz	113
 168318	HORMEL ALWAYS TENDER, Pork Loin Filets, Lemon Garlic-Flavored	118	17.83	1.79	4.16		oz	28	serving	112	4 oz	112
-168502	Beans, snap, green, canned, no salt added, solids and liquids	15	0.8	3.5	0.1	1.5	0.5 cup	120	can (303 x 406)	439
-168503	Beans, snap, yellow, canned, regular pack, solids and liquids	15	0.8	3.5	0.1	1.5	0.5 cup	120	can (303 x 406)	439
+168502	Beans, snap, green, canned, no salt added, solids and liquids	15	0.8	3.5	0.1	1.5	Half cup	120	can (303 x 406)	439
+168503	Beans, snap, yellow, canned, regular pack, solids and liquids	15	0.8	3.5	0.1	1.5	Half cup	120	can (303 x 406)	439
 168511	Broccoli, frozen, chopped, cooked, boiled, drained, with salt	28	3.1	5.35	0.12	3	cup	184
 168524	Collards, frozen, chopped, cooked, boiled, drained, with salt	36	2.97	7.1	0.41	2.8	cup, chopped	170
 168623	Beef, variety meats and by-products, brain, cooked, pan-fried	196	12.57	0	15.83	0	3 oz	85
 168627	Beef, variety meats and by-products, liver, cooked, pan-fried	175	26.52	5.16	4.68	0	3 oz	85	slice	81
 168651	Beef, ground, 70% lean meat / 30% fat, patty, cooked, broiled	277	25.38	0	18.66	0	3 oz	85	patty	70
-168785	Puddings, vanilla, dry mix, instant, prepared with whole milk	114	2.7	19.7	2.9	0	0.5 cup	142	package yield (2 cups)	569
+168785	Puddings, vanilla, dry mix, instant, prepared with whole milk	114	2.7	19.7	2.9	0	Half cup	142	package yield (2 cups)	569
 169114	Peaches, spiced, canned, heavy syrup pack, solids and liquids	75	0.41	20.08	0.1	1.3	cup, whole	242
-169144	Beans, snap, canned, all styles, seasoned, solids and liquids	16	0.83	3.49	0.2	1.5	0.5 cup	114	can (303 x 406)	439
+169144	Beans, snap, canned, all styles, seasoned, solids and liquids	16	0.83	3.49	0.2	1.5	Half cup	114	can (303 x 406)	439
 169259	Mustard greens, frozen, cooked, boiled, drained, without salt	19	2.27	3.11	0.25	2.8	cup, chopped	150	package (10 oz) yields	212
 169297	Squash, winter, hubbard, cooked, boiled, mashed, without salt	30	1.48	6.46	0.37	2.9	cup, mashed	236
-169610	Puddings, vanilla, dry mix, regular, prepared with whole milk	113	2.8	18.92	2.9	0.1	0.5 cup	140	package yield (2 cups)	559
+169610	Puddings, vanilla, dry mix, regular, prepared with whole milk	113	2.8	18.92	2.9	0.1	Half cup	140	package yield (2 cups)	559
 169678	Snacks, potato chips, made from dried potatoes, cheese-flavor	551	7	50.6	37	3.4	oz	28.35	can (6.25 oz)	191
 169753	Rice, white, long-grain, regular, cooked, enriched, with salt	130	2.69	28.17	0.28	0.4	cup	158
 169860	Margarine-like, vegetable oil spread, stick or tub, sweetened	534	0	16.7	52	0	tablespoon	14
 169862	Cereals ready-to-eat, POST, GREAT GRAINS Crunchy Pecan Cereal	403	9	73	10.5	9.7	0.75 cup (1 NLEA serving)	52
 169945	Pineapple, canned, extra heavy syrup pack, solids and liquids	83	0.34	21.5	0.11	0.8	cup, crushed, sliced, or chunks	260
 170039	Potatoes, mashed, dehydrated, granules without milk, dry form	372	8.22	85.51	0.54	7.1	cup	200
-170142	Vegetables, mixed, frozen, cooked, boiled, drained, with salt	60	2.86	13.09	0.15	4.4	0.5 cup	91	package (10 oz) yields	275
+170142	Vegetables, mixed, frozen, cooked, boiled, drained, with salt	60	2.86	13.09	0.15	4.4	Half cup	91	package (10 oz) yields	275
 170188	Seeds, pumpkin and squash seeds, whole, roasted, without salt	446	18.55	53.75	19.4	18.4	cup	64	oz (85 seeds)	28.35
 170405	Chrysanthemum, garland, cooked, boiled, drained, without salt	20	1.64	4.31	0.09	2.3	cup (1" pieces)	100
 170557	Seeds, pumpkin and squash seed kernels, roasted, without salt	574	29.84	14.71	49.05	6.5	cup	118	oz	28.35
@@ -5007,7 +5007,7 @@
 170756	Fast Foods, Fried Chicken, Breast, meat and skin and breading	230	23.51	6.03	12.44	0.1	breast, with skin	203	breast, without skin	142	breast, bone and skin removed	107
 170954	Babyfood, fruit, bananas and pineapple with tapioca, strained	65	0.2	17.8	0	1.6	tbsp	15	oz	28.35	jar	113	jar Gerber Second Food (4 oz)	113	jar Heinz Strained-2 (4.25 oz)	120
 170970	Babyfood, cereal, rice, with applesauce and bananas, strained	80	1.2	17.1	0.4	1	tbsp	16	oz	28.35	jar	113	jar Gerber Second Food (4 oz)	113	jar Heinz Strained-2 (4.25 oz)	120
-171078	Chicken, broilers or fryers, breast, meat only, cooked, fried	187	33.44	0.51	4.71	0	0.5 breast, bone and skin removed	86
+171078	Chicken, broilers or fryers, breast, meat only, cooked, fried	187	33.44	0.51	4.71	0	Half breast, boneless and skinless	86
 171206	Beef, chuck for stew, separable lean and fat, all grades, raw	128	21.75	0.16	4.48	0	4 oz	113
 171303	Milk, chocolate, fat free, with added vitamin A and vitamin D	67	3.39	13.46	0	0	cup	250	fl oz	31.2	quart	1000
 171350	Babyfood, fruit, papaya and applesauce with tapioca, strained	70	0.2	18.9	0.1	1.4	oz	28.35	jar	113
@@ -5081,7 +5081,7 @@
 168300	Pork, fresh, backribs, separable lean and fat, cooked, roasted	292	23.01	0	21.51	0	3 oz	85
 168377	Pork loin, fresh, backribs, bone-in, cooked-roasted, lean only	255	24.15	0	17.65	0	3 oz	85	ribs	878
 168467	Squash, summer, crookneck and straightneck, frozen, unprepared	20	0.83	4.8	0.14	1.2	cup slices	130
-168504	Beans, snap, yellow, canned, no salt added, solids and liquids	15	0.8	3.5	0.1	1.5	0.5 cup	120	can (303 x 406)	439
+168504	Beans, snap, yellow, canned, no salt added, solids and liquids	15	0.8	3.5	0.1	1.5	Half cup	120	can (303 x 406)	439
 168774	Cocoa, dry powder, unsweetened, HERSHEY'S European Style Cocoa	410	20	60	10	20	tbsp	5
 168845	Frostings, chocolate, creamy, dry mix, prepared with margarine	404	1.1	71.02	12.87	1.9	2 tablespoon	33
 169041	Cereals ready-to-eat, POST, GREAT GRAINS, Raisin, Date & Pecan	378	7.9	74.3	7.1	9.3	0.75 cup (1 NLEA serving)	55
@@ -5111,12 +5111,12 @@
 171029	Oil, corn, industrial and retail, all purpose salad or cooking	900	0	0	100	0	tbsp	13.6	cup	218	tsp	4.5
 171272	Milk, dry, nonfat, instant, with added vitamin A and vitamin D	358	35.1	52.19	0.72	0	cup	68	envelope (1-1/3 cup)	91	0.33 cup (makes 1 cup reconstituted milk)	23
 171290	Cheese, pasteurized process, American, without added vitamin D	371	18.13	3.7	31.79	0	oz	28.35	slice (3/4 oz)	21	slice (1 oz)	28	cubic inch	18	cup, diced	140	cup, shredded	113	cup, melted	244
-171478	Chicken, broilers or fryers, breast, meat only, cooked, stewed	151	28.98	0	3.03	0	cup, chopped or diced	140	0.5 breast, bone and skin removed	95
+171478	Chicken, broilers or fryers, breast, meat only, cooked, stewed	151	28.98	0	3.03	0	cup, chopped or diced	140	Half breast, boneless and skinless	95
 171894	Beverages, coffee, instant, decaffeinated, prepared with water	2	0.12	0.43	0	0	fl oz	29.9	serving 6 fl oz	179
 171905	Beverages, Eggnog-flavor mix, powder, prepared with whole milk	95	2.93	14.2	3.02	0	cup (8 fl oz)	272
 171987	Fish, tuna, white, canned in oil, without salt, drained solids	186	26.53	0	8.08	0	3 oz	85	can	178
 172082	Fast foods, cheeseburger; single, large patty; with condiments	269	15.21	19.72	14.4	1.2	item	199
-172195	Milk, dry, nonfat, regular, with added vitamin A and vitamin D	362	36.16	51.98	0.77	0	0.25 cup	30	cup	120
+172195	Milk, dry, nonfat, regular, with added vitamin A and vitamin D	362	36.16	51.98	0.77	0	Quarter cup	30	cup	120
 172339	Margarine-like, margarine-butter blend, soybean oil and butter	727	0.31	0.77	80.32	0	tbsp	14.1	cup	227	tsp	4.7	stick	111
 172384	Chicken, broilers or fryers, neck, meat only, cooked, simmered	179	24.56	0	8.18	0	3 oz	85	neck, bone and skin removed	18
 172539	Lamb, variety meats and by-products, pancreas, cooked, braised	234	22.83	0	15.12	0	3 oz	85	unit, cooked (yield from 1 lb raw meat)	231
@@ -5179,22 +5179,22 @@
 169370	Soybeans, mature seeds, sprouted, cooked, stir-fried, with salt	125	13.1	9.4	7.1	0.8
 169410	Seeds, sesame butter, tahini, from raw and stone ground kernels	570	17.81	26.19	48	9.3	tbsp	15	oz	28.35
 169423	Nuts, mixed nuts, oil roasted, without peanuts, with salt added	615	15.52	22.27	56.17	5.5	cup	144	oz	28.35
-169600	Puddings, chocolate, dry mix, instant, prepared with whole milk	111	3.1	18.8	3.1	1	0.5 cup	147	package yield (2 cups)	587
-169604	Puddings, chocolate, dry mix, regular, prepared with whole milk	120	3.16	19.64	3.15	0.8	0.5 cup	142	package yield (2 cups)	570
+169600	Puddings, chocolate, dry mix, instant, prepared with whole milk	111	3.1	18.8	3.1	1	Half cup	147	package yield (2 cups)	587
+169604	Puddings, chocolate, dry mix, regular, prepared with whole milk	120	3.16	19.64	3.15	0.8	Half cup	142	package yield (2 cups)	570
 169667	Candies, MARS SNACKFOOD US, SKITTLES Tropical Bite Size Candies	405	0.19	90.77	4.34	0	serving 2.1 oz bag	62	serving fun size bag	20
 169775	Turnover, cheese-filled, tomato-based sauce, frozen, unprepared	235	10.24	27.29	9.45	1.6	serving 4.5 oz	127
 169813	Salmon, red (sockeye), filets with skin, smoked (Alaska Native)	345	60.62	0	11.43	0	filet	108	strip	136
 169859	Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, with almonds	409	7.7	79.6	7.3	5.5	0.75 cup (1 NLEA serving)	32
 169973	Brussels sprouts, frozen, cooked, boiled, drained, without salt	42	3.64	8.32	0.39	4.1	cup	155
-170018	Peas and carrots, frozen, cooked, boiled, drained, without salt	48	3.09	10.12	0.42	3.1	package (10 oz) yields	278	0.5 cup	80
+170018	Peas and carrots, frozen, cooked, boiled, drained, without salt	48	3.09	10.12	0.42	3.1	package (10 oz) yields	278	Half cup	80
 170031	Potatoes, roasted, salt added in processing, frozen, unprepared	127	2.22	26.15	1.81	2.6	3 oz	85
 170037	Potatoes, mashed, home-prepared, whole milk and margarine added	113	1.96	16.94	4.2	1.5	cup	210
 170365	Fast Food, Pizza Chain, 14" pizza, sausage topping, thick crust	282	11.06	30.36	12.94	2.3	slice	127	pizza	1017
-170380	Broccoli, frozen, spears, cooked, boiled, drained, without salt	28	3.1	5.36	0.11	3	0.5 cup	92	package (10 oz) yields	250
+170380	Broccoli, frozen, spears, cooked, boiled, drained, without salt	28	3.1	5.36	0.11	3	Half cup	92	package (10 oz) yields	250
 170433	Pokeberry shoots, (poke), cooked, boiled, drained, without salt	20	2.3	3.1	0.4	1.5	cup	165	tbsp	10
 170510	Peas, edible-podded, frozen, cooked, boiled, drained, with salt	50	3.5	8.43	0.38	3.1	cup	160	package (10 oz) yields	253
 170540	Succotash, (corn and limas), cooked, boiled, drained, with salt	111	5.07	24.37	0.8		cup	192
-170550	Winged bean, immature seeds, cooked, boiled, drained, with salt	37	5.31	3.21	0.66		cup	62	0.5 cup	31
+170550	Winged bean, immature seeds, cooked, boiled, drained, with salt	37	5.31	3.21	0.66		cup	62	Half cup	31
 170585	Nuts, mixed nuts, dry roasted, with peanuts, without salt added	607	19.5	22.42	53.5	6.4	cup	131	oz	28.35
 170587	Nuts, mixed nuts, oil roasted, with peanuts, without salt added	607	20.04	21.05	53.95	7	cup	134	oz	28.35
 170716	Pizza, meat and vegetable topping, rising crust, frozen, cooked	271	12.63	28.78	11.75	2.3	serving 6 servings per 34.98 oz package	170	serving 6 servings per 30.7 oz package	149	serving 3 servings per 14.3 oz package	138	package 34.98 oz pizza	1020	package 30.7 oz pizza	891	package 14.3 oz pizza	415
@@ -5261,19 +5261,19 @@
 168549	Peppers, sweet, red, frozen, chopped, boiled, drained, with salt	16	0.95	3.31	0.18	0.8	cup, chopped or strips	135	tablespoon, chopped	11.6
 168601	Seeds, pumpkin and squash seeds, whole, roasted, with salt added	446	18.55	53.75	19.4	18.4	cup	64	oz (85 seeds)	28.35
 168650	Beef, ground, 70% lean meat / 30% fat, patty cooked, pan-broiled	238	22.86	0	15.54	0	3 oz	85	patty	77
-168781	Puddings, coconut cream, dry mix, instant, prepared with 2% milk	107	2.9	19.2	2.3	0.1	0.5 cup	147	package yield (2 cups)	587
+168781	Puddings, coconut cream, dry mix, instant, prepared with 2% milk	107	2.9	19.2	2.3	0.1	Half cup	147	package yield (2 cups)	587
 168863	Snacks, tortilla chips, low fat, made with olestra, nacho cheese	318	8.44	65.22	3.53	6.4	oz	28.35
 168942	Wheat flour, white (industrial), 13% protein, bleached, enriched	362	13.07	72.2	1.38	2.4
 169058	Jams and preserves, no sugar (with sodium saccharin), any flavor	132	0.3	53.42	0.3	2.5	cup	224	tbsp	14
 169073	Beverage, instant breakfast powder, chocolate, not reconstituted	353	19.9	66.2	1.4	0.4	tbsp	7.4	envelope	37
 169415	Seeds, pumpkin and squash seed kernels, roasted, with salt added	574	29.84	14.71	49.05	6.5	cup	118	oz	28.35
-169615	Puddings, coconut cream, dry mix, regular, prepared with 2% milk	104	3.1	17.8	2.5	0.2	0.5 cup	140	package yield (2 cups)	559
+169615	Puddings, coconut cream, dry mix, regular, prepared with 2% milk	104	3.1	17.8	2.5	0.2	Half cup	140	package yield (2 cups)	559
 169823	Agutuk, fish with shortening (Alaskan ice cream) (Alaska Native)	470	9	10.5	43.5	
 169963	Beans, snap, green, frozen, cooked, boiled, drained without salt	28	1.49	6.45	0.17	3	cup	135
 169969	Broccoli, frozen, chopped, cooked, boiled, drained, without salt	28	3.1	5.35	0.12	3	cup	184
 169996	Collards, frozen, chopped, cooked, boiled, drained, without salt	36	2.97	7.1	0.41	2.8	cup, chopped	170
 170312	SUBWAY, B.L.T. sub on white bread with bacon, lettuce and tomato	205	10.06	26.66	6.41	1.6	6 inch sub	148	12 inch sub	296
-170472	Vegetables, mixed, frozen, cooked, boiled, drained, without salt	65	2.86	13.09	0.15	4.4	0.5 cup	91	package (10 oz) yields	275
+170472	Vegetables, mixed, frozen, cooked, boiled, drained, without salt	65	2.86	13.09	0.15	4.4	Half cup	91	package (10 oz) yields	275
 170511	Peas, mature seeds, sprouted, cooked, boiled, drained, with salt	98	7.05	17.08	0.51	
 170521	Potatoes, microwaved, cooked, in skin, flesh and skin, with salt	105	2.44	24.24	0.1	2.3	potato (2-1/3" x 4-3/4")	202
 170691	Fast foods, cheeseburger; single, regular patty, with condiments	270	13.49	25.46	12.9	1.9	item	127
@@ -5319,7 +5319,7 @@
 173292	Fast Food, Pizza Chain, 14" pizza, cheese topping, regular crust	266	11.39	33.33	9.69	2.3	slice	107	pizza	853
 173319	Fast foods, cheeseburger; double, regular patty; with condiments	282	16.24	17.97	16.18	0.9	sandwich	155
 173324	Light Ice Cream, soft serve, blended with milk chocolate candies	182	4.02	26.82	6.46	0.2	12 fl oz cup	348
-173467	Fat free ice cream, no sugar added, flavors other than chocolate	133	4.41	28.86	0	7.4	0.5 cup	68
+173467	Fat free ice cream, no sugar added, flavors other than chocolate	133	4.41	28.86	0	7.4	Half cup	68
 173540	Infant formula, MEAD JOHNSON, PROSOBEE, with iron, ready-to-feed	63	1.64	6.11	3.5	0	Serving 100 ml	106	fl oz	30.5
 173617	Chicken, broilers or fryers, leg, meat and skin, cooked, roasted	184	24.03	0	8.99	0	3 oz	85	leg, with skin (Sum of drumstick+thigh+back)	258	thigh with skin	133	drumstick with skin	91	back with skin	35
 173631	Chicken, broilers or fryers, wing, meat and skin, cooked, stewed	249	22.78	0	16.82	0	cup, chopped or diced	140	wing, bone removed	40
@@ -5383,7 +5383,7 @@
 170650	Snacks, pretzels, hard, plain, made with unenriched flour, salted	381	9.1	79.2	3.5	2.8	oz	28.35	10 twists	60
 170664	Ice creams, BREYERS, No Sugar Added, Vanilla Chocolate Strawberry	143	3.71	21.7	6.26	0.7	serving 1/2 cup	68
 170757	Fast Foods, Fried Chicken, Drumstick, meat and skin with breading	267	21.13	7.59	16.92	0.5	drumstick, with skin	75	drumstick, without skin	56	drumstick, bone and skin removed	40
-170877	Milk, dry, nonfat, regular, without added vitamin A and vitamin D	362	36.16	51.98	0.77	0	0.25 cup	30	cup	120	5 tbsp	23
+170877	Milk, dry, nonfat, regular, without added vitamin A and vitamin D	362	36.16	51.98	0.77	0	Quarter cup	30	cup	120	5 tbsp	23
 170983	Babyfood, dessert, fruit dessert, without ascorbic acid, strained	59	0.3	16	0	0.6	tbsp	15	oz	28.35	jar	113	jar Gerber Second Food (4 oz)	113	jar Heinz Strained-2 (4.25 oz)	120
 171070	Chicken, broilers or fryers, dark meat, meat only, cooked, stewed	192	25.97	0	8.98	0	cup, chopped or diced	140	0.5 chicken, bone and skin removed	143
 171071	Chicken, broilers or fryers, back, meat and skin, cooked, roasted	300	25.95	0	20.97	0	0.5 back, bone removed	53
@@ -5404,7 +5404,7 @@
 172297	Babyfood, cereal, oatmeal, with bananas, prepared with whole milk	86	3.82	10	3.46	0.4	oz	28.35
 172351	Margarine-like, vegetable oil spread, fat free, liquid, with salt	43	1.5	2.5	3	0	tbsp	15
 172377	Chicken, broilers or fryers, drumstick, meat only, cooked, stewed	169	27.5	0	5.71	0	3 oz	85	drumstick, bone and skin removed	46	cup, chopped or diced	160
-172474	Soy sauce, reduced sodium, made from hydrolyzed vegetable protein	90	8.19	14.44	0.31	0.3	tbsp	15	tsp	4.9	0.25 cup	58
+172474	Soy sauce, reduced sodium, made from hydrolyzed vegetable protein	90	8.19	14.44	0.31	0.3	tbsp	15	tsp	4.9	Quarter cup	58
 172491	Lamb, loin, separable lean only, trimmed to 1/4" fat, choice, raw	143	20.88	0	5.94	0	oz	28.35
 172571	Veal, shank (fore and hind), separable lean only, cooked, braised	177	32.22	0	4.33	0	3 oz	85
 172623	Lamb, New Zealand, imported, tenderloin, separable lean only, raw	116	20.53	0	3.81	0	4 oz	113
@@ -5476,7 +5476,7 @@
 169646	Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Fruit and Creme	408	0.41	82.43	8.36	0	serving fun size (8 chews)	40
 169857	CARRABBA'S ITALIAN GRILL, chicken parmesan without cavatappi pasta	206	19	7.8	10.95	0.9	serving	339
 170094	Potatoes, microwaved, cooked in skin, flesh and skin, without salt	105	2.44	24.24	0.1	2.3	potato (2-3/4" dia by 4-3/4" long)	202
-170138	Tomatoes, red, ripe, canned, packed in tomato juice, no salt added	16	0.79	3.47	0.25	1.9	cup	240	tbsp	15	can	190	large	164	medium	111	small	82	0.5 cup	120
+170138	Tomatoes, red, ripe, canned, packed in tomato juice, no salt added	16	0.79	3.47	0.25	1.9	cup	240	tbsp	15	can	190	large	164	medium	111	small	82	Half cup	120
 170391	Cabbage, chinese (pak-choi), cooked, boiled, drained, without salt	12	1.56	1.78	0.16	1	cup, shredded	170
 170418	Peas, edible-podded, frozen, cooked, boiled, drained, without salt	52	3.5	9.02	0.38	3.1	cup	160	package (10 oz) yields	253
 170505	Mustard spinach, (tendergreen), cooked, boiled, drained, with salt	16	1.7	2.8	0.2	2	cup, chopped	180
@@ -5541,8 +5541,8 @@
 168313	Pork, fresh, loin, tenderloin, separable lean only, cooked, broiled	187	30.42	0	6.33	0	3 oz	85
 168369	Pork, Shoulder petite tender, boneless, separable lean and fat, raw	128	21.65	0	3.91	0	piece	105
 168548	Peppers, sweet, red, frozen, chopped, boiled, drained, without salt	16	0.95	3.31	0.18	0.8	cup, chopped or strips	135	tablespoon, chopped	11.6
-168827	Puddings, coconut cream, dry mix, instant, prepared with whole milk	117	2.9	19.1	3.5	0.1	0.5 cup	147	package yield (2 cups)	587
-168829	Puddings, coconut cream, dry mix, regular, prepared with whole milk	114	3	17.7	3.8	0.2	0.5 cup	140	package yield (2 cups)	559
+168827	Puddings, coconut cream, dry mix, instant, prepared with whole milk	117	2.9	19.1	3.5	0.1	Half cup	147	package yield (2 cups)	587
+168829	Puddings, coconut cream, dry mix, regular, prepared with whole milk	114	3	17.7	3.8	0.2	Half cup	140	package yield (2 cups)	559
 169063	Breakfast bars, oats, sugar, raisins, coconut (include granola bar)	464	9.8	66.7	17.6	3.1	bar	43
 169416	Seeds, sesame seed kernels, toasted, with salt added (decorticated)	567	16.96	26.04	48	16.9	cup	128	oz	28.35
 170256	Snacks, tortilla chips, nacho-flavor, made with enriched masa flour	511	7.8	62.3	25.6	5.3	oz	28.35
@@ -5560,7 +5560,7 @@
 171075	Chicken, broilers or fryers, breast, meat and skin, cooked, roasted	197	29.8	0	7.78	0	cup, chopped or diced	140	0.5 breast, bone removed	98
 171129	Turkey, thigh, from whole bird, meat only, with added solution, raw	115	19.27	0.15	4.12	0	4 oz	113	thigh	424
 171151	Soup, clam chowder, manhattan style, canned, chunky, ready-to-serve	56	3.02	7.84	1.41	1.2	cup (8 fl oz)	240	can (19 oz)	539
-171262	Cream substitute, liquid, with lauric acid oil and sodium caseinate	136	1	11.38	9.97	0	container, individual	15	0.5 cup	120
+171262	Cream substitute, liquid, with lauric acid oil and sodium caseinate	136	1	11.38	9.97	0	container, individual	15	Half cup	120
 171291	Cheese food, pasteurized process, American, without added vitamin D	330	16.86	8.56	25.63	0	cup	113	oz	28.35	slice (3/4 oz)	21	package (8 oz)	227
 171339	Babyfood, fruit, prunes with tapioca, without ascorbic acid, junior	70	0.6	18.7	0.1	2.7	oz	28.35	jar	170
 171391	Infant formula, MEAD JOHNSON, ENFAMIL, NUTRAMIGEN AA, ready-to-feed	66	1.84	6.76	3.48	0	fl oz	30.4	5 fl oz	152
@@ -5627,18 +5627,18 @@
 168967	Infant Formula, MEAD JOHNSON, ENFAMIL, Premium LIPIL, Infant, powder	510	10.8	57	27	0	scoop	8.7
 168976	Agutuk, fish/berry with seal oil (Alaskan ice cream) (Alaska Native)	353	3.4	13.4	31.8	0.5
 169052	Margarine-like, butter-margarine blend, 80% fat, stick, without salt	718	0.9	0.6	80.7	0	tablespoon	14
-169136	Lima beans, immature seeds, canned, regular pack, solids and liquids	71	4.07	13.33	0.29	3.6	0.5 cup	124	can (303 x 406)	454
+169136	Lima beans, immature seeds, canned, regular pack, solids and liquids	71	4.07	13.33	0.29	3.6	Half cup	124	can (303 x 406)	454
 169353	Gourd, white-flowered (calabash), cooked, boiled, drained, with salt	13	0.6	3.1	0.02	1.2	cup (1" cubes)	146
 169473	Beef, ground, 70% lean meat / 30% fat, crumbles, cooked, pan-browned	270	25.56	0	17.86	0	3 oz	85	portion (yield from 1/2 lb raw meat )	139
 169783	BANQUET, Salisbury Steak With Gravy, family size, frozen, unprepared	155	6.89	6.96	11.1	1	patty	72
 169920	Orange juice, chilled, includes from concentrate, with added calcium	47	0.68	11.27	0.12	0.3	cup	249	fl oz	31.1
 170107	Peppers, hot chili, red, canned, excluding seeds, solids and liquids	21	0.9	5.1	0.1	1.3	pepper	73	0.5 cup, chopped or diced	68
-170124	Spinach, frozen, chopped or leaf, cooked, boiled, drained, with salt	34	4.01	4.8	0.87	3.7	0.5 cup	95	package (10 oz) yields	220
+170124	Spinach, frozen, chopped or leaf, cooked, boiled, drained, with salt	34	4.01	4.8	0.87	3.7	Half cup	95	package (10 oz) yields	220
 170242	Puddings, lemon, dry mix, regular, with added oil, potassium, sodium	366	0.1	90.3	1.5	0.1	package (3 oz)	85	portion, amount to make 1/2 cup	21
 170354	POPEYES, Fried Chicken, Mild, Drumstick, meat and skin with breading	293	20.44	9.84	19.14		drumstick, with skin	76	drumstick, without skin	59	drumstick, bone and skin removed	44
 170488	Squash, summer, all varieties, cooked, boiled, drained, without salt	20	0.91	4.31	0.31	1.4	cup, sliced	180
 170746	KFC, Fried Chicken, EXTRA CRISPY, Thigh, meat and skin with breading	309	17.17	10.3	22.14		thigh, with skin	152	thigh, without skin	91	thigh, bone and skin removed	72
-170878	Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D	78	7.55	11.35	0.2	0	fl oz	31.9	cup	256	0.5 cup	128
+170878	Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D	78	7.55	11.35	0.2	0	fl oz	31.9	cup	256	Half cup	128
 170944	Babyfood, fruit, plums with tapioca, without ascorbic acid, strained	71	0.1	19.7	0	1.2	tbsp	15	oz	28.35	jar	113	jar Gerber Second Food (4 oz)	113	jar Heinz Strained-2 (4 oz)	113
 171047	Chicken, broilers or fryers, meat and skin and giblets and neck, raw	213	18.33	0.13	14.83	0	3 oz	85	chicken	1046
 171367	Babyfood, oatmeal cereal with fruit, dry, instant, toddler fortified	402	10.5	74.1	7.05	7.8	tbsp	5.3	packet (.75 oz)	21
@@ -5695,7 +5695,7 @@
 169317	Lima beans, immature seeds, canned, no salt added, solids and liquids	71	4.07	13.33	0.29	3.6	cup	248	can (303 x 406)	454
 169790	Infant Formula, MEAD JOHNSON, ENFAMIL, Premium, Infant, ready-to-feed	66	1.38	7.39	3.48	0	fl oz	30.5	5 fl oz	152
 170023	Peppers, sweet, green, frozen, chopped, boiled, drained, without salt	18	0.95	3.9	0.18	0.9
-170141	Turnip greens and turnips, frozen, cooked, boiled, drained, with salt	34	2.99	4.74	0.38	3.1	cup	163	0.5 cup	86
+170141	Turnip greens and turnips, frozen, cooked, boiled, drained, with salt	34	2.99	4.74	0.38	3.1	cup	163	Half cup	86
 170172	Nuts, coconut milk, raw (liquid expressed from grated meat and water)	230	2.29	5.54	23.84	2.2	cup	240	tbsp	15
 170348	KFC, Fried Chicken, EXTRA CRISPY, Breast, meat and skin with breading	268	21.24	8.47	16.55		breast, with skin	212	breast, without skin	140	breast, bone and skin removed	121
 170600	Beef, sandwich steaks, flaked, chopped, formed and thinly sliced, raw	309	16.5	0	27	0	4 oz	113	steak	56	package	396
@@ -5706,7 +5706,7 @@
 171130	Turkey, retail parts, breast, meat and skin, with added solution, raw	144	20.79	0.03	6.75	0	4 oz	113	breast	1171
 171204	Beef, chuck for stew, separable lean and fat, select, cooked, braised	186	32.29	0	6.34	0	3 oz	85
 171205	Beef, chuck for stew, separable lean and fat, choice, cooked, braised	194	32.49	0	7.14	0	3 oz	85
-171581	Sauce, pesto, BUITONI, pesto with basil, ready-to-serve, refrigerated	418	9.83	10.09	37.6	1.8	0.25 cup	63
+171581	Sauce, pesto, BUITONI, pesto with basil, ready-to-serve, refrigerated	418	9.83	10.09	37.6	1.8	Quarter cup	63
 171653	Cereals ready-to-eat, SUN COUNTRY, KRETSCHMER Honey Crunch Wheat Germ	372	26.55	58.11	7.78	10.2	2 tbsp (1 NLEA serving)	14
 171677	Cereals, whole wheat hot natural cereal, cooked with water, with salt	62	2	13.7	0.4	1.6	cup	242	0.75 cup	182
 172252	Babyfood, finger snacks, GERBER, GRADUATES, PUFFS, apple and cinnamon	344	6.19	85.79	2.3	3.8	cup	7
@@ -5827,7 +5827,7 @@
 168952	Rice and vermicelli mix, rice pilaf flavor, prepared with 80% margarine	148	2.94	25.67	3.7	0.6	cup	238
 169077	Cereals ready-to-eat, wheat and bran, presweetened with nuts and fruits	385	7.1	76.2	5.6	9.7	cup (1 NLEA serving)	55
 169233	Gourd, white-flowered (calabash), cooked, boiled, drained, without salt	15	0.6	3.69	0.02	1.2	cup (1" cubes)	146
-169288	Spinach, frozen, chopped or leaf, cooked, boiled, drained, without salt	34	4.01	4.8	0.87	3.7	0.5 cup	95	package (10 oz) yields	220
+169288	Spinach, frozen, chopped or leaf, cooked, boiled, drained, without salt	34	4.01	4.8	0.87	3.7	Half cup	95	package (10 oz) yields	220
 169644	Candies, MARS SNACKFOOD US, POP'ABLES MILKY WAY Brand Bite Size Candies	463	3.3	71.85	18	1	serving 13 pieces	39
 169652	Candies, MARS SNACKFOOD US, COCOAVIA Blueberry and Almond Chocolate Bar	525	6.35	60.37	28.68	9.1	serving 0.78 oz bar	22
 169807	Fish, herring, Pacific, flesh, air-dried, packed in oil (Alaska Native)	489	44.5	0	34.6	
@@ -5841,7 +5841,7 @@
 170775	Fast foods, strawberry banana smoothie made with ice and low-fat yogurt	65	0.86	15.05	0.14	0.9	12 fl oz	347
 170967	Babyfood, cereal, mixed, with applesauce and bananas, junior, fortified	84	0.71	18.79	0.51	1	oz	28.35	jar	170
 171131	Turkey, thigh, from whole bird, meat only, with added solution, roasted	158	26.1	0	6	0	3 oz	85	thigh	327
-171185	Sauce, pesto, MEZZETTA, NAPA VALLEY BISTRO, basil pesto, ready-to-serve	496	6.69	5.12	49.88	1.3	0.25 cup	60
+171185	Sauce, pesto, MEZZETTA, NAPA VALLEY BISTRO, basil pesto, ready-to-serve	496	6.69	5.12	49.88	1.3	Quarter cup	60
 171446	Chicken, broilers or fryers, meat and skin and giblets and neck, stewed	216	24.49	0.06	12.37	0	3 oz	85	chicken	751
 171461	Chicken, broilers or fryers, light meat, meat and skin, cooked, roasted	222	29.02	0	10.85	0	0.5 chicken, bone removed	132
 171470	Chicken, broilers or fryers, back, meat and skin, cooked, fried, batter	331	21.97	10.25	21.91		0.5 back, bone removed	120
@@ -5944,7 +5944,7 @@
 168130	Frozen novelties, ice cream type, chocolate or caramel covered, with nuts	323	4.4	30.9	20.2	0.6	bar	54
 168187	Pineapple juice, canned or bottled, unsweetened, with added ascorbic acid	53	0.36	12.87	0.12	0.2	cup	250	fl oz	31.3
 168357	Pork, cured, ham, shank, bone-in, separable lean and fat, heated, roasted	191	24.39	0.64	9.35	0	3 oz (3 oz)	85	roast shank	2800
-168832	Pudding, lemon, dry mix, regular, prepared with sugar, egg yolk and water	109	0.65	24.2	1.12	0	0.5 cup	127
+168832	Pudding, lemon, dry mix, regular, prepared with sugar, egg yolk and water	109	0.65	24.2	1.12	0	Half cup	127
 169137	Mung beans, mature seeds, sprouted, cooked, boiled, drained, without salt	21	2.03	4.19	0.09	0.8	cup	124
 169312	Artichokes, (globe or french), frozen, cooked, boiled, drained, with salt	45	3.11	9.18	0.5	4.6	cup	168	package (9 oz), yields	240	0.33 package (9 oz) yields	80
 169315	Beans, kidney, mature seeds, sprouted, cooked, boiled, drained, with salt	33	4.83	4.72	0.58	
@@ -5955,14 +5955,14 @@
 170409	Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids	61	1.95	13.86	0.77	1.7	cup	256	can (303 x 406)	482
 170655	Snacks, trail mix, regular, with chocolate chips, unsalted nuts and seeds	484	14.2	44.9	31.9		cup	146	oz	28.35	1.5 oz	42
 171203	Beef, chuck for stew, separable lean and fat, all grades, cooked, braised	191	32.41	0	6.82	0	3 oz	85	lb	453.6
-171261	Cream substitute, liquid, with hydrogenated vegetable oil and soy protein	136	1	11.38	9.97	0	container, individual	15	fl oz	30	cup	240	0.5 cup	120
+171261	Cream substitute, liquid, with hydrogenated vegetable oil and soy protein	136	1	11.38	9.97	0	container, individual	15	fl oz	30	cup	240	Half cup	120
 171363	Babyfood, cereal, oatmeal, with applesauce and bananas, junior, fortified	76	0.89	16.03	0.89	0.9	oz	28.35	jar	170
 171475	Chicken, broilers or fryers, breast, meat and skin, cooked, fried, batter	260	24.84	8.99	13.2	0.3	3 oz	85	0.5 unit (yield from 1 lb ready-to-cook chicken)	84	breast, bone removed	140
 171873	Beverages, chocolate drink, milk and soy based, ready to drink, fortified	101	4.22	17.3	1.69	1.3	8 fl oz	237
 172049	LITTLE CAESARS 14" Original Round Meat and Vegetable Pizza, Regular Crust	243	12.12	23.1	11.35	2.1	slice	115	pie	1043
 172330	Shortening cake mix, soybean (hydrogenated) and cottonseed (hydrogenated)	884	0	0	100	0	tbsp	12.8	cup	205
 172371	Margarine-like spread, SMART BALANCE Regular Buttery Spread with flax oil	583	0.14	0.14	64.63	0	tablespoon	14
-172448	Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)	78	9.04	2.85	4.17	0.9	0.5 cup	126	0.25 block	81	0.2 block	91
+172448	Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)	78	9.04	2.85	4.17	0.9	Half cup	126	0.25 block	81	0.2 block	91
 172449	Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)	61	7.17	1.18	3.69	0.2	piece (2-1/2" x 2-3/4" x 1")	120	cup (1/2" cubes)	248	cubic inch	18	0.25 block	116	0.2 block	90
 172481	Lamb, foreshank, separable lean and fat, trimmed to 1/4" fat, choice, raw	201	18.91	0	13.38	0	oz	28.35	lb	453.6
 172547	Lamb, foreshank, separable lean and fat, trimmed to 1/8" fat, choice, raw	201	18.91	0	13.38	0	oz	28.35	lb	453.6
@@ -6014,7 +6014,7 @@
 170911	Ice cream, lowfat, no sugar added, cone, added peanuts and chocolate sauce	265	5.33	40.01	9.33	9.3
 171139	Turkey, back, from whole bird, meat and skin, with added solution, roasted	205	25.8	0	11.36	0	3 oz	85	back	949
 171269	Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)	34	3.37	4.96	0.08	0	cup	245	fl oz	30.6	quart	980
-171276	Milk, canned, evaporated, with added vitamin D and without added vitamin A	134	6.81	10.04	7.56	0	fl oz	31.5	cup	252	can (13 oz)	369	0.5 cup	126
+171276	Milk, canned, evaporated, with added vitamin D and without added vitamin A	134	6.81	10.04	7.56	0	fl oz	31.5	cup	252	can (13 oz)	369	Half cup	126
 171593	Soup, chicken noodle, low sodium, canned, prepared with equal volume water	25	1.27	2.95	0.95	0.2	serving 1 cup	248	fl oz	31
 171701	Apricots, canned, extra heavy syrup pack, without skin, solids and liquids	96	0.55	24.85	0.04	1.6	cup, whole, without pits	246
 171879	Beverages, chocolate-flavor beverage mix, powder, prepared with whole milk	85	3.23	11.96	3.24	0.4	cup (8 fl oz)	266
@@ -6209,7 +6209,7 @@
 172865	Turkey from whole, light meat, meat only, with added solution, cooked, roasted	127	26.97	0	2.08	0	3 oz	85
 172978	Cereals, Oat Bran, QUAKER, QUAKER/MOTHER'S Oat Bran, prepared with water, salt	43	2.03	7.49	0.95	1.7
 173457	Yogurt, fruit, low fat, 10 grams protein per 8 ounce, fortified with vitamin D	102	4.37	19.05	1.08	0	container (6 oz)	170	cup (8 fl oz)	245	container (8 oz)	227	container, Dannon Sprinkl'ins (4.1 oz)	116	0.5 container (4 oz)	113
-173464	Yogurt, frozen, flavors not chocolate, nonfat milk, with low-calorie sweetener	104	4.4	19.7	0.8	2	0.5 cup	68
+173464	Yogurt, frozen, flavors not chocolate, nonfat milk, with low-calorie sweetener	104	4.4	19.7	0.8	2	Half cup	68
 173550	Child formula, ABBOTT NUTRITION, PEDIASURE, ready-to-feed, with iron and fiber	99	2.8	11.28	4.7	0.5	fl oz	31
 173651	Beverages, Orange-flavor drink, breakfast type, with pulp, frozen concentrate.	172	0.1	42.9	0.5	0.2	fl oz	35.3	can	424
 173761	Cowpeas, common (blackeyes, crowder, southern), mature seeds, canned with pork	83	2.74	16.53	1.6	3.3	cup	240
@@ -6236,7 +6236,7 @@
 169517	Beef, round, full cut, separable lean and fat, trimmed to 1/8" fat, select, raw	184	20.56	0	10.68	0	4 oz	113	lb	453.6
 169534	Beef, round, top round, separable lean and fat, trimmed to 1/8" fat, prime, raw	173	22.24	0	8.67	0	4 oz	113	lb	453.6
 169581	Baking chocolate, MARS SNACKFOOD US, M&M's Semisweet Chocolate Mini Baking Bits	517	4.44	65.96	26.15	6.7	serving 0.5 oz, about 1 tbsp	14	package (net weight, 12 oz)	340
-169598	Gelatin desserts, dry mix, reduced calorie, with aspartame, prepared with water	20	0.83	4.22	0	0	0.5 cup	117	package yield (2 cups)	469
+169598	Gelatin desserts, dry mix, reduced calorie, with aspartame, prepared with water	20	0.83	4.22	0	0	Half cup	117	package yield (2 cups)	469
 169763	Potatoes, yellow fleshed, roasted, salt added in processing, frozen, unprepared	119	1.99	23.44	1.85	2.6	3 oz	85
 169774	Macaroni or noodles with cheese, made from reduced fat packaged mix, unprepared	297	13.1	52.06	4.03	2	serving (3.5 oz)	99
 169956	Lima beans, immature seeds, frozen, baby, cooked, boiled, drained, without salt	105	6.65	19.45	0.3	4.8	cup	180	package (10 oz) yields	311
@@ -6464,7 +6464,7 @@
 171038	Margarine-like, vegetable oil spread, 60% fat, tub, with salt, with added vitamin D	533	0.17	0.86	59.81	0	tbsp	14	cup	229	teaspoon	4.8
 171383	Infant formula, ABBOTT NUTRITION, SIMILAC, ISOMIL, ADVANCE with iron, ready-to-feed	66	1.61	6.7	3.59	0	fl oz	30.5
 171673	Cereals, corn grits, yellow, regular, quick, enriched, cooked with water, with salt	65	1.23	13.86	0.39	0.7	cup	233
-171723	Cranberries, dried, sweetened	308	0.17	82.8	1.09	5.3	0.25 cup	40
+171723	Cranberries, dried, sweetened	308	0.17	82.8	1.09	5.3	Quarter cup	40
 172361	Oil, industrial, soy (partially hydrogenated), multiuse for non-dairy butter flavor	884	0	0	100	0	tbsp	13.6	cup	218	tsp	4.5
 172624	Lamb, New Zealand, imported, loin saddle, separable lean only, cooked, fast roasted	162	25.53	0	6.7	0	3 oz	85
 172639	Lamb, New Zealand, imported, tenderloin, separable lean and fat, cooked, fast fried	157	27.87	0	5	0	3 oz	85
@@ -6597,7 +6597,7 @@
 171193	Beef, chuck, short ribs, boneless, separable lean only, trimmed to 0" fat, select, raw	161	20.14	0	8.99	0	4 oz	113	piece	429
 171268	Milk, lowfat, fluid, 1% milkfat, protein fortified, with added vitamin A and vitamin D	48	3.93	5.52	1.17	0	cup	246	quart	984
 171518	Chicken, broilers or fryers, rotisserie, original seasoning, breast, meat only, cooked	137	28	0	2.79	0	3 oz	85	breast breast with skin and bone	483	oz	28.35
-171708	Cherries, tart, dried, sweetened	333	1.25	80.45	0.73	2.5	0.25 cup	40
+171708	Cherries, tart, dried, sweetened	333	1.25	80.45	0.73	2.5	Quarter cup	40
 172080	Fast foods, hamburger; double, large patty; with condiments, vegetables and mayonnaise	252	13.94	13.74	15.66	1.4	item	374
 172145	Beef, rib, back ribs, bone-in, separable lean only, trimmed to 0" fat, all grades, raw	239	19.11	0.46	17.91	0	4 oz	113	ribs	1587
 172293	Infant formula, MEAD JOHNSON, Pregestimil 24 Calories, ready to feed, with ARA and DHA	72	2.2	5.95	4.4		100 ml	104
@@ -7404,7 +7404,7 @@
 168638	Beef, short loin, porterhouse steak, separable lean only, trimmed to 0" fat, all grades, cooked, broiled	212	26.07	0	11.18	0	3 oz	85	lb	453.6
 169962	Beans, snap, green, frozen, all styles, unprepared	33	1.79	7.54	0.21	2.6	cup	121	package (10 oz)	284
 170222	Beef, round, bottom round, roast, separable lean and fat, trimmed to 0" fat, all grades, cooked, roasted	187	27.42	0	7.72	0	3 oz	85	roast (yield from 600 g raw meat)	489
-170459	Tomato products, canned, paste, without salt added	82	4.32	18.91	0.47	4.1	0.25 cup	66	cup	262	tbsp	16	can (6 oz)	170
+170459	Tomato products, canned, paste, without salt added	82	4.32	18.91	0.47	4.1	Quarter cup	66	cup	262	tbsp	16	can (6 oz)	170
 170626	Beef, round, bottom round, steak, separable lean and fat, trimmed to 0" fat, all grades, cooked, braised	223	33.56	0	8.86	0	3 oz	85	steak (yield from 290 g raw meat)	185
 170831	Beef, chuck eye Country-Style ribs, boneless, separable lean and fat, trimmed to 0" fat, all grades, raw	205	18.97	0	14.32	0	4 oz	113	piece	331
 170842	Beef, rib eye roast, boneless, lip-on, separable lean only, trimmed to 1/8" fat, choice, cooked, roasted	229	27.87	0	13.01	0	3 oz	85	roast	1555
@@ -7477,7 +7477,7 @@
 170635	Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0" fat, select, cooked, roasted	157	29.52	0	3.43	0	3 oz	85	roast (yield from 426 g raw meat)	337
 170640	Beef, loin, tenderloin steak, boneless, separable lean and fat, trimmed to 0" fat, select, cooked, grilled	202	30.93	0	7.7	0	3 oz	85	steak (yield from 136 g raw meat)	108
 171224	Beef, shoulder pot roast, boneless, separable lean and fat, trimmed to 0" fat, all grades, cooked, braised	204	31.03	0	8.92	0	3 oz	85	roast	787
-171511	Duck, young duckling, domesticated, White Pekin, breast, meat only, boneless, cooked without skin, broiled	140	27.6	0	2.5		3 oz	85	0.5 breast, bone and skin removed	95	cup, chopped or diced	174
+171511	Duck, young duckling, domesticated, White Pekin, breast, meat only, boneless, cooked without skin, broiled	140	27.6	0	2.5		3 oz	85	Half breast, boneless and skinless	95	cup, chopped or diced	174
 171753	Beef, loin, tenderloin roast, boneless, separable lean and fat, trimmed to 0" fat, choice, cooked, roasted	188	27.26	0	8.82	0	3 oz	85	roast	478
 171754	Beef, loin, tenderloin roast, boneless, separable lean and fat, trimmed to 0" fat, select, cooked, roasted	174	27.38	0	7.12	0	3 oz	85	roast	487
 171756	Beef, round, top round roast, boneless, separable lean and fat, trimmed to 0" fat, choice, cooked, roasted	163	30.08	0	4.79	0	3 oz	85
@@ -7677,8 +7677,8 @@
 172123	Beef, chuck, shoulder clod, shoulder top and center steaks, separable lean and fat, trimmed to 0" fat, select, raw	140	21.13	0	5.51	0	4 oz	113	steak	233
 172170	Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8" fat, all grades, cooked, grilled	181	28.26	0.73	7.23	0	3 oz	85	steak	161
 172308	Infant formula, MEAD JOHNSON, ENFAMIL, NUTRAMIGEN WITH LGG, with iron, powder, not reconstituted, with ARA and DHA	514	14.1	53.6	27	0	scoop	9
-173026	Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, extra light syrup, solids and liquids	45	0.4	11.63	0.07	1.1	0.5 cup	123
-173029	Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, extra heavy syrup, solids and liquids	88	0.39	22.89	0.07	1.1	0.5 cup	130	cup	260
+173026	Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, extra light syrup, solids and liquids	45	0.4	11.63	0.07	1.1	Half cup	123
+173029	Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, extra heavy syrup, solids and liquids	88	0.39	22.89	0.07	1.1	Half cup	130	cup	260
 173357	Beef, chuck, shoulder clod, shoulder top and center steaks, separable lean and fat, trimmed to 0" fat, choice, raw	143	20.39	0	6.12	0	4 oz	113	steak	246
 173365	Beef, chuck, shoulder clod, shoulder tender, medallion, separable lean and fat, trimmed to 0" fat, all grades, raw	144	20.54	0	6.22	0	4 oz	113
 173397	Beef, plate steak, boneless, outside skirt, separable lean and fat, trimmed to 0" fat, all grades, cooked, grilled	292	27.06	0	20.47	0	3 oz	85	steak	174

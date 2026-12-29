@@ -1,6 +1,7 @@
 package app.daystride.data
 
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.Required
 import kotlinx.serialization.json.Json
 import java.io.InputStream
 import java.io.OutputStream
@@ -41,7 +42,7 @@ fun Preferences.valid() = id == 1 && accent in 0..0xFFFFFF && calories in 1..999
 
 @Serializable
 data class Backup(
-    val format: String = "app.daystride/journal/1",
+    @Required val format: String = "app.daystride/journal/1",
     val entries: List<Entry>,
     val foods: List<SavedFood>,
     val readings: List<StepReading>,
@@ -81,8 +82,14 @@ data class Backup(
                 )
                 out.appendLine(values.joinToString(",") { csvField(it) })
             }
-            readings.sortedBy { it.day }.forEach {
-                out.appendLine("${LocalDate.ofEpochDay(it.day)},,Steps,,,${it.total},steps,,,,,,,,,${it.source}")
+            // Manual corrections were already written above. Keep every raw reading in JSON only.
+            val manual = entries.filter { it.kind == Kind.Steps }
+            val steps = timelineOf(preferences, manual, readings, emptyList(), null)
+            steps.days.toSortedMap().values.forEach { day ->
+                val reading = day.reading
+                if (day.manualSteps == null && reading != null) {
+                    out.appendLine("${LocalDate.ofEpochDay(day.date)},,Steps,,,${day.steps},steps,,,,,,,,,${reading.source}")
+                }
             }
         }
     }
@@ -101,7 +108,6 @@ data class Backup(
                 }
                 result.toString()
             }
-            require("\"format\"" in data)
             return codec.decodeFromString<Backup>(data).also { require(it.valid()) }
         }
 

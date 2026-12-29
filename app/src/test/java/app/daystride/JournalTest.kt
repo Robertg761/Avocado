@@ -55,6 +55,9 @@ class JournalTest {
             readings = listOf(StepReading(11, StepSource.Phone, 200, 30)), preferences = Preferences(usePounds = true))
         val bytes = ByteArrayOutputStream().also(backup::writeTo).toByteArray()
         assertEquals(backup, Backup.read(bytes.inputStream()))
+        val noVersion = bytes.decodeToString().replace("\"format\":\"app.daystride/journal/1\",", "")
+            .replace("Porridge", "format")
+        assertTrue(runCatching { Backup.read(noVersion.byteInputStream()) }.isFailure)
         assertFalse(backup.copy(entries = listOf(breakfast, breakfast)).valid())
         assertFalse(backup.copy(format = "wrong").valid())
         assertFalse(backup.copy(preferences = Preferences(steps = 0)).valid())
@@ -65,6 +68,22 @@ class JournalTest {
         val csv = ByteArrayOutputStream()
         backup.copy(entries = listOf(breakfast.copy(note = "=2+2,\"note\""))).csv(csv)
         assertTrue(csv.toString().contains("\"'=2+2,\"\"note\"\"\""))
+    }
+
+    @Test fun csvExportsTheSameSingleDailyStepTotalAsTheDashboard() {
+        val data = Backup(
+            entries = listOf(Entry(1, 11, Kind.Steps, 1122.0)),
+            readings = listOf(
+                StepReading(11, StepSource.Phone, 100, 4),
+                StepReading(12, StepSource.Phone, 120, 5),
+                StepReading(12, StepSource.HealthConnect, 130, 2),
+            ),
+            foods = emptyList(), preferences = Preferences(stepSource = StepSource.HealthConnect)
+        )
+        val lines = ByteArrayOutputStream().also(data::csv).toString().trim().lines().drop(1)
+        assertEquals(2, lines.size)
+        assertEquals(listOf("1122", "130"), lines.map { it.split(",")[5] })
+        assertTrue(lines.all { it.split(",").size == 16 })
     }
 
     @Test fun unitChangesRoundTripWithoutChangingHistory() {

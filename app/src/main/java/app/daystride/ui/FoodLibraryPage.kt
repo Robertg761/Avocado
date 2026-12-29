@@ -19,6 +19,7 @@ import androidx.compose.ui.unit.dp
 import app.daystride.*
 import app.daystride.R
 import app.daystride.data.*
+import app.daystride.food.FoodLibrary
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlin.math.roundToInt
@@ -41,10 +42,9 @@ fun SearchPage(model: JournalModel, state: Loaded, page: Page.Search) {
     val saved = state.timeline.saved
     val savedByKey = remember(saved) { saved.associateBy(SavedFood::key) }
     val local = remember(query, filter, saved) {
-        val words = query.trim().lowercase().split(Regex("\\s+"))
+        val matches = FoodLibrary.matchSaved(query)
         saved.filter { entry ->
-            val text = "${entry.food.name} ${entry.food.brand} ${entry.food.barcode.orEmpty()}".lowercase()
-            words.all { it in text } && when (filter) {
+            matches(entry.food) && when (filter) {
                 Filter.All -> true
                 Filter.Recent -> entry.lastUsed > 0
                 Filter.Favorites -> entry.pinned
