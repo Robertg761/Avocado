@@ -10,7 +10,7 @@ Avocado updates from [GitHub Releases](https://github.com/Robertg761/Avocado/rel
 4. Follow [Release](https://github.com/Robertg761/Avocado/actions/workflows/release.yml). It builds, tests, signs, installs and verifies the APK before creating the release on that commit. Ordinary pushes with unchanged versions only run checks. A matching `vX.Y.Z[-stage.N]` tag on the current main commit also triggers publication.
 5. Open the release and verify the APK and its checksum are public. Prereleases are marked separately and never take over GitHub’s stable Latest link. Keep published versions immutable so users can trust the file they already downloaded.
 
-The pipeline uses the most recent prior signed release, including prereleases, to test an in-place upgrade with a saved journal entry. With no previous release, it checks a fresh install and restart. To retry an interrupted publication after fixing a problem, use **Run workflow** on the current main commit. Existing releases are never overwritten.
+The pipeline uses the most recent prior signed release, including prereleases, to test an in-place upgrade with a saved journal entry. It leaves the profile unset, verifies that the new build offers setup, then checks the entry after choosing **Not now**. With no previous release, it checks a fresh install and restart. To retry an interrupted publication after fixing a problem, use **Run workflow** on the current main commit. Existing releases are never overwritten.
 
 ## Signing
 

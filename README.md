@@ -37,6 +37,20 @@ For future versions, keep Avocado installed. Open **Settings → App updates** t
 
 Screenshots show sample entries. A new journal starts empty.
 
+## Nutrition setup
+
+On first launch, the app offers to set up a [nutrition profile](docs/screenshots/profile.png). Existing users without a profile see the same prompt after updating. **Not now** skips setup for this session.
+
+[Review the suggested targets](docs/screenshots/plan.png) and choose whether to use them or keep your current goals. Both options save your profile locally. Edit or remove it under **Settings → Nutrition profile**. Logging a workout or weigh-in never changes your goals automatically.
+
+### How nutrition estimates work
+
+[Health Canada’s adult energy equations](https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/equations-estimate-energy-requirement.html) estimate maintenance calories from age, sex, height, weight and usual activity. The app’s optional **Lose** and **Gain** settings subtract or add 300 kcal. The app rounds daily calories to the nearest 10 and skips suggestions outside 1,500–5,000 kcal or for weight loss below a BMI of 18.5.
+
+Three options within the [adult macronutrient ranges](https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html) let you vary protein and carbs while keeping fat at 30% of calories.
+
+These estimates are starting points for adults 19 and older. For pregnancy, breastfeeding or medical diets, use goals from your care team.
+
 ## Getting started
 
 - Set goals and units in **Settings → Goals and units**. Choose **Appearance** for a live theme preview.

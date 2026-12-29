@@ -50,6 +50,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        ProfileUpdateReceiver.onAppOpened(this)
         if (savedInstanceState == null) openShortcut(intent)
         enableEdgeToEdge()
         window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
@@ -93,6 +94,7 @@ private fun App(model: JournalModel, state: Loaded) {
     val snackbar = remember { SnackbarHostState() }
     val holder = rememberSaveableStateHolder()
     val destination = model.stack.lastOrNull()
+    val needsProfile = state.prefs.profile == null && !model.profileDeferred
     val pages = model.stack.map { it.key }
     var previous by remember { mutableStateOf(emptyList<Long>()) }
     LaunchedEffect(pages) {
@@ -117,12 +119,14 @@ private fun App(model: JournalModel, state: Loaded) {
             if (state.prefs.stepSource == StepSource.HealthConnect) model.syncHealth()
         }
     }
-    BackHandler(enabled = destination != null || model.tab != Tab.Today) {
+    BackHandler(enabled = !needsProfile && (destination != null || model.tab != Tab.Today)) {
         if (destination != null) model.back() else model.root(Tab.Today)
     }
     Box(Modifier.fillMaxSize().displayCutoutPadding().statusBarsPadding().navigationBarsPadding(), contentAlignment = Alignment.TopCenter) {
         Box(Modifier.widthIn(max = 680.dp).fillMaxSize()) {
-            if (destination == null) {
+            if (needsProfile) {
+                ProfilePage(model, state, initial = true)
+            } else if (destination == null) {
                 Column(Modifier.fillMaxSize()) {
                     Box(Modifier.weight(1f)) {
                         holder.SaveableStateProvider(model.tab.name) {
@@ -141,6 +145,7 @@ private fun App(model: JournalModel, state: Loaded) {
                     when (val page = destination.page) {
                         Page.Settings -> SettingsPage(model, state)
                         Page.Theme -> ThemePage(model, state)
+                        Page.Profile -> ProfilePage(model, state, initial = false)
                         Page.Goals -> GoalsPage(model, state)
                         Page.Updates -> UpdatesPage(model, state)
                         Page.Steps -> StepsPage(model, state)

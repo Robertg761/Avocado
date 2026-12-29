@@ -162,13 +162,13 @@ fun TodayScreen(model: JournalModel, state: Loaded) {
             InfoRow(R.drawable.ic_smile, "How are you feeling?", tint = Kind.Journal.tint(),
                 value = journal?.displayName(p)) { model.push(Page.Edit(Kind.Journal)) }
         }
-        if (!p.welcomeDismissed) {
+        if (!p.welcomeDismissed && p.profile == null) {
             SurfaceCard {
                 InfoRow(
-                    R.drawable.ic_target, "Make it yours",
-                    "Personalize your daily goals and units. The starting values are examples.",
+                    R.drawable.ic_salad, "Set up your nutrition profile",
+                    "Estimate daily calories, protein, carbs and fat.",
                     end = { RoundButton(R.drawable.ic_x, "Dismiss tip", size = 32.dp) { model.change { it.copy(welcomeDismissed = true) } } },
-                ) { model.push(Page.Goals) }
+                ) { model.push(Page.Profile) }
             }
         }
     }

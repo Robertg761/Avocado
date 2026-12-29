@@ -19,7 +19,15 @@ Network services receive normal connection details such as the device IP address
 - **Home-screen widget** shows the calorie balance, daily steps and water intake in your launcher if you add it. Screen privacy hides these values. The widget reads local totals and does not fetch new health data.
 - **Install unknown apps** allows Android’s package installer to handle signed updates you request from this repository.
 
+## Nutrition profile
+
+The optional profile stores your age, sex used for the estimate, height, weight, measurement units, usual activity level, weight goal and macro preference. The app calculates suggested goals on the device. A JSON backup includes the saved profile. A CSV export contains journal records and step totals only.
+
+If notifications are already allowed and this device has no profile, an update can show an invitation to set one up. The invitation contains no measurements or goals.
+
 ## Your controls
+
+Use **Settings → Nutrition profile** to edit or remove the profile while keeping your goals and journal entries.
 
 Use **Settings → Your data** to export, back up, restore or erase your local journal. Disabling tracking leaves prior journal entries intact. Uninstalling clears app storage. Your exports and data in Health Connect are managed separately.
 

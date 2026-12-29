@@ -33,6 +33,10 @@ fun SettingsPage(model: JournalModel, state: Loaded) {
         SurfaceCard {
             InfoRow(R.drawable.ic_swatch_book, "Appearance", "${themes[p.accent] ?: "Custom color"} · ${p.appearance}") { model.push(Page.Theme) }
             Line(68.dp)
+            InfoRow(R.drawable.ic_salad, "Nutrition profile",
+                if (p.profile == null) "Set up personalized nutrition goals" else "Edit your details and review suggested goals",
+                colors.berry) { model.push(Page.Profile) }
+            Line(68.dp)
             InfoRow(R.drawable.ic_target, "Goals and units", "Nutrition, activity, rest and measurements", colors.orange) { model.push(Page.Goals) }
             Line(68.dp)
             InfoRow(R.drawable.ic_footprints, "Step tracking", p.stepSource.label, colors.blue) { model.push(Page.Steps) }
@@ -96,7 +100,7 @@ fun GoalsPage(model: JournalModel, state: Loaded) {
             }
         }
     }) {
-        Hint("Starting values are examples. Choose daily goals that work for you.")
+        Hint("Set your own daily targets here. Editing them leaves your nutrition profile unchanged.")
         Text("Nutrition", style = section)
         NumberBox(kcal, "Daily calories", suffix = "kcal", whole = true) { kcal = it }
         Row(horizontalArrangement = Arrangement.spacedBy(9.dp)) {
@@ -192,7 +196,7 @@ fun DataPage(model: JournalModel) {
         Notice("Your journal stays on this phone. Save a backup before uninstalling or switching devices.", R.drawable.ic_database)
         if (model.saving) LinearProgressIndicator(Modifier.fillMaxWidth())
         SurfaceCard {
-            InfoRow(R.drawable.ic_file_down, "Save backup", "A restorable JSON file with your journal, saved foods, steps and settings.") {
+            InfoRow(R.drawable.ic_file_down, "Save backup", "A restorable JSON file with your journal, nutrition profile, saved foods, steps and settings.") {
                 if (!model.saving) createJson.launch("$name.json")
             }
             Line(67.dp)
@@ -220,7 +224,7 @@ fun DataPage(model: JournalModel) {
     }
     if (erase) Confirm(
         "Erase local data?",
-        "Your journal, saved foods, step history and preferences will be deleted. Files you exported and Health Connect records will stay. This can’t be undone.",
+        "Your journal, nutrition profile, saved foods, step history and preferences will be deleted. Files you exported and Health Connect records will stay. This can’t be undone.",
         "Erase all", { erase = false }, true,
     ) { erase = false; model.clear() }
 }
@@ -236,6 +240,7 @@ fun PrivacyPage(back: () -> Unit) {
             "Barcode scanner" to "The camera decodes package barcodes on this phone. For new product lookups, $appName sends the barcode to Open Food Facts. Images, diary entries and goals stay here.",
             "Updates" to "When enabled, $appName checks GitHub for updates when you open the app, about once a day. You can check manually or turn this off. You choose when to download and install.",
             "Network requests" to "Like other web requests, GitHub and Open Food Facts receive your IP address, the requested resource and app version when you use their services.",
+            "Nutrition profile" to "Your details and goals stay on this device. Nutrition estimates are calculated here. JSON backups include your profile. CSV exports leave it out. You can remove your profile in Settings without deleting your journal.",
             "Backups and deletion" to "Android cloud backup is disabled. You can save an unencrypted file to a location you choose or erase your local journal in Settings → Your data. Removing this app clears local records, leaving exported files and Health Connect unchanged.",
             "Personal use" to "Food values and device readings can be incomplete. $appName is a personal journal. It doesn’t diagnose conditions or prescribe nutrition or exercise goals.",
         ).forEach { (heading, text) -> Text(heading, style = section); Text(text, style = body, color = colors.muted) }

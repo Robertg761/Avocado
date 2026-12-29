@@ -129,6 +129,7 @@ data class Preferences(
     val dailyReminder: Int? = null,
     val welcomeDismissed: Boolean = false,
     val privateScreen: Boolean = false,
+    val profile: DietProfile? = null,
 ) {
     val weightUnit get() = if (usePounds) "lb" else "kg"
     val waterUnit get() = if (useOunces) "fl oz" else "ml"
