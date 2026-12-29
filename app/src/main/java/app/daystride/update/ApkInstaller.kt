@@ -15,11 +15,11 @@ import java.io.File
 import java.io.IOException
 import java.security.MessageDigest
 
-/** Downloads only a canonical Daystride asset into private cache. Android still prompts on install. */
+/** Downloads only a canonical Avocado asset into private cache. Android still prompts on install. */
 class ApkInstaller(private val context: Context) {
     private val directory = File(context.cacheDir, "updates")
     private val pm = context.packageManager
-    private fun apk(release: Release) = File(directory, "Daystride-${release.name}.apk")
+    private fun apk(release: Release) = File(directory, apkName(release.name))
 
     fun clean(keep: Release? = null) {
         directory.listFiles()?.filterNot { keep != null && it == apk(keep) }?.forEach { it.delete() }

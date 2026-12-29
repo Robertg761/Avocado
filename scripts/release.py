@@ -16,7 +16,7 @@ VERSION = re.compile(rf"{N}\.{N}\.{N}(?:-(alpha|beta|rc)\.{N})?")
 def order(name):
     match = VERSION.fullmatch(name)
     if not match:
-        raise ValueError(f"Invalid Daystride version {name!r}")
+        raise ValueError(f"Invalid Avocado version {name!r}")
     major, minor, patch, stage, revision = match.groups()
     return int(major), int(minor), int(patch), ["alpha", "beta", "rc", None].index(stage), int(revision or 0)
 

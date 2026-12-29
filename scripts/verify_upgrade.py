@@ -18,8 +18,8 @@ def ui(label, timeout=45):
     deadline = time.monotonic() + timeout
     while time.monotonic() < deadline:
         try:
-            adb("shell", "uiautomator", "dump", "/sdcard/daystride-smoke.xml")
-            root = ET.fromstring(adb("exec-out", "cat", "/sdcard/daystride-smoke.xml"))
+            adb("shell", "uiautomator", "dump", "/sdcard/avocado-smoke.xml")
+            root = ET.fromstring(adb("exec-out", "cat", "/sdcard/avocado-smoke.xml"))
             for node in root.iter("node"):
                 if label in (node.get("text"), node.get("content-desc")):
                     return tuple(map(int, re.findall(r"\d+", node.get("bounds"))))
@@ -43,7 +43,7 @@ def main():
     if adb("shell", "getprop", "ro.kernel.qemu") != "1" and adb("shell", "getprop", "ro.boot.qemu") != "1":
         raise SystemExit("Use a disposable emulator.")
     if "package:" + PACKAGE in adb("shell", "pm", "list", "packages", PACKAGE).splitlines():
-        raise SystemExit("Expected a fresh emulator without Daystride installed.")
+        raise SystemExit("Expected a fresh emulator without Avocado installed.")
     adb("shell", "wm", "size", "1080x2400")
     adb("shell", "wm", "density", "420")
     adb("shell", "input", "keyevent", "KEYCODE_WAKEUP")

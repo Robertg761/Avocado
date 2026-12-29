@@ -1,4 +1,8 @@
-# Daystride changes
+# Avocado changes
+
+## Unreleased
+
+- Daystride is now Avocado. Install the first Avocado APK from GitHub over Daystride to keep your journal and settings.
 
 ## [0.1.0-alpha.1] - 2026-12-29
 

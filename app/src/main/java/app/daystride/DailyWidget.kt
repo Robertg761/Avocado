@@ -34,7 +34,7 @@ enum class Shortcut {
     )
 }
 
-class DaystrideApplication : Application() {
+class AvocadoApplication : Application() {
     override fun onCreate() {
         super.onCreate()
         DailyWidget.connect(this)
@@ -112,7 +112,7 @@ class DailyWidget : AppWidgetProvider() {
             val palette = Palette(dark, p.accent)
             return RemoteViews(context.packageName, R.layout.daily_widget).apply {
                 setInt(R.id.widget_background, "setColorFilter", palette.landscape.toArgb())
-                setTextViewText(R.id.widget_title, "Daystride  ·  ${date.dateString()}")
+                setTextViewText(R.id.widget_title, "${context.getString(R.string.app_name)}  ·  ${date.dateString()}")
                 setOnClickPendingIntent(R.id.widget_root, Shortcut.Today.pending(context))
                 setOnClickPendingIntent(R.id.widget_scan, Shortcut.Scan.pending(context))
                 setViewVisibility(R.id.widget_totals, if (p.privateScreen) View.GONE else View.VISIBLE)

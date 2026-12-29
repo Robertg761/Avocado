@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: daystride-publication
+  group: avocado-publication
   cancel-in-progress: false
 
 jobs:
@@ -39,7 +39,7 @@ jobs:
 
   sign-and-test:
     needs: [quality, version]
-    if: needs.version.outputs.publish == 'true' && github.repository == 'Robertg761/Daystride'
+    if: needs.version.outputs.publish == 'true' && github.repository == 'Robertg761/Avocado'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
@@ -78,11 +78,11 @@ jobs:
         run: |
           set -euo pipefail
           umask 077
-          export DS_KEYSTORE_PATH="$RUNNER_TEMP/daystride.p12"
+          export DS_KEYSTORE_PATH="$RUNNER_TEMP/avocado.p12"
           trap 'rm -f "$DS_KEYSTORE_PATH"' EXIT
           printf '%s' "$DS_KEYSTORE_B64" | base64 --decode > "$DS_KEYSTORE_PATH"
           unset DS_KEYSTORE_B64
-          bash scripts/sign-apk.sh unsigned/app-release-unsigned.apk "dist/Daystride-$VERSION.apk"
+          bash scripts/sign-apk.sh unsigned/app-release-unsigned.apk "dist/Avocado-$VERSION.apk"
       - name: Get previous published build, including alphas
         env:
           GH_TOKEN: ${{ github.token }}
@@ -99,7 +99,10 @@ jobs:
           PY
           )
           if [[ -n "$previous" ]]; then
-            gh release download "v$previous" --pattern "Daystride-$previous.apk" --output previous.apk
+            asset="Avocado-$previous.apk"
+            # The first public alpha predates the rename. Its published APK is immutable.
+            if [[ "$previous" == "0.1.0-alpha.1" ]]; then asset="Daystride-$previous.apk"; fi
+            gh release download "v$previous" --pattern "$asset" --output previous.apk
             echo "BASELINE=--previous previous.apk" >> "$GITHUB_ENV"
           fi
       - name: Enable emulator acceleration
@@ -111,7 +114,7 @@ jobs:
           arch: x86_64
           target: google_apis
           disable-animations: true
-          script: python3 scripts/verify_upgrade.py "dist/Daystride-$VERSION.apk" "$VERSION" $BASELINE
+          script: python3 scripts/verify_upgrade.py "dist/Avocado-$VERSION.apk" "$VERSION" $BASELINE
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
           name: signed-${{ github.run_id }}
@@ -141,14 +144,14 @@ jobs:
       - name: Verify tested files and prepare release notes
         run: |
           set -euo pipefail
-          (cd dist && sha256sum --check "Daystride-$VERSION.apk.sha256")
+          (cd dist && sha256sum --check "Avocado-$VERSION.apk.sha256")
           python3 scripts/release.py --notes-only > notes.md
           cat >> notes.md <<EOF
 
           <!-- install -->
-          **Install** · [Download Daystride $VERSION for Android](https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/Daystride-$VERSION.apk)
+          **Install** · [Download Avocado $VERSION for Android](https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/Avocado-$VERSION.apk)
 
-          Android 8.0 or newer. Open the APK on your phone and follow Android’s prompts. Keep the existing app installed for upgrades. Check **Settings → App updates** in Daystride for future versions.
+          Android 8.0 or newer. Open the APK on your phone and follow Android’s prompts. Keep the existing app installed for upgrades. Check **Settings → App updates** in Avocado for future versions.
           EOF
       - name: Publish the tested commit
         env:
@@ -158,6 +161,6 @@ jobs:
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
           options=()
           if [[ "$PREVIEW" == "true" ]]; then options+=(--prerelease --latest=false); fi
-          gh release create "$TAG" "dist/Daystride-$VERSION.apk" "dist/Daystride-$VERSION.apk.sha256" \
-            --target "$GITHUB_SHA" --title "Daystride $VERSION" --notes-file notes.md "${options[@]}"
+          gh release create "$TAG" "dist/Avocado-$VERSION.apk" "dist/Avocado-$VERSION.apk.sha256" \
+            --target "$GITHUB_SHA" --title "Avocado $VERSION" --notes-file notes.md "${options[@]}"
           gh release view "$TAG" --json url,isPrerelease,assets --jq '{url,isPrerelease,assets: [.assets[].name]}'

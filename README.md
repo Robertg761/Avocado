@@ -1,8 +1,8 @@
-# Daystride
+# Avocado
 
 A personal food and fitness journal for Android. Check your day at a glance, scan a barcode, and look back at your trends. Your journal lives on your phone. No account, ads or analytics.
 
-[**Download for Android**](https://github.com/Robertg761/Daystride/releases) · [What’s new](CHANGELOG.md) · [Privacy](PRIVACY.md)
+[**Download for Android**](https://github.com/Robertg761/Avocado/releases) · [What’s new](CHANGELOG.md) · [Privacy](PRIVACY.md)
 
 <p>
   <img src="docs/screenshots/today.png" width="32%" alt="Light dashboard with food, water, steps and a painted sunset">
@@ -12,9 +12,11 @@ A personal food and fitness journal for Android. Check your day at a glance, sca
 
 ## Install the alpha
 
-On Android 8.0 or newer, open [Releases](https://github.com/Robertg761/Daystride/releases), download the newest `Daystride-….apk` asset and open it. If prompted, grant the app that opened the download permission to install it. No sign-in is required.
+On Android 8.0 or newer, download the APK from the newest [release](https://github.com/Robertg761/Avocado/releases) and open it. If prompted, grant the app that opened the download permission to install it. No sign-in is required.
 
-For future versions, keep Daystride installed. Open **Settings → App updates** to check, download and confirm the update. **Include prereleases** is enabled for alpha updates. Use **Settings → Your data** to save a backup before changing phones or uninstalling.
+**Upgrading from Daystride?** Version `0.1.0-alpha.1` still carries the old name. Its updater only recognizes the old repository. When an `Avocado-….apk` is available, download it from Releases and install it over Daystride to keep your journal. Existing JSON backups still work.
+
+For future versions, keep Avocado installed. Open **Settings → App updates** to check, download and confirm the update. **Include prereleases** is enabled for alpha updates. Use **Settings → Your data** to save a backup before changing phones or uninstalling.
 
 ## Features
 
@@ -38,9 +40,9 @@ Screenshots show sample entries. A new journal starts empty.
 ## Getting started
 
 - Set goals and units in **Settings → Goals and units**. Choose **Appearance** for a live theme preview.
-- Tap the scanner at the top of **Today** or **Food**. If a product is missing, enter the nutrition label once and Daystride will remember it after you log it.
+- Tap the scanner at the top of **Today** or **Food**. If a product is missing, enter the nutrition label once and Avocado will remember it after you log it.
 - Tap **Steps** to connect Health Connect or a phone step sensor. The phone sensor starts with a baseline and counts new activity. You can enter daily totals on any phone.
-- Long-press an empty space on the Android home screen, open **Widgets** and choose **Daystride daily summary**. Screen privacy hides these totals.
+- Long-press an empty space on the Android home screen, open **Widgets** and choose **Avocado daily summary**. Screen privacy hides these totals.
 
 ## Build
 
@@ -52,11 +54,11 @@ python3 -m unittest discover -s scripts
 ./gradlew connectedDebugAndroidTest  # on a disposable emulator
 ```
 
-The debug package is `app.daystride.debug`. Release builds use `app.daystride`. The release signing key is outside this repository. See [publishing and verification](docs/RELEASING.md) for version bumps, signed builds and upgrade tests.
+The debug package is `app.daystride.debug`. Avocado keeps the original release package `app.daystride` so Android can upgrade existing installations in place. The release signing key is outside this repository. See [publishing and verification](docs/RELEASING.md) for version bumps, signed builds and upgrade tests.
 
 ## Privacy and data
 
-[Read the privacy notes](PRIVACY.md). Starting goals are editable examples. Food entries and device measurements can be incomplete. Daystride is a personal journal and does not provide medical advice.
+[Read the privacy notes](PRIVACY.md). Starting goals are editable examples. Food entries and device measurements can be incomplete. Avocado is a personal journal and does not provide medical advice.
 
 The offline library uses [USDA FoodData Central SR Legacy](https://fdc.nal.usda.gov/download-datasets/) from April 2018. The original CSV archive can be reprocessed with `python3 scripts/build_foods.py path/to/archive.zip`. Product information comes from [Open Food Facts contributors](https://world.openfoodfacts.org/data) under the Open Database License. Check the package before logging.
 

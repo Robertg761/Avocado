@@ -12,6 +12,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.health.connect.client.HealthConnectClient
 import androidx.health.connect.client.PermissionController
@@ -24,6 +25,7 @@ import app.daystride.steps.StepTracker
 
 @Composable
 fun StepsPage(model: JournalModel, state: Loaded) {
+    val appName = stringResource(R.string.app_name)
     val context = LocalContext.current
     val source = state.prefs.stepSource
     var status by remember { mutableIntStateOf(StepTracker.healthStatus(context)) }
@@ -72,7 +74,7 @@ fun StepsPage(model: JournalModel, state: Loaded) {
             InfoRow(
                 R.drawable.ic_heart_pulse, "Health Connect",
                 when (status) {
-                    HealthConnectClient.SDK_AVAILABLE -> "Read up to 30 days of daily steps from your phone and connected apps while Daystride is open."
+                    HealthConnectClient.SDK_AVAILABLE -> "Read up to 30 days of daily steps from your phone and connected apps while $appName is open."
                     HealthConnectClient.SDK_UNAVAILABLE_PROVIDER_UPDATE_REQUIRED -> "Install or update Health Connect to sync steps."
                     else -> "Health Connect isn’t available on this device."
                 },
@@ -101,7 +103,7 @@ fun StepsPage(model: JournalModel, state: Loaded) {
             val phone = source == StepSource.Phone
             InfoRow(
                 R.drawable.ic_smartphone, "Phone sensor",
-                if (counter) "Count from now with the phone’s step counter. Runs with a notification while enabled. Reopen Daystride after reboot."
+                if (counter) "Count from now with the phone’s step counter. Runs with a notification while enabled. Reopen $appName after reboot."
                 else "No hardware step counter detected. Use Health Connect or enter your daily total.",
                 tint = colors.blue,
                 end = if (phone) ({ Glyph(R.drawable.ic_circle_check, colors.primary, description = "Selected source") }) else null,
@@ -123,6 +125,6 @@ fun StepsPage(model: JournalModel, state: Loaded) {
         if (source != StepSource.Manual) {
             ActionButton("Turn off automatic tracking", quiet = true) { model.selectSource(StepSource.Manual) }
         }
-        Hint("Daystride uses one daily total at a time. Switching sources keeps older records. To revoke Health Connect access, open Manage access.")
+        Hint("$appName uses one daily total at a time. Switching sources keeps older records. To revoke Health Connect access, open Manage access.")
     }
 }

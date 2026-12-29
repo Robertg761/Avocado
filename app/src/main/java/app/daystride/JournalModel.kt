@@ -229,7 +229,7 @@ class JournalModel(private val app: Application) : AndroidViewModel(app) {
         message(if (csv) "CSV exported" else "Backup saved")
     }
 
-    fun read(uri: Uri) = operation("Couldn’t read this Daystride backup. Your journal is unchanged.") {
+    fun read(uri: Uri) = operation("Couldn’t read this ${app.getString(R.string.app_name)} backup. Your journal is unchanged.") {
         import = withContext(Dispatchers.IO) {
             requireNotNull(app.contentResolver.openInputStream(uri)).use { Backup.read(it) }
         }
